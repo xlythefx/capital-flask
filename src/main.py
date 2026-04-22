@@ -16,7 +16,7 @@ import logging
 import time
 from datetime import datetime, timedelta
 from threading import Lock, Thread
-from typing import Dict, Any, Optional
+from typing import Dict, Any, List, Optional, Tuple
 
 import requests
 from flask import Flask, request, jsonify, Response, stream_with_context
@@ -26,10 +26,9 @@ from .config import (
     API_BASE_URL,
     WEBHOOK_INTER_ACCOUNT_DELAY,
     WEBHOOK_QUEUE_MAXSIZE,
-    WEBHOOK_RATE_LIMIT_MAX_QUICK_RETRIES,
-    WEBHOOK_RATE_LIMIT_QUICK_SLEEP_SEC,
-    WEBHOOK_RATE_LIMIT_LONG_SLEEP_SEC,
+    WEBHOOK_RATE_LIMIT_COOLDOWN_SEC,
     WEBHOOK_RATE_LIMIT_MAX_END_REQUEUES,
+    CAPITAL_API_LOG_SECRET,
 )
 from . import telegram_utils
 from .telegram_utils import tg_send, tg_menu
@@ -1013,6 +1012,74 @@ def db_insert_trading_transaction(
     except Exception as exc:
         logging.error(f"[API] ❌ Unexpected error inserting trading transaction for {account_name}/{ticker}: {exc}")
         return None
+
+
+def db_log_capital_api_event(
+    event_type: str,
+    *,
+    account_name: Optional[str] = None,
+    account_id: Optional[int] = None,
+    ticker: Optional[str] = None,
+    action: Optional[str] = None,
+    http_status: Optional[int] = None,
+    source: Optional[str] = None,
+    message: Optional[str] = None,
+    send_email: bool = True,
+) -> None:
+    """
+    Append a capital_api_logs row via flask/log_capital_api_event.php and optionally
+    email the configured admin recipients. Used by the webhook worker on rate-limit
+    episodes (one call per episode start, plus a final call on drop).
+
+    Failures are logged only — never raised — so logging never blocks trade flow.
+    """
+    if account_id is None and account_name:
+        try:
+            account_id = ACCOUNT_NAME_TO_ID.get(account_name)
+        except Exception:
+            account_id = None
+
+    payload: Dict[str, Any] = {
+        "secret": CAPITAL_API_LOG_SECRET,
+        "event_type": event_type,
+        "send_email": bool(send_email),
+    }
+    if account_id is not None:
+        payload["account_id"] = int(account_id)
+    if account_name:
+        payload["account_name"] = str(account_name)
+    if ticker:
+        payload["ticker"] = str(ticker).upper()
+    if action:
+        payload["action"] = str(action).upper()
+    if http_status is not None:
+        payload["http_status"] = int(http_status)
+    if source:
+        payload["source"] = str(source)
+    if message:
+        payload["message"] = str(message)
+
+    try:
+        url = f"{API_BASE_URL}/flask/log_capital_api_event.php"
+        resp = requests.post(url, json=payload, timeout=15)
+        if resp.status_code != 200:
+            logging.warning(
+                f"[API] ⚠️ log_capital_api_event HTTP {resp.status_code}: {resp.text[:200]}"
+            )
+            return
+        result = resp.json()
+        if not result.get("success"):
+            logging.warning(f"[API] ⚠️ log_capital_api_event failed: {result.get('error')}")
+            return
+        logging.info(
+            f"[API] ✅ capital_api_logs row id={result.get('log_id')} "
+            f"event={event_type} account={account_name} ticker={ticker} "
+            f"emails_sent={result.get('email_sent_count', 0)}"
+        )
+    except requests.exceptions.RequestException as exc:
+        logging.warning(f"[API] ⚠️ log_capital_api_event request failed: {exc}")
+    except Exception as exc:
+        logging.warning(f"[API] ⚠️ log_capital_api_event unexpected error: {exc}")
 
 
 def db_fetch_trading_transactions(account_name=None, ticker=None, transaction_type=None, limit=100, offset=0):
@@ -2503,6 +2570,16 @@ def _process_webhook_background(
         return {"rate_limited": False, "accounts_executed": 0, "details": {}, "error": str(e)}
 
 
+def _summarize_rate_limited_accounts(summary: Dict[str, Any]) -> Tuple[Optional[str], List[str]]:
+    """Return (first_account_name, all_account_names) that returned rate_limited."""
+    names: List[str] = []
+    for acc_name, detail in (summary.get("details") or {}).items():
+        if isinstance(detail, dict) and detail.get("error") == "rate_limited":
+            names.append(acc_name)
+    first = names[0] if names else None
+    return first, names
+
+
 def _webhook_worker() -> None:
     """
     Single daemon thread that processes jobs from _webhook_queue one at a time.
@@ -2511,87 +2588,187 @@ def _webhook_worker() -> None:
 
     Job tuple shape:
         (action, ticker, price_value, is_demo_only, strategy,
-         explicit_strategy_from_payload, requeue_depth)
+         explicit_strategy_from_payload, requeue_depth, ready_at, episode_open)
 
-    Retry policy (aligned with user requirements):
-    - If the job returns rate_limited=True AND accounts_executed==0 (no order placed):
-        * Quick-retry up to WEBHOOK_RATE_LIMIT_MAX_QUICK_RETRIES times
-          with WEBHOOK_RATE_LIMIT_QUICK_SLEEP_SEC between each.
-        * If still rate-limited, sleep WEBHOOK_RATE_LIMIT_LONG_SLEEP_SEC and try once more.
-        * If still rate-limited, requeue at the tail up to WEBHOOK_RATE_LIMIT_MAX_END_REQUEUES;
-          beyond that cap, log CRITICAL and drop the job.
-    - If rate_limited=True AND accounts_executed>0 (partial success):
-        * Log loudly — do NOT replay the whole job (would duplicate already-placed orders).
+    Rate-limit policy (immediate tail-requeue + cooldown, no quick retries):
+    - When the run returns rate_limited=True AND accounts_executed==0:
+        * If requeue_depth < WEBHOOK_RATE_LIMIT_MAX_END_REQUEUES:
+            stamp ready_at = now + WEBHOOK_RATE_LIMIT_COOLDOWN_SEC, depth += 1,
+            and put_nowait at the tail. Worker proceeds to the next job
+            immediately so unrelated alerts are not blocked.
+            On the FIRST requeue of an episode (episode_open False), POST one
+            row to capital_api_logs and email the admin recipients. Subsequent
+            requeues of the same episode are silent (throttled).
+        * Else (cap reached): CRITICAL drop log + a final "rate_limited_dropped"
+            capital_api_logs row (no email — same episode).
+    - When the cooled job reaches the front again, the worker sleeps the
+      remainder of its cooldown before processing.
+    - Partial success (rate_limited=True AND accounts_executed>0): log CRITICAL
+      and never replay (would duplicate already-placed orders).
     """
     while True:
         job = _webhook_queue.get()
-        action, ticker, price_value, is_demo_only, strategy, explicit_strategy, requeue_depth = job
+        try:
+            (
+                action,
+                ticker,
+                price_value,
+                is_demo_only,
+                strategy,
+                explicit_strategy,
+                requeue_depth,
+                ready_at,
+                episode_open,
+            ) = job
+        except ValueError:
+            # Backwards-compat for any stale 7-tuple jobs left in flight.
+            (
+                action,
+                ticker,
+                price_value,
+                is_demo_only,
+                strategy,
+                explicit_strategy,
+                requeue_depth,
+            ) = job
+            ready_at = 0.0
+            episode_open = False
+
+        now_ts = time.time()
+        wait_remaining = max(0.0, float(ready_at) - now_ts)
+        if wait_remaining > 0:
+            logging.info(
+                f"[QUEUE] ⏳ Cooldown wait {wait_remaining:.1f}s before processing "
+                f"action={action} ticker={ticker} requeue_depth={requeue_depth}"
+            )
+            time.sleep(wait_remaining)
 
         logging.info(
             f"[QUEUE] ▶ Processing job — action={action} ticker={ticker} "
-            f"requeue_depth={requeue_depth} queue_size={_webhook_queue.qsize()}"
+            f"requeue_depth={requeue_depth} episode_open={episode_open} "
+            f"queue_size={_webhook_queue.qsize()}"
         )
 
-        # ---- quick retry loop -----------------------------------------------
         summary = _process_webhook_background(
             action, ticker, price_value, is_demo_only, strategy, explicit_strategy
         )
 
-        for attempt in range(1, WEBHOOK_RATE_LIMIT_MAX_QUICK_RETRIES + 1):
-            if not summary.get("rate_limited") or summary.get("accounts_executed", 0) > 0:
-                break
-            logging.warning(
-                f"[QUEUE] ⚠️ Rate-limited (0 accounts executed) — "
-                f"quick retry {attempt}/{WEBHOOK_RATE_LIMIT_MAX_QUICK_RETRIES} "
-                f"in {WEBHOOK_RATE_LIMIT_QUICK_SLEEP_SEC}s ..."
-            )
-            time.sleep(WEBHOOK_RATE_LIMIT_QUICK_SLEEP_SEC)
-            summary = _process_webhook_background(
-                action, ticker, price_value, is_demo_only, strategy, explicit_strategy
-            )
+        if not summary.get("rate_limited"):
+            _webhook_queue.task_done()
+            continue
 
-        # ---- long-sleep final attempt ----------------------------------------
-        if summary.get("rate_limited") and summary.get("accounts_executed", 0) == 0:
-            logging.warning(
-                f"[QUEUE] ⚠️ Still rate-limited after quick retries — "
-                f"sleeping {WEBHOOK_RATE_LIMIT_LONG_SLEEP_SEC}s then one more attempt ..."
-            )
-            time.sleep(WEBHOOK_RATE_LIMIT_LONG_SLEEP_SEC)
-            summary = _process_webhook_background(
-                action, ticker, price_value, is_demo_only, strategy, explicit_strategy
-            )
+        executed = summary.get("accounts_executed", 0)
+        first_rl_account, rl_accounts = _summarize_rate_limited_accounts(summary)
 
-        # ---- post-execution outcome ------------------------------------------
-        if summary.get("rate_limited"):
-            executed = summary.get("accounts_executed", 0)
-            if executed > 0:
-                # Some accounts already got orders placed — replaying would duplicate them.
-                logging.critical(
-                    f"[QUEUE] 🔴 Partial 429 — {executed} account(s) executed, others rate-limited. "
-                    f"Job NOT re-queued to avoid duplicate orders. "
-                    f"action={action} ticker={ticker} details={summary.get('details')}"
+        if executed > 0:
+            logging.critical(
+                f"[QUEUE] 🔴 Partial 429 — {executed} account(s) executed, others rate-limited. "
+                f"Job NOT re-queued to avoid duplicate orders. "
+                f"action={action} ticker={ticker} rate_limited_accounts={rl_accounts}"
+            )
+            try:
+                db_log_capital_api_event(
+                    "rate_limited_partial",
+                    account_name=first_rl_account,
+                    ticker=ticker,
+                    action=action,
+                    http_status=429,
+                    source="webhook_queue",
+                    message=(
+                        f"Partial rate-limit: {executed} accounts executed, "
+                        f"{len(rl_accounts)} rate-limited ({', '.join(rl_accounts)}). "
+                        f"Job NOT re-queued to avoid duplicates."
+                    ),
+                    send_email=not episode_open,
                 )
-            elif requeue_depth < WEBHOOK_RATE_LIMIT_MAX_END_REQUEUES:
-                new_depth = requeue_depth + 1
-                logging.warning(
-                    f"[QUEUE] 🔁 Re-queueing job at tail — requeue_depth={new_depth}/"
-                    f"{WEBHOOK_RATE_LIMIT_MAX_END_REQUEUES} action={action} ticker={ticker}"
+            except Exception as exc:  # noqa: BLE001
+                logging.warning(f"[QUEUE] Failed logging partial 429 event: {exc}")
+            _webhook_queue.task_done()
+            continue
+
+        if requeue_depth < WEBHOOK_RATE_LIMIT_MAX_END_REQUEUES:
+            new_depth = requeue_depth + 1
+            new_ready_at = time.time() + WEBHOOK_RATE_LIMIT_COOLDOWN_SEC
+            logging.warning(
+                f"[QUEUE] 🔁 Rate-limited — tail requeue depth={new_depth}/"
+                f"{WEBHOOK_RATE_LIMIT_MAX_END_REQUEUES} cooldown={WEBHOOK_RATE_LIMIT_COOLDOWN_SEC}s "
+                f"action={action} ticker={ticker} accounts={rl_accounts}"
+            )
+            try:
+                _webhook_queue.put_nowait(
+                    (
+                        action,
+                        ticker,
+                        price_value,
+                        is_demo_only,
+                        strategy,
+                        explicit_strategy,
+                        new_depth,
+                        new_ready_at,
+                        True,
+                    )
                 )
-                try:
-                    _webhook_queue.put_nowait(
-                        (action, ticker, price_value, is_demo_only, strategy, explicit_strategy, new_depth)
-                    )
-                except queue.Full:
-                    logging.critical(
-                        f"[QUEUE] 🔴 Queue full — cannot requeue job. Dropping. "
-                        f"action={action} ticker={ticker}"
-                    )
-            else:
+                if not episode_open:
+                    try:
+                        db_log_capital_api_event(
+                            "rate_limited",
+                            account_name=first_rl_account,
+                            ticker=ticker,
+                            action=action,
+                            http_status=429,
+                            source="webhook_queue",
+                            message=(
+                                f"Capital.com rate-limited (0 accounts executed). "
+                                f"Affected accounts: {', '.join(rl_accounts) or '-'}. "
+                                f"Job tail-requeued with {WEBHOOK_RATE_LIMIT_COOLDOWN_SEC}s cooldown "
+                                f"(depth {new_depth}/{WEBHOOK_RATE_LIMIT_MAX_END_REQUEUES})."
+                            ),
+                            send_email=True,
+                        )
+                    except Exception as exc:  # noqa: BLE001
+                        logging.warning(f"[QUEUE] Failed logging rate_limited event: {exc}")
+            except queue.Full:
                 logging.critical(
-                    f"[QUEUE] 🔴 Max requeue depth ({WEBHOOK_RATE_LIMIT_MAX_END_REQUEUES}) reached. "
-                    f"Dropping job to prevent infinite tail growth. "
+                    f"[QUEUE] 🔴 Queue full — cannot requeue job. Dropping. "
                     f"action={action} ticker={ticker}"
                 )
+                try:
+                    db_log_capital_api_event(
+                        "rate_limited_dropped",
+                        account_name=first_rl_account,
+                        ticker=ticker,
+                        action=action,
+                        http_status=429,
+                        source="webhook_queue",
+                        message=(
+                            f"Queue full — could not requeue rate-limited job at depth {requeue_depth}. "
+                            f"Affected accounts: {', '.join(rl_accounts) or '-'}."
+                        ),
+                        send_email=not episode_open,
+                    )
+                except Exception as exc:  # noqa: BLE001
+                    logging.warning(f"[QUEUE] Failed logging dropped event (queue full): {exc}")
+        else:
+            logging.critical(
+                f"[QUEUE] 🔴 Max requeue depth ({WEBHOOK_RATE_LIMIT_MAX_END_REQUEUES}) reached. "
+                f"Dropping job. action={action} ticker={ticker} accounts={rl_accounts}"
+            )
+            try:
+                db_log_capital_api_event(
+                    "rate_limited_dropped",
+                    account_name=first_rl_account,
+                    ticker=ticker,
+                    action=action,
+                    http_status=429,
+                    source="webhook_queue",
+                    message=(
+                        f"Dropped after {WEBHOOK_RATE_LIMIT_MAX_END_REQUEUES} cooldown requeues. "
+                        f"Affected accounts: {', '.join(rl_accounts) or '-'}."
+                    ),
+                    send_email=False,
+                )
+            except Exception as exc:  # noqa: BLE001
+                logging.warning(f"[QUEUE] Failed logging dropped event: {exc}")
 
         _webhook_queue.task_done()
 
@@ -2649,7 +2826,17 @@ def webhook():
 
         # Enqueue for the single worker thread. Returns 200 immediately so TradingView
         # does not time out. Returns 503 if the queue is full (back-pressure signal).
-        job = (action, ticker, price_value, is_demo_only, strategy, explicit_strategy_from_payload, 0)
+        job = (
+            action,
+            ticker,
+            price_value,
+            is_demo_only,
+            strategy,
+            explicit_strategy_from_payload,
+            0,           # requeue_depth
+            0.0,         # ready_at (no cooldown for fresh jobs)
+            False,       # episode_open
+        )
         try:
             _webhook_queue.put_nowait(job)
         except queue.Full:

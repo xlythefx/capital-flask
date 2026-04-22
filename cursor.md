@@ -101,10 +101,22 @@ If the queue is already at `WEBHOOK_QUEUE_MAXSIZE` (default **200**) jobs, `/web
 
 ### 429 retry policy (inside the worker)
 
+Replaces the older quick-retry / long-sleep flow. Now a rate-limited job is **immediately** sent to the back of the queue with a cooldown timestamp so the worker can keep serving unrelated alerts.
+
 | Scenario | Behaviour |
 |----------|-----------|
-| Rate-limited, **0 accounts executed** | Quick-retry up to **3x** (2s gap) -> sleep **10s** -> one final attempt -> if still rate-limited, **requeue at tail** (up to **5x** before dropping with a CRITICAL log) |
-| Rate-limited, **>=1 account already executed** | **Not replayed** -- re-running would duplicate orders already placed. A CRITICAL log is written so you can investigate manually. |
+| Rate-limited, **0 accounts executed** | **No quick retries.** Stamp `ready_at = now + WEBHOOK_RATE_LIMIT_COOLDOWN_SEC` (default **60s**), tail-requeue. Worker moves on. When the cooled job reaches the front, it sleeps the remainder of the cooldown then runs once. Up to **`WEBHOOK_RATE_LIMIT_MAX_END_REQUEUES`** (default **2**) requeues, then dropped with a CRITICAL log + a `rate_limited_dropped` row. |
+| Rate-limited, **>=1 account already executed** | Not replayed (would duplicate placed orders). CRITICAL log + a `rate_limited_partial` row. |
+
+**Episode throttle.** Each "episode" (a job entering rate-limit) writes exactly **one** `capital_api_logs` row and triggers **one** email to the admin recipients, on the first requeue. Subsequent cooldown requeues of the same job are silent. A final `rate_limited_dropped` row (no email) is written when the cap is reached.
+
+### Capital.com API events (`log_capital_api_event.php`)
+
+- **URL:** `POST {API_BASE_URL}/flask/log_capital_api_event.php`
+- **Auth:** JSON `secret` must equal `$CAPITAL_API_LOG_SECRET` in `flask/config_bot_listener.php` (matches `CAPITAL_API_LOG_SECRET` in `src/config.py`).
+- **Body (JSON):** `event_type` (required), optional `account_id`, `account_name`, `ticker`, `action`, `http_status`, `source`, `message`, `send_email` (default `true`).
+- **Effect:** appends a row to `capital_api_logs`; if `send_email` is true, emails three admins via `smtp.php` (`sendEmail`). Email failures never fail the insert.
+- **Migration:** `migrations/051_create_capital_api_logs.sql` (run via `php migrations/051_run_capital_api_logs_migration.php`).
 
 ### Tuning constants (`src/config.py`)
 
@@ -112,10 +124,9 @@ If the queue is already at `WEBHOOK_QUEUE_MAXSIZE` (default **200**) jobs, `/web
 |----------|---------|---------|
 | `WEBHOOK_INTER_ACCOUNT_DELAY` | 1s | Sleep between consecutive account calls in one job |
 | `WEBHOOK_QUEUE_MAXSIZE` | 200 | Max queued jobs before 503 is returned |
-| `WEBHOOK_RATE_LIMIT_MAX_QUICK_RETRIES` | 3 | Immediate retries on full-429 (0 executed) |
-| `WEBHOOK_RATE_LIMIT_QUICK_SLEEP_SEC` | 2s | Sleep between quick retries |
-| `WEBHOOK_RATE_LIMIT_LONG_SLEEP_SEC` | 10s | Sleep before final attempt after quick retries exhaust |
-| `WEBHOOK_RATE_LIMIT_MAX_END_REQUEUES` | 5 | Max times a job is re-queued at tail before drop |
+| `WEBHOOK_RATE_LIMIT_COOLDOWN_SEC` | 60s | Cooldown stamped on a tail-requeued rate-limited job |
+| `WEBHOOK_RATE_LIMIT_MAX_END_REQUEUES` | 2 | Max cooldown requeues before drop |
+| `CAPITAL_API_LOG_SECRET` | _string_ | Shared secret for `flask/log_capital_api_event.php` |
 
 ### Queue is in-memory
 
