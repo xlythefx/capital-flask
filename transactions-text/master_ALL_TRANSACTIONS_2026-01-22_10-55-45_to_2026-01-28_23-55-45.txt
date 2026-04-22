@@ -1,0 +1,548 @@
+================================================================================
+Account: master
+Email: anastacia1289@gmail.com
+Account ID: 1
+Demo: Yes
+Total Transactions: 54
+  - TRADE: 54
+================================================================================
+
+--- TRADE Transaction #1 ---
+Date: 2026-01-28T21:35:27.599
+Date UTC: 2026-01-28T14:35:27.599
+Reference: 118139825311637
+Type: TRADE
+*** PnL (size): -0.82 EURd ***
+Instrument: AAPL
+Size (PnL): -0.82 EURd
+dealId: 0004140c-0055-311e-0000-000080d6609d
+
+--- TRADE Transaction #2 ---
+Date: 2026-01-27T23:00:11.750
+Date UTC: 2026-01-27T16:00:11.750
+Reference: 118054559320608
+Type: TRADE
+*** PnL (size): -1.03 EURd ***
+Instrument: GOLD
+Size (PnL): -1.03 EURd
+dealId: 00601567-0055-311e-0000-000083ef6c86
+
+--- TRADE Transaction #3 ---
+Date: 2026-01-27T23:00:11.218
+Date UTC: 2026-01-27T16:00:11.218
+Reference: 118054559320591
+Type: TRADE
+*** PnL (size): -0.72 EURd ***
+Instrument: GOLD
+Size (PnL): -0.72 EURd
+dealId: 00601567-0055-311e-0000-000083ef6c8e
+
+--- TRADE Transaction #4 ---
+Date: 2026-01-27T22:47:53.862
+Date UTC: 2026-01-27T15:47:53.862
+Reference: 118053785459780
+Type: TRADE
+*** PnL (size): -0.33 EURd ***
+Instrument: GOLD
+Size (PnL): -0.33 EURd
+dealId: 00601567-0055-311e-0000-000083ef64e9
+
+--- TRADE Transaction #5 ---
+Date: 2026-01-27T22:47:53.362
+Date UTC: 2026-01-27T15:47:53.362
+Reference: 118053785459770
+Type: TRADE
+*** PnL (size): -0.3 EURd ***
+Instrument: GOLD
+Size (PnL): -0.3 EURd
+dealId: 00601567-0055-311e-0000-000083ef64db
+
+--- TRADE Transaction #6 ---
+Date: 2026-01-27T22:47:46.762
+Date UTC: 2026-01-27T15:47:46.762
+Reference: 118053778119619
+Type: TRADE
+*** PnL (size): 5.96 EURd ***
+Instrument: GOLD
+Size (PnL): 5.96 EURd
+dealId: 00601567-0055-311e-0000-000083ef61e5
+
+--- TRADE Transaction #7 ---
+Date: 2026-01-27T22:47:46.090
+Date UTC: 2026-01-27T15:47:46.090
+Reference: 118053778119608
+Type: TRADE
+*** PnL (size): 5.01 EURd ***
+Instrument: GOLD
+Size (PnL): 5.01 EURd
+dealId: 00601567-0055-311e-0000-000083ef61ef
+
+--- TRADE Transaction #8 ---
+Date: 2026-01-27T22:28:40.063
+Date UTC: 2026-01-27T15:28:40.063
+Reference: 118052576428354
+Type: TRADE
+*** PnL (size): -0.46 EURd ***
+Instrument: GOLD
+Size (PnL): -0.46 EURd
+dealId: 00601567-0055-311e-0000-000083ef5b63
+
+--- TRADE Transaction #9 ---
+Date: 2026-01-27T22:28:39.361
+Date UTC: 2026-01-27T15:28:39.361
+Reference: 118052575379768
+Type: TRADE
+*** PnL (size): -0.93 EURd ***
+Instrument: GOLD
+Size (PnL): -0.93 EURd
+dealId: 00601567-0055-311e-0000-000083ef5b59
+
+--- TRADE Transaction #10 ---
+Date: 2026-01-27T22:28:31.801
+Date UTC: 2026-01-27T15:28:31.801
+Reference: 118052566991063
+Type: TRADE
+*** PnL (size): 0.85 EURd ***
+Instrument: GOLD
+Size (PnL): 0.85 EURd
+dealId: 00601567-0055-311e-0000-000083ef3074
+
+--- TRADE Transaction #11 ---
+Date: 2026-01-27T22:20:03.838
+Date UTC: 2026-01-27T15:20:03.838
+Reference: 118052034436016
+Type: TRADE
+*** PnL (size): -1.11 EURd ***
+Instrument: AAPL
+Size (PnL): -1.11 EURd
+dealId: 0004140c-0055-311e-0000-000080d65cfe
+
+--- TRADE Transaction #12 ---
+Date: 2026-01-27T22:20:03.158
+Date UTC: 2026-01-27T15:20:03.158
+Reference: 118052034436012
+Type: TRADE
+*** PnL (size): -0.81 EURd ***
+Instrument: AAPL
+Size (PnL): -0.81 EURd
+dealId: 0004140c-0055-311e-0000-000080d65cfc
+
+--- TRADE Transaction #13 ---
+Date: 2026-01-27T22:20:02.492
+Date UTC: 2026-01-27T15:20:02.492
+Reference: 118052033387429
+Type: TRADE
+*** PnL (size): -2.5 EURd ***
+Instrument: AAPL
+Size (PnL): -2.5 EURd
+dealId: 0004140c-0055-311e-0000-000080d65cec
+
+--- TRADE Transaction #14 ---
+Date: 2026-01-27T22:20:01.845
+Date UTC: 2026-01-27T15:20:01.845
+Reference: 118052032338838
+Type: TRADE
+*** PnL (size): -2.28 EURd ***
+Instrument: AAPL
+Size (PnL): -2.28 EURd
+dealId: 0004140c-0055-311e-0000-000080d65cea
+
+--- TRADE Transaction #15 ---
+Date: 2026-01-27T22:20:01.188
+Date UTC: 2026-01-27T15:20:01.188
+Reference: 118052032338831
+Type: TRADE
+*** PnL (size): -2.02 EURd ***
+Instrument: AAPL
+Size (PnL): -2.02 EURd
+dealId: 0004140c-0055-311e-0000-000080d65ce8
+
+--- TRADE Transaction #16 ---
+Date: 2026-01-27T22:14:22.903
+Date UTC: 2026-01-27T15:14:22.903
+Reference: 118051676862695
+Type: TRADE
+*** PnL (size): -0.36 EURd ***
+Instrument: BTCUSD
+Size (PnL): -0.36 EURd
+dealId: 000940dd-0055-311e-0000-00008317888c
+
+--- TRADE Transaction #17 ---
+Date: 2026-01-27T09:30:36.488
+Date UTC: 2026-01-27T02:30:36.488
+Reference: 118003624818086
+Type: TRADE
+*** PnL (size): -0.24 EURd ***
+Instrument: BTCUSD
+Size (PnL): -0.24 EURd
+dealId: 000940dd-0055-311e-0000-000083176fef
+
+--- TRADE Transaction #18 ---
+Date: 2026-01-27T09:28:46.974
+Date UTC: 2026-01-27T02:28:46.974
+Reference: 118003509473848
+Type: TRADE
+*** PnL (size): -0.45 EURd ***
+Instrument: BTCUSD
+Size (PnL): -0.45 EURd
+dealId: 000940dd-0055-311e-0000-000083176fe4
+
+--- TRADE Transaction #19 ---
+Date: 2026-01-27T08:40:39.444
+Date UTC: 2026-01-27T01:40:39.444
+Reference: 118000482215983
+Type: TRADE
+*** PnL (size): -0.84 EURd ***
+Instrument: BTCUSD
+Size (PnL): -0.84 EURd
+dealId: 000940dd-0055-311e-0000-000083176e9f
+
+--- TRADE Transaction #20 ---
+Date: 2026-01-27T08:35:33.476
+Date UTC: 2026-01-27T01:35:33.476
+Reference: 118000161349856
+Type: TRADE
+*** PnL (size): -0.74 EURd ***
+Instrument: GOLD
+Size (PnL): -0.74 EURd
+dealId: 00601567-0055-311e-0000-000083ee27cb
+
+--- TRADE Transaction #21 ---
+Date: 2026-01-27T08:32:56.098
+Date UTC: 2026-01-27T01:32:56.098
+Reference: 117999996722231
+Type: TRADE
+*** PnL (size): -1.31 EURd ***
+Instrument: GOLD
+Size (PnL): -1.31 EURd
+dealId: 00601567-0055-311e-0000-000083ee2706
+
+--- TRADE Transaction #22 ---
+Date: 2026-01-27T08:19:24.260
+Date UTC: 2026-01-27T01:19:24.260
+Reference: 117999145272469
+Type: TRADE
+*** PnL (size): -0.26 EURd ***
+Instrument: GOLD
+Size (PnL): -0.26 EURd
+dealId: 00601567-0055-311e-0000-000083ee23a7
+
+--- TRADE Transaction #23 ---
+Date: 2026-01-27T08:19:23.753
+Date UTC: 2026-01-27T01:19:23.753
+Reference: 117999144223889
+Type: TRADE
+*** PnL (size): -7.62 EURd ***
+Instrument: GOLD
+Size (PnL): -7.62 EURd
+dealId: 00601567-0055-311e-0000-000083ee2232
+
+--- TRADE Transaction #24 ---
+Date: 2026-01-27T08:15:28.114
+Date UTC: 2026-01-27T01:15:28.114
+Reference: 117998897805441
+Type: TRADE
+*** PnL (size): 15.35 EURd ***
+Instrument: GOLD
+Size (PnL): 15.35 EURd
+dealId: 00601567-0055-311e-0000-000083ee1f13
+
+--- TRADE Transaction #25 ---
+Date: 2026-01-27T08:11:23.237
+Date UTC: 2026-01-27T01:11:23.237
+Reference: 117998640899877
+Type: TRADE
+*** PnL (size): -24.28 EURd ***
+Instrument: GOLD
+Size (PnL): -24.28 EURd
+dealId: 00601567-0055-311e-0000-000083ed5711
+
+--- TRADE Transaction #26 ---
+Date: 2026-01-27T00:45:11.992
+Date UTC: 2026-01-26T17:45:11.992
+Reference: 117970568402261
+Type: TRADE
+*** PnL (size): -0.46 EURd ***
+Instrument: GOLD
+Size (PnL): -0.46 EURd
+dealId: 00601567-0055-311e-0000-000083ed428a
+
+--- TRADE Transaction #27 ---
+Date: 2026-01-27T00:25:07.140
+Date UTC: 2026-01-26T17:25:07.140
+Reference: 117969305892186
+Type: TRADE
+*** PnL (size): 0.39 EURd ***
+Instrument: GOLD
+Size (PnL): 0.39 EURd
+dealId: 00601567-0055-311e-0000-000083ed365f
+
+--- TRADE Transaction #28 ---
+Date: 2026-01-27T00:13:57.277
+Date UTC: 2026-01-26T17:13:57.277
+Reference: 117968603332831
+Type: TRADE
+*** PnL (size): 0.75 EURd ***
+Instrument: GOLD
+Size (PnL): 0.75 EURd
+dealId: 00601567-0055-311e-0000-000083ed3081
+
+--- TRADE Transaction #29 ---
+Date: 2026-01-27T00:10:27.598
+Date UTC: 2026-01-26T17:10:27.598
+Reference: 117968383127533
+Type: TRADE
+*** PnL (size): 0.61 EURd ***
+Instrument: GOLD
+Size (PnL): 0.61 EURd
+dealId: 00601567-0055-311e-0000-000083ed2e6d
+
+--- TRADE Transaction #30 ---
+Date: 2026-01-27T00:10:27.080
+Date UTC: 2026-01-26T17:10:27.080
+Reference: 117968383127528
+Type: TRADE
+*** PnL (size): -3.44 EURd ***
+Instrument: GOLD
+Size (PnL): -3.44 EURd
+dealId: 00601567-0055-311e-0000-000083ed2acd
+
+--- TRADE Transaction #31 ---
+Date: 2026-01-26T23:39:06.823
+Date UTC: 2026-01-26T16:39:06.823
+Reference: 117966410850946
+Type: TRADE
+*** PnL (size): 0.63 EURd ***
+Instrument: GOLD
+Size (PnL): 0.63 EURd
+dealId: 00601567-0055-311e-0000-000083ed1a2f
+
+--- TRADE Transaction #32 ---
+Date: 2026-01-26T08:53:44.366
+Date UTC: 2026-01-26T01:53:44.366
+Reference: 117910708356976
+Type: TRADE
+*** PnL (size): -0.82 EURd ***
+Instrument: BTCUSD
+Size (PnL): -0.82 EURd
+dealId: 000940dd-0055-311e-0000-000083172d56
+
+--- TRADE Transaction #33 ---
+Date: 2026-01-26T08:53:20.200
+Date UTC: 2026-01-26T01:53:20.200
+Reference: 117910683190713
+Type: TRADE
+*** PnL (size): 0.06 EURd ***
+Instrument: BTCUSD
+Size (PnL): 0.06 EURd
+dealId: 000940dd-0055-311e-0000-000083172d48
+
+--- TRADE Transaction #34 ---
+Date: 2026-01-25T17:35:40.595
+Date UTC: 2026-01-25T10:35:40.595
+Reference: 117852948549981
+Type: TRADE
+*** PnL (size): 0.93 EURd ***
+Instrument: BTCUSD
+Size (PnL): 0.93 EURd
+dealId: 000940dd-0055-311e-0000-00008316d56e
+
+--- TRADE Transaction #35 ---
+Date: 2026-01-25T17:35:39.919
+Date UTC: 2026-01-25T10:35:39.919
+Reference: 117852947501404
+Type: TRADE
+*** PnL (size): 0.93 EURd ***
+Instrument: BTCUSD
+Size (PnL): 0.93 EURd
+dealId: 000940dd-0055-311e-0000-00008316d56c
+
+--- TRADE Transaction #36 ---
+Date: 2026-01-25T17:35:39.267
+Date UTC: 2026-01-25T10:35:39.267
+Reference: 117852947501403
+Type: TRADE
+*** PnL (size): 0.93 EURd ***
+Instrument: BTCUSD
+Size (PnL): 0.93 EURd
+dealId: 000940dd-0055-311e-0000-00008316d56a
+
+--- TRADE Transaction #37 ---
+Date: 2026-01-25T17:35:38.613
+Date UTC: 2026-01-25T10:35:38.613
+Reference: 117852946452826
+Type: TRADE
+*** PnL (size): 0.92 EURd ***
+Instrument: BTCUSD
+Size (PnL): 0.92 EURd
+dealId: 000940dd-0055-311e-0000-00008316d568
+
+--- TRADE Transaction #38 ---
+Date: 2026-01-25T17:35:37.949
+Date UTC: 2026-01-25T10:35:37.949
+Reference: 117852945404249
+Type: TRADE
+*** PnL (size): 0.94 EURd ***
+Instrument: BTCUSD
+Size (PnL): 0.94 EURd
+dealId: 000940dd-0055-311e-0000-00008316d566
+
+--- TRADE Transaction #39 ---
+Date: 2026-01-25T17:35:37.266
+Date UTC: 2026-01-25T10:35:37.266
+Reference: 117852945404247
+Type: TRADE
+*** PnL (size): 0.99 EURd ***
+Instrument: BTCUSD
+Size (PnL): 0.99 EURd
+dealId: 000940dd-0055-311e-0000-00008316d564
+
+--- TRADE Transaction #40 ---
+Date: 2026-01-25T17:35:36.588
+Date UTC: 2026-01-25T10:35:36.588
+Reference: 117852944355670
+Type: TRADE
+*** PnL (size): 0.99 EURd ***
+Instrument: BTCUSD
+Size (PnL): 0.99 EURd
+dealId: 000940dd-0055-311e-0000-00008316d562
+
+--- TRADE Transaction #41 ---
+Date: 2026-01-25T17:35:35.934
+Date UTC: 2026-01-25T10:35:35.934
+Reference: 117852943307093
+Type: TRADE
+*** PnL (size): 0.99 EURd ***
+Instrument: BTCUSD
+Size (PnL): 0.99 EURd
+dealId: 000940dd-0055-311e-0000-00008316d560
+
+--- TRADE Transaction #42 ---
+Date: 2026-01-25T17:35:35.258
+Date UTC: 2026-01-25T10:35:35.258
+Reference: 117852943307091
+Type: TRADE
+*** PnL (size): 1.0 EURd ***
+Instrument: BTCUSD
+Size (PnL): 1.0 EURd
+dealId: 000940dd-0055-311e-0000-00008316d55e
+
+--- TRADE Transaction #43 ---
+Date: 2026-01-25T17:35:34.586
+Date UTC: 2026-01-25T10:35:34.586
+Reference: 117852942258513
+Type: TRADE
+*** PnL (size): 1.02 EURd ***
+Instrument: BTCUSD
+Size (PnL): 1.02 EURd
+dealId: 000940dd-0055-311e-0000-00008316d55c
+
+--- TRADE Transaction #44 ---
+Date: 2026-01-25T12:16:01.192
+Date UTC: 2026-01-25T05:16:01.192
+Reference: 117832837892864
+Type: TRADE
+*** PnL (size): -0.48 EURd ***
+Instrument: BTCUSD
+Size (PnL): -0.48 EURd
+dealId: 000940dd-0055-311e-0000-00008316c5a9
+
+--- TRADE Transaction #45 ---
+Date: 2026-01-25T12:16:00.500
+Date UTC: 2026-01-25T05:16:00.500
+Reference: 117832836844287
+Type: TRADE
+*** PnL (size): -0.47 EURd ***
+Instrument: BTCUSD
+Size (PnL): -0.47 EURd
+dealId: 000940dd-0055-311e-0000-00008316c5a4
+
+--- TRADE Transaction #46 ---
+Date: 2026-01-25T12:15:59.843
+Date UTC: 2026-01-25T05:15:59.843
+Reference: 117832835795710
+Type: TRADE
+*** PnL (size): -0.47 EURd ***
+Instrument: BTCUSD
+Size (PnL): -0.47 EURd
+dealId: 000940dd-0055-311e-0000-00008316c5a2
+
+--- TRADE Transaction #47 ---
+Date: 2026-01-25T12:15:59.173
+Date UTC: 2026-01-25T05:15:59.173
+Reference: 117832835795709
+Type: TRADE
+*** PnL (size): -0.48 EURd ***
+Instrument: BTCUSD
+Size (PnL): -0.48 EURd
+dealId: 000940dd-0055-311e-0000-00008316c5a0
+
+--- TRADE Transaction #48 ---
+Date: 2026-01-25T12:15:58.465
+Date UTC: 2026-01-25T05:15:58.465
+Reference: 117832834747132
+Type: TRADE
+*** PnL (size): -0.46 EURd ***
+Instrument: BTCUSD
+Size (PnL): -0.46 EURd
+dealId: 000940dd-0055-311e-0000-00008316c59e
+
+--- TRADE Transaction #49 ---
+Date: 2026-01-24T18:20:13.122
+Date UTC: 2026-01-24T11:20:13.122
+Reference: 117765154488080
+Type: TRADE
+*** PnL (size): -0.36 EURd ***
+Instrument: BTCUSD
+Size (PnL): -0.36 EURd
+dealId: 000940dd-0055-311e-0000-000083168ca3
+
+--- TRADE Transaction #50 ---
+Date: 2026-01-24T18:20:12.438
+Date UTC: 2026-01-24T11:20:12.438
+Reference: 117765153439503
+Type: TRADE
+*** PnL (size): -0.36 EURd ***
+Instrument: BTCUSD
+Size (PnL): -0.36 EURd
+dealId: 000940dd-0055-311e-0000-000083168ca1
+
+--- TRADE Transaction #51 ---
+Date: 2026-01-24T18:20:11.771
+Date UTC: 2026-01-24T11:20:11.771
+Reference: 117765152390925
+Type: TRADE
+*** PnL (size): -0.43 EURd ***
+Instrument: BTCUSD
+Size (PnL): -0.43 EURd
+dealId: 000940dd-0055-311e-0000-000083168c9c
+
+--- TRADE Transaction #52 ---
+Date: 2026-01-23T12:37:13.885
+Date UTC: 2026-01-23T05:37:13.885
+Reference: 117652977839616
+Type: TRADE
+*** PnL (size): -0.65 EURd ***
+Instrument: BTCUSD
+Size (PnL): -0.65 EURd
+dealId: 000940dd-0055-311e-0000-0000831639e1
+
+--- TRADE Transaction #53 ---
+Date: 2026-01-22T19:53:11.794
+Date UTC: 2026-01-22T12:53:11.794
+Reference: 117589809494415
+Type: TRADE
+*** PnL (size): -0.28 EURd ***
+Instrument: BTCUSD
+Size (PnL): -0.28 EURd
+dealId: 000940dd-0055-311e-0000-00008315ff31
+
+--- TRADE Transaction #54 ---
+Date: 2026-01-22T19:53:11.241
+Date UTC: 2026-01-22T12:53:11.241
+Reference: 117589809494412
+Type: TRADE
+*** PnL (size): -0.32 EURd ***
+Instrument: BTCUSD
+Size (PnL): -0.32 EURd
+dealId: 000940dd-0055-311e-0000-00008315ff2d

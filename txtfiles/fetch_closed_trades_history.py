@@ -1,0 +1,729 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Fetch Closed Trades History from Capital.com API
+GUI tool to fetch account activity history for all accounts and save to .txt file.
+"""
+
+import os
+import sys
+import logging
+from pathlib import Path
+
+_ROOT = Path(__file__).resolve().parent.parent
+if str(_ROOT) not in sys.path:
+    sys.path.insert(0, str(_ROOT))
+import json
+from datetime import datetime, timedelta
+from typing import Dict, Any, List
+import tkinter as tk
+from tkinter import ttk, messagebox
+
+# Try to use dateutil, fallback to manual parsing
+try:
+    from dateutil import parser as date_parser
+    HAS_DATEUTIL = True
+    parse_date_func = date_parser.parse
+except ImportError:
+    HAS_DATEUTIL = False
+    def parse_date_func(date_str):
+        """Simple date parser for YYYY-MM-DDTHH:MM:SS format"""
+        try:
+            return datetime.strptime(date_str, "%Y-%m-%dT%H:%M:%S")
+        except ValueError:
+            try:
+                return datetime.strptime(date_str, "%Y-%m-%d %H:%M:%S")
+            except ValueError:
+                return datetime.strptime(date_str, "%Y-%m-%d")
+
+import requests
+from src.capital_api import CapitalComAPI
+
+try:
+    from src.config import API_BASE_URL
+except ImportError:
+    API_BASE_URL = "http://localhost/sinegu-api"
+
+# Get the script's directory (project root)
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+OUTPUT_DIR = os.path.join(SCRIPT_DIR, "txtfiles")
+LOG_FILE = os.path.join(SCRIPT_DIR, "trades-log.txt")
+
+# Ensure directories exist
+os.makedirs(OUTPUT_DIR, exist_ok=True)
+
+# Setup logging
+logging.basicConfig(
+    level=logging.INFO,
+    format='%(asctime)s - %(levelname)s - [%(name)s] %(message)s',
+    handlers=[
+        logging.FileHandler(LOG_FILE, encoding='utf-8'),
+        logging.StreamHandler()
+    ]
+)
+
+logger = logging.getLogger("fetch_closed_trades_history")
+
+
+def load_accounts_from_api() -> Dict[str, Dict[str, Any]]:
+    """
+    Load all accounts from the database via PHP API.
+    Returns a dictionary mapping account_name to account config.
+    """
+    url = f"{API_BASE_URL}/flask/fetch_accounts.php"
+    try:
+        resp = requests.get(url, timeout=10)
+        resp.raise_for_status()
+        payload = resp.json()
+    except Exception as exc:
+        logger.critical(f"❌ Unable to load accounts from API ({url}): {exc}")
+        return {}
+
+    accounts = {}
+    for user in payload.get("users", []):
+        name = user.get("name")
+        if not name:
+            continue
+        accounts[name] = {
+            "id": user.get("id"),
+            "api_key": user.get("api_key"),
+            "identifier": user.get("email"),
+            "password": user.get("password"),
+            "demo": bool(user.get("demo")),
+            "enabled": bool(user.get("enabled", 1)),
+            "broker_accountID": user.get("broker_accountID"),
+            "uni_id": user.get("uni_id"),
+        }
+
+    if not accounts:
+        logger.warning("⚠️ No accounts returned by API")
+        return {}
+
+    logger.info(f"✅ Loaded {len(accounts)} accounts from API")
+    return accounts
+
+
+def fetch_account_activity(api: CapitalComAPI, from_date: str, to_date: str, account_name: str) -> List[Dict[str, Any]]:
+    """
+    Fetch account activity history from Capital.com API.
+    
+    Args:
+        api: CapitalComAPI instance (must be logged in)
+        from_date: Start date in format YYYY-MM-DDTHH:MM:SS
+        to_date: End date in format YYYY-MM-DDTHH:MM:SS
+        account_name: Account name for logging
+    
+    Returns:
+        List of activity records
+    """
+    try:
+        # Build URL with query parameters
+        # Filter: Exclude POSITION and DEALER source, get EXECUTED activities
+        # We'll filter out WORKING_ORDER (entry orders) in Python and only keep trades with PnL
+        url = f"{api.base_url}/api/v1/history/activity"
+        params = {
+            "from": from_date,
+            "to": to_date,
+            "detailed": "true",
+            "filter": "source!=DEALER;type!=POSITION;status==EXECUTED"
+        }
+        
+        headers = api._auth_headers()
+        
+        logger.info(f"[{account_name}] Fetching activity from {from_date} to {to_date}")
+        resp = requests.get(url, params=params, headers=headers, timeout=30)
+        
+        if resp.status_code == 401:
+            logger.error(f"[{account_name}] ❌ Authentication failed - login may have expired")
+            return []
+        
+        if resp.status_code != 200:
+            logger.error(f"[{account_name}] ❌ Failed to fetch activity: {resp.status_code} {resp.text}")
+            return []
+        
+        data = resp.json()
+        
+        # The API returns activities in a specific format
+        # Response can be: {"activities": [...]} or just a list
+        if isinstance(data, list):
+            activities = data
+        else:
+            activities = data.get("activities", [])
+        
+        if not activities:
+            logger.info(f"[{account_name}] ⚠️ No activities found in date range")
+            return []
+        
+        # Filter to only include closed trades with PnL (exit trades, not entry orders)
+        # WORKING_ORDER = entry order (we want to exclude these)
+        # Closed trades typically have PnL in detailed section
+        trades_with_pnl = []
+        for activity in activities:
+            activity_type = activity.get('type', '')
+            
+            # Skip WORKING_ORDER types - these are entry orders, not closed trades
+            if activity_type == 'WORKING_ORDER':
+                logger.debug(f"[{account_name}] Skipping WORKING_ORDER (entry order): {activity.get('dealId', 'N/A')}")
+                continue
+            
+            # Skip EDIT_STOP_AND_LIMIT - these are order modifications, not closes
+            if activity_type == 'EDIT_STOP_AND_LIMIT':
+                continue
+            
+            # Check if this activity has PnL in detailed section
+            detailed = activity.get('detailed', {})
+            has_pnl = False
+            pnl_value = None
+            
+            if isinstance(detailed, dict):
+                # Look for PnL indicators in detailed section
+                # Common PnL field names in Capital.com API
+                for pnl_key in ['profit', 'profitLoss', 'pnl', 'profitAndLoss', 'level', 'profitLossInBaseCurrency']:
+                    if pnl_key in detailed:
+                        pnl_value = detailed[pnl_key]
+                        if pnl_value is not None:
+                            try:
+                                pnl_float = float(pnl_value)
+                                # Include trades with any PnL value (including 0)
+                                has_pnl = True
+                                break
+                            except (ValueError, TypeError):
+                                pass
+                
+                # Also check for dealReference or action that indicates a close
+                # Closed positions often have 'dealReference' or 'action' = 'CLOSE'
+                if not has_pnl:
+                    action = detailed.get('action', '').upper()
+                    if action in ['CLOSE', 'CLOSED', 'DELETE']:
+                        # This looks like a position close, include it even without explicit PnL
+                        has_pnl = True
+                        logger.debug(f"[{account_name}] Found close action without explicit PnL: {activity.get('dealId', 'N/A')}")
+            
+            # If we found PnL or it's a close action, include this trade
+            if has_pnl:
+                trades_with_pnl.append(activity)
+            else:
+                logger.debug(f"[{account_name}] Skipping activity without PnL: type={activity_type}, dealId={activity.get('dealId', 'N/A')}")
+        
+        logger.info(f"[{account_name}] ✅ Fetched {len(activities)} activities, filtered to {len(trades_with_pnl)} closed trades with PnL")
+        return trades_with_pnl
+        
+    except Exception as exc:
+        logger.error(f"[{account_name}] ❌ Error fetching activity: {exc}", exc_info=True)
+        return []
+
+
+def format_activity_for_file(activities: List[Dict[str, Any]], account_name: str, account_info: Dict[str, Any]) -> str:
+    """
+    Format activity data as a readable text string.
+    """
+    lines = []
+    lines.append("=" * 80)
+    lines.append(f"Account: {account_name}")
+    lines.append(f"Email: {account_info.get('identifier', 'N/A')}")
+    lines.append(f"Account ID: {account_info.get('id', 'N/A')}")
+    lines.append(f"Demo: {'Yes' if account_info.get('demo') else 'No'}")
+    lines.append(f"Total Closed Trades (with PnL): {len(activities)}")
+    lines.append("=" * 80)
+    lines.append("")
+    
+    for idx, activity in enumerate(activities, 1):
+        lines.append(f"--- Closed Trade #{idx} ---")
+        lines.append(f"Date: {activity.get('date', 'N/A')}")
+        lines.append(f"Date UTC: {activity.get('dateUTC', 'N/A')}")
+        lines.append(f"Deal ID: {activity.get('dealId', 'N/A')}")
+        lines.append(f"Epic: {activity.get('epic', 'N/A')}")
+        lines.append(f"Type: {activity.get('type', 'N/A')}")
+        lines.append(f"Status: {activity.get('status', 'N/A')}")
+        lines.append(f"Source: {activity.get('source', 'N/A')}")
+        
+        # Add detailed information if available (this should contain PnL)
+        if activity.get('detailed'):
+            detailed = activity.get('detailed', {})
+            if isinstance(detailed, dict):
+                # Highlight PnL fields
+                pnl_found = False
+                for pnl_key in ['profit', 'profitLoss', 'pnl', 'level', 'profitAndLoss']:
+                    if pnl_key in detailed:
+                        pnl_value = detailed[pnl_key]
+                        lines.append(f"  *** PnL ({pnl_key}): {pnl_value} ***")
+                        pnl_found = True
+                
+                # Add other detailed fields
+                for key, value in detailed.items():
+                    if key not in ['profit', 'profitLoss', 'pnl', 'level', 'profitAndLoss']:
+                        lines.append(f"  {key}: {value}")
+                
+                if not pnl_found:
+                    lines.append("  ⚠️ Warning: PnL not found in detailed section")
+        
+        # Add channel information
+        if activity.get('channel'):
+            lines.append(f"Channel: {activity.get('channel')}")
+        
+        lines.append("")
+    
+    return "\n".join(lines)
+
+
+def save_to_file(content: str, account_name: str, from_date: str, to_date: str) -> str:
+    """
+    Save content to a text file.
+    Returns the file path.
+    """
+    # Create filename with account name and date range
+    safe_account_name = "".join(c for c in account_name if c.isalnum() or c in (' ', '-', '_')).strip()
+    safe_from = from_date.replace(':', '-').replace('T', '_')
+    safe_to = to_date.replace(':', '-').replace('T', '_')
+    
+    filename = f"{safe_account_name}_{safe_from}_to_{safe_to}.txt"
+    filepath = os.path.join(OUTPUT_DIR, filename)
+    
+    try:
+        with open(filepath, 'w', encoding='utf-8') as f:
+            f.write(content)
+        logger.info(f"✅ Saved to: {filepath}")
+        return filepath
+    except Exception as exc:
+        logger.error(f"❌ Failed to save file {filepath}: {exc}")
+        return ""
+
+
+class ClosedTradesFetcherGUI:
+    def __init__(self, root):
+        self.root = root
+        self.root.title("Fetch Closed Trades History")
+        self.root.geometry("650x550")
+        self.root.resizable(False, False)
+        
+        # Date variables for pickers
+        self.from_year = tk.IntVar()
+        self.from_month = tk.IntVar()
+        self.from_day = tk.IntVar()
+        self.from_hour = tk.IntVar()
+        self.from_minute = tk.IntVar()
+        self.from_second = tk.IntVar()
+        
+        self.to_year = tk.IntVar()
+        self.to_month = tk.IntVar()
+        self.to_day = tk.IntVar()
+        self.to_hour = tk.IntVar()
+        self.to_minute = tk.IntVar()
+        self.to_second = tk.IntVar()
+        
+        # Formatted date strings (read-only display)
+        self.from_date_var = tk.StringVar()
+        self.to_date_var = tk.StringVar()
+        
+        # Set default dates (today, 1 day range)
+        now = datetime.now()
+        yesterday = now - timedelta(days=1)
+        
+        self.set_from_date(yesterday)
+        self.set_to_date(now)
+        
+        # Track widgets for validation
+        self.from_widgets = {}
+        self.to_widgets = {}
+        
+        self.setup_ui()
+        self.update_formatted_dates()
+        
+    def set_from_date(self, dt: datetime):
+        """Set from date components."""
+        self.from_year.set(dt.year)
+        self.from_month.set(dt.month)
+        self.from_day.set(dt.day)
+        self.from_hour.set(dt.hour)
+        self.from_minute.set(dt.minute)
+        self.from_second.set(dt.second)
+        
+    def set_to_date(self, dt: datetime):
+        """Set to date components."""
+        self.to_year.set(dt.year)
+        self.to_month.set(dt.month)
+        self.to_day.set(dt.day)
+        self.to_hour.set(dt.hour)
+        self.to_minute.set(dt.minute)
+        self.to_second.set(dt.second)
+        
+    def get_from_datetime(self) -> datetime:
+        """Get from date as datetime object."""
+        try:
+            return datetime(
+                self.from_year.get(),
+                self.from_month.get(),
+                self.from_day.get(),
+                self.from_hour.get(),
+                self.from_minute.get(),
+                self.from_second.get()
+            )
+        except ValueError:
+            return datetime.now()
+    
+    def get_to_datetime(self) -> datetime:
+        """Get to date as datetime object."""
+        try:
+            return datetime(
+                self.to_year.get(),
+                self.to_month.get(),
+                self.to_day.get(),
+                self.to_hour.get(),
+                self.to_minute.get(),
+                self.to_second.get()
+            )
+        except ValueError:
+            return datetime.now()
+    
+    def update_formatted_dates(self, *args):
+        """Update formatted date strings when pickers change."""
+        try:
+            from_dt = self.get_from_datetime()
+            to_dt = self.get_to_datetime()
+            
+            self.from_date_var.set(from_dt.strftime("%Y-%m-%dT%H:%M:%S"))
+            self.to_date_var.set(to_dt.strftime("%Y-%m-%dT%H:%M:%S"))
+            
+            # Validate and show range info
+            self.validate_range()
+        except:
+            pass
+    
+    def validate_range(self):
+        """Validate date range and update info label."""
+        try:
+            from_dt = self.get_from_datetime()
+            to_dt = self.get_to_datetime()
+            
+            diff = to_dt - from_dt
+            diff_seconds = diff.total_seconds()
+            diff_hours = diff_seconds / 3600
+            
+            if diff_seconds < 0:
+                self.range_info_var.set("⚠️ To date must be after From date")
+                self.range_info_label.config(foreground="red")
+            elif diff_seconds > 86400:  # More than 1 day
+                self.range_info_var.set(f"⚠️ Range exceeds 1 day limit ({diff_hours:.1f} hours)")
+                self.range_info_label.config(foreground="red")
+            else:
+                self.range_info_var.set(f"✓ Valid range: {diff_hours:.2f} hours (Max: 24 hours)")
+                self.range_info_label.config(foreground="green")
+        except:
+            self.range_info_var.set("⚠️ Invalid date values")
+            self.range_info_label.config(foreground="red")
+    
+    def update_day_range(self, year_var, month_var, day_var):
+        """Update day spinbox range based on month/year."""
+        try:
+            year = year_var.get()
+            month = month_var.get()
+            
+            # Get last day of month
+            if month == 2:
+                # February - check for leap year
+                if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):
+                    max_day = 29
+                else:
+                    max_day = 28
+            elif month in [4, 6, 9, 11]:
+                max_day = 30
+            else:
+                max_day = 31
+            
+            # Update day spinbox range
+            current_day = day_var.get()
+            if current_day > max_day:
+                day_var.set(max_day)
+            
+            # Note: We can't directly update Spinbox range, but we validate in get_datetime
+        except:
+            pass
+    
+    def create_date_picker(self, parent, row, label_text, year_var, month_var, day_var, hour_var, minute_var, second_var):
+        """Create a date/time picker row."""
+        # Label
+        ttk.Label(parent, text=label_text, font=("Arial", 10, "bold")).grid(
+            row=row, column=0, sticky=tk.W, pady=5
+        )
+        
+        # Date picker frame
+        picker_frame = ttk.Frame(parent)
+        picker_frame.grid(row=row, column=1, sticky=tk.W, padx=10, pady=5)
+        
+        # Year
+        ttk.Label(picker_frame, text="Year:").grid(row=0, column=0, padx=2)
+        year_spin = tk.Spinbox(picker_frame, from_=2020, to=2030, width=6, textvariable=year_var, command=self.update_formatted_dates)
+        year_spin.grid(row=0, column=1, padx=2)
+        
+        # Month
+        ttk.Label(picker_frame, text="Month:").grid(row=0, column=2, padx=2)
+        month_spin = tk.Spinbox(picker_frame, from_=1, to=12, width=4, textvariable=month_var, command=self.update_formatted_dates)
+        month_spin.grid(row=0, column=3, padx=2)
+        
+        # Day
+        ttk.Label(picker_frame, text="Day:").grid(row=0, column=4, padx=2)
+        day_spin = tk.Spinbox(picker_frame, from_=1, to=31, width=4, textvariable=day_var, command=self.update_formatted_dates)
+        day_spin.grid(row=0, column=5, padx=2)
+        
+        # Hour
+        ttk.Label(picker_frame, text="Hour:").grid(row=1, column=0, padx=2, pady=(5, 0))
+        hour_spin = tk.Spinbox(picker_frame, from_=0, to=23, width=4, textvariable=hour_var, command=self.update_formatted_dates)
+        hour_spin.grid(row=1, column=1, padx=2, pady=(5, 0))
+        
+        # Minute
+        ttk.Label(picker_frame, text="Min:").grid(row=1, column=2, padx=2, pady=(5, 0))
+        minute_spin = tk.Spinbox(picker_frame, from_=0, to=59, width=4, textvariable=minute_var, command=self.update_formatted_dates)
+        minute_spin.grid(row=1, column=3, padx=2, pady=(5, 0))
+        
+        # Second
+        ttk.Label(picker_frame, text="Sec:").grid(row=1, column=4, padx=2, pady=(5, 0))
+        second_spin = tk.Spinbox(picker_frame, from_=0, to=59, width=4, textvariable=second_var, command=self.update_formatted_dates)
+        second_spin.grid(row=1, column=5, padx=2, pady=(5, 0))
+        
+        # Bind changes (use trace for older Python, trace_add for newer)
+        def update_wrapper(*args):
+            self.update_formatted_dates()
+        
+        for var in [year_var, month_var, day_var, hour_var, minute_var, second_var]:
+            try:
+                # Python 3.7+
+                var.trace_add("write", update_wrapper)
+            except AttributeError:
+                # Python 3.6 and earlier
+                var.trace("w", update_wrapper)
+        
+        # Special handling for year/month to update day range
+        def update_day_wrapper(*args):
+            self.update_day_range(year_var, month_var, day_var)
+            self.update_formatted_dates()
+        
+        try:
+            year_var.trace_add("write", update_day_wrapper)
+            month_var.trace_add("write", update_day_wrapper)
+        except AttributeError:
+            year_var.trace("w", update_day_wrapper)
+            month_var.trace("w", update_day_wrapper)
+        
+        return picker_frame
+        
+    def setup_ui(self):
+        # Main frame
+        main_frame = ttk.Frame(self.root, padding="20")
+        main_frame.grid(row=0, column=0, sticky=(tk.W, tk.E, tk.N, tk.S))
+        
+        # Title
+        title_label = ttk.Label(main_frame, text="Fetch Closed Trades History", font=("Arial", 14, "bold"))
+        title_label.grid(row=0, column=0, columnspan=2, pady=(0, 20))
+        
+        # From date picker
+        self.create_date_picker(
+            main_frame, 1, "From Date & Time:",
+            self.from_year, self.from_month, self.from_day,
+            self.from_hour, self.from_minute, self.from_second
+        )
+        
+        # From date formatted display (read-only)
+        ttk.Label(main_frame, text="Formatted:").grid(row=2, column=0, sticky=tk.W, pady=2)
+        from_formatted = ttk.Entry(main_frame, textvariable=self.from_date_var, width=30, state="readonly")
+        from_formatted.grid(row=2, column=1, sticky=tk.W, padx=10, pady=2)
+        
+        # To date picker
+        self.create_date_picker(
+            main_frame, 3, "To Date & Time:",
+            self.to_year, self.to_month, self.to_day,
+            self.to_hour, self.to_minute, self.to_second
+        )
+        
+        # To date formatted display (read-only)
+        ttk.Label(main_frame, text="Formatted:").grid(row=4, column=0, sticky=tk.W, pady=2)
+        to_formatted = ttk.Entry(main_frame, textvariable=self.to_date_var, width=30, state="readonly")
+        to_formatted.grid(row=4, column=1, sticky=tk.W, padx=10, pady=2)
+        
+        # Range validation info
+        self.range_info_var = tk.StringVar()
+        self.range_info_var.set("Select dates to see range validation")
+        self.range_info_label = ttk.Label(
+            main_frame,
+            textvariable=self.range_info_var,
+            font=("Arial", 9)
+        )
+        self.range_info_label.grid(row=5, column=0, columnspan=2, pady=10)
+        
+        # API limit info
+        limit_info = ttk.Label(
+            main_frame,
+            text="API Limit: Maximum date range is 1 day (24 hours)\nIf range exceeds limit, it will be automatically adjusted.",
+            font=("Arial", 9),
+            foreground="gray",
+            justify=tk.CENTER
+        )
+        limit_info.grid(row=6, column=0, columnspan=2, pady=5)
+        
+        # Buttons frame
+        button_frame = ttk.Frame(main_frame)
+        button_frame.grid(row=7, column=0, columnspan=2, pady=20)
+        
+        # Fetch button
+        self.fetch_button = ttk.Button(button_frame, text="Fetch Data", command=self.fetch_data, width=15)
+        self.fetch_button.pack(side=tk.LEFT, padx=5)
+        
+        # OK/Close button
+        ok_button = ttk.Button(button_frame, text="OK", command=self.close_app, width=15)
+        ok_button.pack(side=tk.LEFT, padx=5)
+        
+    def validate_dates(self) -> bool:
+        """Validate date inputs and enforce 1-day limit."""
+        try:
+            from_dt = self.get_from_datetime()
+            to_dt = self.get_to_datetime()
+            
+            if to_dt < from_dt:
+                messagebox.showerror("Error", "To date must be after From date")
+                return False
+            
+            # Check date range (max 1 day = 86400 seconds)
+            diff_seconds = (to_dt - from_dt).total_seconds()
+            
+            if diff_seconds > 86400:  # More than 1 day
+                # Auto-adjust to exactly 1 day from from_date
+                to_dt = from_dt + timedelta(seconds=86400)
+                self.set_to_date(to_dt)
+                self.update_formatted_dates()
+                messagebox.showwarning(
+                    "Date Range Adjusted",
+                    f"Date range exceeded 1 day limit.\n"
+                    f"Automatically adjusted to:\n"
+                    f"From: {from_dt.strftime('%Y-%m-%dT%H:%M:%S')}\n"
+                    f"To: {to_dt.strftime('%Y-%m-%dT%H:%M:%S')}"
+                )
+            
+            return True
+            
+        except ValueError as exc:
+            messagebox.showerror("Error", f"Invalid date values: {exc}")
+            return False
+        except Exception as exc:
+            messagebox.showerror("Error", f"Error validating dates: {exc}")
+            return False
+    
+    def fetch_data(self):
+        """Fetch closed trades for all accounts."""
+        if not self.validate_dates():
+            return
+        
+        from_date_str = self.from_date_var.get().strip()
+        to_date_str = self.to_date_var.get().strip()
+        
+        # Disable fetch button during operation
+        self.fetch_button.config(state="disabled")
+        
+        try:
+            print("\n" + "=" * 80)
+            print("Starting Closed Trades History Fetch")
+            print("=" * 80)
+            print(f"Date Range: {from_date_str} to {to_date_str}")
+            print("")
+            
+            # Load accounts
+            print("Loading accounts from API...")
+            accounts = load_accounts_from_api()
+            
+            if not accounts:
+                print("❌ No accounts found")
+                messagebox.showerror("Error", "No accounts found")
+                return
+            
+            print(f"✅ Loaded {len(accounts)} accounts")
+            print("")
+            
+            successful = 0
+            failed = 0
+            
+            # Process each account
+            for account_name, account_config in accounts.items():
+                if not account_config.get("enabled", True):
+                    print(f"[{account_name}] ⏭️ Account disabled, skipping")
+                    continue
+                
+                print(f"[{account_name}] Processing...")
+                
+                try:
+                    # Create API instance and login
+                    api = CapitalComAPI(
+                        account_config["api_key"],
+                        account_config["identifier"],
+                        account_config["password"],
+                        account_config.get("demo", False),
+                        account_name=account_name
+                    )
+                    
+                    if not api.login():
+                        print(f"[{account_name}] ❌ Login failed")
+                        failed += 1
+                        continue
+                    
+                    # Fetch activity
+                    activities = fetch_account_activity(api, from_date_str, to_date_str, account_name)
+                    
+                    if activities:
+                        # Format and save to file
+                        content = format_activity_for_file(activities, account_name, account_config)
+                        filepath = save_to_file(content, account_name, from_date_str, to_date_str)
+                        
+                        if filepath:
+                            print(f"[{account_name}] ✅ Success - Saved {len(activities)} activities to file")
+                            successful += 1
+                        else:
+                            print(f"[{account_name}] ❌ Failed to save file")
+                            failed += 1
+                    else:
+                        print(f"[{account_name}] ⚠️ No activities found")
+                        successful += 1  # Not a failure, just no data
+                    
+                except Exception as exc:
+                    print(f"[{account_name}] ❌ Error: {exc}")
+                    failed += 1
+                
+                print("")
+            
+            # Summary
+            print("=" * 80)
+            print(f"Summary: {successful} successful, {failed} failed")
+            print(f"Output directory: {OUTPUT_DIR}")
+            print("=" * 80)
+            print("")
+            
+            messagebox.showinfo(
+                "Complete",
+                f"Fetch complete!\n\nSuccessful: {successful}\nFailed: {failed}\n\nFiles saved to:\n{OUTPUT_DIR}"
+            )
+            
+        except Exception as exc:
+            print(f"❌ Fatal error: {exc}")
+            logger.exception("Fatal error in fetch_data")
+            messagebox.showerror("Error", f"Fatal error: {exc}")
+        
+        finally:
+            # Re-enable fetch button
+            self.fetch_button.config(state="normal")
+    
+    def close_app(self):
+        """Close the application."""
+        self.root.quit()
+        self.root.destroy()
+
+
+def main():
+    """Main entry point."""
+    root = tk.Tk()
+    app = ClosedTradesFetcherGUI(root)
+    root.mainloop()
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception as exc:
+        logger.critical(f"💥 Fatal error: {exc}", exc_info=True)
+        print(f"💥 Fatal error: {exc}")
+        sys.exit(1)

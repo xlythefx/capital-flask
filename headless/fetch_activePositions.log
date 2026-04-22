@@ -1,0 +1,1739 @@
+2026-02-05 10:49:05,140 - INFO - [fetch_active_positions] Starting positions fetcher (infinite loop)
+2026-02-05 10:49:05,141 - INFO - [fetch_active_positions] Log file: C:\Users\Xlythe/Desktop/SineguAuto\fetch_active_positions.log
+2026-02-05 10:49:05,141 - INFO - [fetch_active_positions] API base URL: http://localhost/sinegu-api
+2026-02-05 10:49:05,141 - INFO - [fetch_active_positions] Refresh interval: 60 seconds
+2026-02-05 10:49:05,141 - INFO - [fetch_active_positions] Iteration #1 - Syncing positions for all accounts...
+2026-02-05 10:49:05,148 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-02-05 10:49:05,828 - INFO - [fetch_active_positions] Cleared 3 position(s) for account_id=1 (master)
+2026-02-05 10:49:05,841 - INFO - [fetch_active_positions] Positions reset for master: 4 tickers, 4 total positions
+2026-02-05 10:49:05,841 - INFO - [fetch_active_positions] [master] Positions sync complete (4 positions)
+2026-02-05 10:49:06,348 - INFO - [fetch_active_positions] Iteration #1 complete: 1 successful, 0 failed
+2026-02-05 10:51:22,782 - INFO - [fetch_active_positions] Starting positions fetcher (infinite loop)
+2026-02-05 10:51:22,782 - INFO - [fetch_active_positions] Log file: C:\Users\Xlythe/Desktop/SineguAuto\fetch_active_positions.log
+2026-02-05 10:51:22,782 - INFO - [fetch_active_positions] API base URL: http://localhost/sinegu-api
+2026-02-05 10:51:22,782 - INFO - [fetch_active_positions] Refresh interval: 60 seconds
+2026-02-05 10:51:22,782 - INFO - [fetch_active_positions] Iteration #1 - Syncing positions for all accounts...
+2026-02-05 10:51:22,790 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-02-05 10:51:23,499 - INFO - [fetch_active_positions] Cleared 4 position(s) for account_id=1 (master)
+2026-02-05 10:51:23,513 - INFO - [fetch_active_positions] Positions reset for master: 4 tickers, 4 total positions
+2026-02-05 10:51:23,513 - INFO - [fetch_active_positions] [master] Positions sync complete (4 positions)
+2026-02-05 10:51:24,021 - INFO - [fetch_active_positions] Iteration #1 complete: 1 successful, 0 failed
+2026-02-05 10:52:24,034 - INFO - [fetch_active_positions] Iteration #2 - Syncing positions for all accounts...
+2026-02-05 10:52:24,054 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-02-05 10:52:24,761 - INFO - [fetch_active_positions] Cleared 4 position(s) for account_id=1 (master)
+2026-02-05 10:52:24,796 - INFO - [fetch_active_positions] Positions reset for master: 4 tickers, 4 total positions
+2026-02-05 10:52:24,796 - INFO - [fetch_active_positions] [master] Positions sync complete (4 positions)
+2026-02-05 10:52:25,297 - INFO - [fetch_active_positions] Iteration #2 complete: 1 successful, 0 failed
+2026-02-05 10:53:25,301 - INFO - [fetch_active_positions] Iteration #3 - Syncing positions for all accounts...
+2026-02-05 10:53:25,305 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-02-05 10:53:25,974 - INFO - [fetch_active_positions] Cleared 4 position(s) for account_id=1 (master)
+2026-02-05 10:53:25,987 - INFO - [fetch_active_positions] Positions reset for master: 4 tickers, 4 total positions
+2026-02-05 10:53:25,987 - INFO - [fetch_active_positions] [master] Positions sync complete (4 positions)
+2026-02-05 10:53:26,501 - INFO - [fetch_active_positions] Iteration #3 complete: 1 successful, 0 failed
+2026-02-05 10:54:26,513 - INFO - [fetch_active_positions] Iteration #4 - Syncing positions for all accounts...
+2026-02-05 10:54:26,518 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-02-05 10:54:27,255 - INFO - [fetch_active_positions] Cleared 4 position(s) for account_id=1 (master)
+2026-02-05 10:54:27,267 - INFO - [fetch_active_positions] Positions reset for master: 4 tickers, 4 total positions
+2026-02-05 10:54:27,267 - INFO - [fetch_active_positions] [master] Positions sync complete (4 positions)
+2026-02-05 10:54:27,771 - INFO - [fetch_active_positions] Iteration #4 complete: 1 successful, 0 failed
+2026-02-05 10:55:27,778 - INFO - [fetch_active_positions] Iteration #5 - Syncing positions for all accounts...
+2026-02-05 10:55:27,782 - WARNING - [fetch_active_positions] No accounts returned by API
+2026-02-05 10:55:27,783 - WARNING - [fetch_active_positions] No accounts found, waiting for next iteration...
+2026-02-05 10:56:12,706 - INFO - [fetch_active_positions] Starting positions fetcher (infinite loop)
+2026-02-05 10:56:12,707 - INFO - [fetch_active_positions] Log file: C:\Users\Xlythe/Desktop/SineguAuto\fetch_active_positions.log
+2026-02-05 10:56:12,707 - INFO - [fetch_active_positions] API base URL: http://localhost/sinegu-api
+2026-02-05 10:56:12,707 - INFO - [fetch_active_positions] Refresh interval: 60 seconds
+2026-02-05 10:56:12,707 - INFO - [fetch_active_positions] Iteration #1 - Syncing positions for all accounts...
+2026-02-05 10:56:12,718 - WARNING - [fetch_active_positions] No accounts returned by API
+2026-02-05 10:56:12,720 - WARNING - [fetch_active_positions] No accounts found, waiting for next iteration...
+2026-02-05 10:57:12,728 - INFO - [fetch_active_positions] Iteration #2 - Syncing positions for all accounts...
+2026-02-05 10:57:12,739 - WARNING - [fetch_active_positions] No accounts returned by API
+2026-02-05 10:57:12,739 - WARNING - [fetch_active_positions] No accounts found, waiting for next iteration...
+2026-02-05 10:58:12,740 - INFO - [fetch_active_positions] Iteration #3 - Syncing positions for all accounts...
+2026-02-05 10:58:12,749 - CRITICAL - [fetch_active_positions] Unable to load accounts from API (http://localhost/sinegu-api/flask/fetch_accounts.php): HTTPConnectionPool(host='localhost', port=80): Max retries exceeded with url: /sinegu-api/flask/fetch_accounts.php (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001F7BD6FEA10>: Failed to establish a new connection: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted'))
+2026-02-05 10:58:12,749 - WARNING - [fetch_active_positions] No accounts found, waiting for next iteration...
+2026-02-05 10:59:12,756 - INFO - [fetch_active_positions] Iteration #4 - Syncing positions for all accounts...
+2026-02-05 10:59:12,763 - CRITICAL - [fetch_active_positions] Unable to load accounts from API (http://localhost/sinegu-api/flask/fetch_accounts.php): HTTPConnectionPool(host='localhost', port=80): Max retries exceeded with url: /sinegu-api/flask/fetch_accounts.php (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001F7BD6FEDA0>: Failed to establish a new connection: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted'))
+2026-02-05 10:59:12,763 - WARNING - [fetch_active_positions] No accounts found, waiting for next iteration...
+2026-02-05 11:00:12,763 - INFO - [fetch_active_positions] Iteration #5 - Syncing positions for all accounts...
+2026-02-05 11:00:12,779 - WARNING - [fetch_active_positions] No accounts returned by API
+2026-02-05 11:00:12,780 - WARNING - [fetch_active_positions] No accounts found, waiting for next iteration...
+2026-02-05 11:01:12,780 - INFO - [fetch_active_positions] Iteration #6 - Syncing positions for all accounts...
+2026-02-05 11:01:12,793 - WARNING - [fetch_active_positions] No accounts returned by API
+2026-02-05 11:01:12,793 - WARNING - [fetch_active_positions] No accounts found, waiting for next iteration...
+2026-02-05 11:02:12,807 - INFO - [fetch_active_positions] Iteration #7 - Syncing positions for all accounts...
+2026-02-05 11:02:12,813 - CRITICAL - [fetch_active_positions] Unable to load accounts from API (http://localhost/sinegu-api/flask/fetch_accounts.php): HTTPConnectionPool(host='localhost', port=80): Max retries exceeded with url: /sinegu-api/flask/fetch_accounts.php (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001F7BD6FF2B0>: Failed to establish a new connection: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted'))
+2026-02-05 11:02:12,813 - WARNING - [fetch_active_positions] No accounts found, waiting for next iteration...
+2026-02-05 11:03:12,823 - INFO - [fetch_active_positions] Iteration #8 - Syncing positions for all accounts...
+2026-02-05 11:03:12,840 - WARNING - [fetch_active_positions] No accounts returned by API
+2026-02-05 11:03:12,840 - WARNING - [fetch_active_positions] No accounts found, waiting for next iteration...
+2026-02-05 11:04:12,842 - INFO - [fetch_active_positions] Iteration #9 - Syncing positions for all accounts...
+2026-02-05 11:04:12,847 - CRITICAL - [fetch_active_positions] Unable to load accounts from API (http://localhost/sinegu-api/flask/fetch_accounts.php): HTTPConnectionPool(host='localhost', port=80): Max retries exceeded with url: /sinegu-api/flask/fetch_accounts.php (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001F7BD6FED10>: Failed to establish a new connection: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted'))
+2026-02-05 11:04:12,847 - WARNING - [fetch_active_positions] No accounts found, waiting for next iteration...
+2026-02-05 11:05:12,855 - INFO - [fetch_active_positions] Iteration #10 - Syncing positions for all accounts...
+2026-02-05 11:05:12,868 - WARNING - [fetch_active_positions] No accounts returned by API
+2026-02-05 11:05:12,870 - WARNING - [fetch_active_positions] No accounts found, waiting for next iteration...
+2026-02-05 11:06:12,881 - INFO - [fetch_active_positions] Iteration #11 - Syncing positions for all accounts...
+2026-02-05 11:06:12,894 - WARNING - [fetch_active_positions] No accounts returned by API
+2026-02-05 11:06:12,894 - WARNING - [fetch_active_positions] No accounts found, waiting for next iteration...
+2026-02-05 11:07:12,898 - INFO - [fetch_active_positions] Iteration #12 - Syncing positions for all accounts...
+2026-02-05 11:07:12,916 - WARNING - [fetch_active_positions] No accounts returned by API
+2026-02-05 11:07:12,916 - WARNING - [fetch_active_positions] No accounts found, waiting for next iteration...
+2026-02-05 11:08:12,923 - INFO - [fetch_active_positions] Iteration #13 - Syncing positions for all accounts...
+2026-02-05 11:08:12,935 - WARNING - [fetch_active_positions] No accounts returned by API
+2026-02-05 11:08:12,936 - WARNING - [fetch_active_positions] No accounts found, waiting for next iteration...
+2026-03-23 10:09:05,133 - INFO - [fetch_active_positions] Starting positions fetcher (infinite loop)
+2026-03-23 10:09:05,133 - INFO - [fetch_active_positions] Log file: C:\Users\Xlythe/Desktop/SineguAuto\fetch_active_positions.log
+2026-03-23 10:09:05,133 - INFO - [fetch_active_positions] API base URL: http://localhost/sinegu-api
+2026-03-23 10:09:05,133 - INFO - [fetch_active_positions] Refresh interval: 10 seconds
+2026-03-23 10:09:05,133 - INFO - [fetch_active_positions] Iteration #1 - Syncing positions for all accounts...
+2026-03-23 10:09:05,143 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-03-23 10:09:05,145 - INFO - [root] [Capital.com] Attempting login for anastacia (demo=True)
+2026-03-23 10:09:06,010 - WARNING - [root] [Capital.com] Rate limited (429) for anastacia. Retrying in 10 seconds... (attempt 1/3)
+2026-03-23 10:09:16,014 - INFO - [root] [Capital.com] Attempting login for anastacia (demo=True) (retry 1/2)
+2026-03-23 10:09:16,693 - ERROR - [root] [Capital.com] Login failed for anastacia \u2192 401 {"errorCode":"error.invalid.details"}
+2026-03-23 10:09:16,693 - WARNING - [fetch_active_positions] [master] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-03-23 10:09:17,199 - INFO - [fetch_active_positions] Iteration #1 complete: 1 successful, 0 failed
+2026-03-23 10:09:19,244 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-03-23 10:09:29,251 - INFO - [fetch_active_positions] Iteration #2 - Syncing positions for all accounts...
+2026-03-23 10:09:29,257 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-03-23 10:09:29,257 - INFO - [root] [Capital.com] Attempting login for anastacia (demo=True)
+2026-03-23 10:09:29,929 - WARNING - [root] [Capital.com] Rate limited (429) for anastacia. Retrying in 10 seconds... (attempt 1/3)
+2026-03-23 10:09:39,939 - INFO - [root] [Capital.com] Attempting login for anastacia (demo=True) (retry 1/2)
+2026-03-23 10:09:40,676 - WARNING - [root] [Capital.com] Rate limited (429) for anastacia. Retrying in 10 seconds... (attempt 2/3)
+2026-04-03 14:07:42,648 - INFO - [fetch_active_positions] Starting positions fetcher (infinite loop)
+2026-04-03 14:07:42,648 - INFO - [fetch_active_positions] Log file: C:\Users\Xlythe/Desktop/SineguAuto\fetch_active_positions.log
+2026-04-03 14:07:42,648 - INFO - [fetch_active_positions] API base URL: http://localhost/sinegu-api
+2026-04-03 14:07:42,648 - INFO - [fetch_active_positions] Refresh interval: 10 seconds
+2026-04-03 14:07:42,648 - INFO - [fetch_active_positions] Iteration #1 - Syncing positions for all accounts...
+2026-04-03 14:07:42,657 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-03 14:07:42,659 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-03 14:07:43,484 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-03 14:07:44,214 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-03 14:07:44,240 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-03 14:07:44,240 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-03 14:07:44,753 - INFO - [fetch_active_positions] Iteration #1 complete: 1 successful, 0 failed
+2026-04-03 14:07:46,792 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-03 14:07:56,800 - INFO - [fetch_active_positions] Iteration #2 - Syncing positions for all accounts...
+2026-04-03 14:07:56,805 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-03 14:07:56,805 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-03 14:07:57,635 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-03 14:07:58,393 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-03 14:07:58,419 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-03 14:07:58,420 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-03 14:07:58,922 - INFO - [fetch_active_positions] Iteration #2 complete: 1 successful, 0 failed
+2026-04-03 14:08:00,952 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-03 14:08:10,955 - INFO - [fetch_active_positions] Iteration #3 - Syncing positions for all accounts...
+2026-04-03 14:08:10,960 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-03 14:08:10,960 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-03 14:08:13,019 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-03 14:08:13,777 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-03 14:08:13,801 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-03 14:08:13,801 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-03 14:08:14,308 - INFO - [fetch_active_positions] Iteration #3 complete: 1 successful, 0 failed
+2026-04-03 14:08:16,355 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-03 14:08:26,360 - INFO - [fetch_active_positions] Iteration #4 - Syncing positions for all accounts...
+2026-04-03 14:08:26,365 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-03 14:08:26,365 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-03 14:08:27,186 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-03 14:08:27,971 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-03 14:08:27,995 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-03 14:08:27,995 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-03 14:08:28,508 - INFO - [fetch_active_positions] Iteration #4 complete: 1 successful, 0 failed
+2026-04-03 14:08:30,547 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-03 14:08:40,548 - INFO - [fetch_active_positions] Iteration #5 - Syncing positions for all accounts...
+2026-04-03 14:08:40,553 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-03 14:08:40,553 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-03 14:08:41,362 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-03 14:08:42,114 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-03 14:08:42,138 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-03 14:08:42,138 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-03 14:08:42,651 - INFO - [fetch_active_positions] Iteration #5 complete: 1 successful, 0 failed
+2026-04-03 14:08:44,690 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-21 18:31:12,291 - INFO - [fetch_active_positions] Starting positions fetcher (infinite loop)
+2026-04-21 18:31:12,291 - INFO - [fetch_active_positions] Log file: C:\Users\Xlythe/Desktop/SineguAuto\fetch_active_positions.log
+2026-04-21 18:31:12,291 - INFO - [fetch_active_positions] API base URL: http://localhost/sinegu-api
+2026-04-21 18:31:12,291 - INFO - [fetch_active_positions] Refresh interval: 180 seconds
+2026-04-21 18:31:12,291 - INFO - [fetch_active_positions] Iteration #1 - Syncing positions for all accounts...
+2026-04-21 18:31:12,303 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 18:31:12,305 - INFO - [root] [Capital.com] Attempting login for eliascaffi.ec@gmail.com (demo=False)
+2026-04-21 18:31:13,058 - WARNING - [root] [Capital.com] Rate limited (429) for eliascaffi.ec@gmail.com. Retrying in 10 seconds... (attempt 1/3)
+2026-04-21 18:31:23,064 - INFO - [root] [Capital.com] Attempting login for eliascaffi.ec@gmail.com (demo=False) (retry 1/2)
+2026-04-21 18:31:23,769 - WARNING - [root] [Capital.com] Rate limited (429) for eliascaffi.ec@gmail.com. Retrying in 10 seconds... (attempt 2/3)
+2026-04-21 18:31:33,781 - INFO - [root] [Capital.com] Attempting login for eliascaffi.ec@gmail.com (demo=False) (retry 2/2)
+2026-04-21 18:31:34,530 - ERROR - [root] [Capital.com] Login failed for eliascaffi.ec@gmail.com \u2192 429 {"errorCode":"error.too-many.requests"} (max retries reached)
+2026-04-21 18:31:34,531 - WARNING - [fetch_active_positions] [master] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-21 18:31:35,039 - INFO - [fetch_active_positions] Iteration #1 complete: 1 successful, 0 failed
+2026-04-21 18:36:12,000 - INFO - [fetch_active_positions] Starting positions fetcher (infinite loop)
+2026-04-21 18:36:12,000 - INFO - [fetch_active_positions] Log file: C:\Users\Xlythe/Desktop/SineguAuto\fetch_active_positions.log
+2026-04-21 18:36:12,000 - INFO - [fetch_active_positions] API base URL: http://localhost/sinegu-api
+2026-04-21 18:36:12,000 - INFO - [fetch_active_positions] Refresh interval: 180 seconds
+2026-04-21 18:36:12,001 - INFO - [fetch_active_positions] Iteration #1 - Syncing positions for all accounts...
+2026-04-21 18:36:12,034 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 18:36:12,036 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 18:36:12,954 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 18:36:13,676 - INFO - [fetch_active_positions] Cleared 0 position(s) for account_id=1 (master)
+2026-04-21 18:36:13,733 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-21 18:36:13,734 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-21 18:36:14,239 - INFO - [fetch_active_positions] Iteration #1 complete: 1 successful, 0 failed
+2026-04-21 18:41:25,580 - INFO - [fetch_active_positions] Starting positions fetcher (infinite loop)
+2026-04-21 18:41:25,581 - INFO - [fetch_active_positions] Log file: C:\Users\Xlythe/Desktop/SineguAuto\fetch_active_positions.log
+2026-04-21 18:41:25,581 - INFO - [fetch_active_positions] API base URL: http://localhost/sinegu-api
+2026-04-21 18:41:25,581 - INFO - [fetch_active_positions] Refresh interval: 180 seconds
+2026-04-21 18:41:25,581 - INFO - [fetch_active_positions] Iteration #1 - Syncing positions for all accounts...
+2026-04-21 18:41:25,590 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 18:41:25,592 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 18:41:26,524 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 18:41:27,286 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-21 18:41:27,417 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-21 18:41:27,417 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-21 18:41:27,925 - INFO - [fetch_active_positions] Iteration #1 complete: 1 successful, 0 failed
+2026-04-21 18:41:55,344 - INFO - [fetch_active_positions] Starting positions fetcher (infinite loop)
+2026-04-21 18:41:55,344 - INFO - [fetch_active_positions] Log file: C:\Users\Xlythe/Desktop/SineguAuto\fetch_active_positions.log
+2026-04-21 18:41:55,344 - INFO - [fetch_active_positions] API base URL: http://localhost/sinegu-api
+2026-04-21 18:41:55,344 - INFO - [fetch_active_positions] Refresh interval: 180 seconds
+2026-04-21 18:41:55,344 - INFO - [fetch_active_positions] Iteration #1 - Syncing positions for all accounts...
+2026-04-21 18:41:55,353 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 18:41:55,355 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 18:41:56,170 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 18:41:56,933 - INFO - [fetch_active_positions] Cleared 6 position(s) for account_id=1 (master)
+2026-04-21 18:41:57,013 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-21 18:41:57,013 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-21 18:41:57,519 - INFO - [fetch_active_positions] Iteration #1 complete: 1 successful, 0 failed
+2026-04-21 18:45:01,632 - INFO - [fetch_active_positions] Iteration #2 - Syncing positions for all accounts...
+2026-04-21 18:45:01,637 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 18:45:01,637 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 18:45:02,482 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 18:45:03,266 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-21 18:45:03,375 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-21 18:45:03,375 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-21 18:45:03,884 - INFO - [fetch_active_positions] Iteration #2 complete: 1 successful, 0 failed
+2026-04-21 18:48:08,000 - INFO - [fetch_active_positions] Iteration #3 - Syncing positions for all accounts...
+2026-04-21 18:48:08,008 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 18:48:08,009 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 18:48:08,832 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 18:48:09,576 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-21 18:48:09,699 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-21 18:48:09,699 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-21 18:48:10,207 - INFO - [fetch_active_positions] Iteration #3 complete: 1 successful, 0 failed
+2026-04-21 18:51:14,315 - INFO - [fetch_active_positions] Iteration #4 - Syncing positions for all accounts...
+2026-04-21 18:51:14,320 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 18:51:14,321 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 18:51:15,144 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 18:51:15,905 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-21 18:51:16,037 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-21 18:51:16,037 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-21 18:51:16,542 - INFO - [fetch_active_positions] Iteration #4 complete: 1 successful, 0 failed
+2026-04-21 18:54:20,613 - INFO - [fetch_active_positions] Iteration #5 - Syncing positions for all accounts...
+2026-04-21 18:54:20,631 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 18:54:20,631 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 18:54:21,469 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 18:54:22,243 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-21 18:54:22,367 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-21 18:54:22,367 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-21 18:54:22,878 - INFO - [fetch_active_positions] Iteration #5 complete: 1 successful, 0 failed
+2026-04-21 18:57:26,951 - INFO - [fetch_active_positions] Iteration #6 - Syncing positions for all accounts...
+2026-04-21 18:57:26,956 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 18:57:26,956 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 18:57:27,885 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 18:57:28,651 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-21 18:57:28,759 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-21 18:57:28,759 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-21 18:57:29,271 - INFO - [fetch_active_positions] Iteration #6 complete: 1 successful, 0 failed
+2026-04-21 19:00:33,370 - INFO - [fetch_active_positions] Iteration #7 - Syncing positions for all accounts...
+2026-04-21 19:00:33,389 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:00:33,389 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 19:00:34,260 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 19:00:35,038 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-21 19:00:35,179 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-21 19:00:35,179 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-21 19:00:35,691 - INFO - [fetch_active_positions] Iteration #7 complete: 1 successful, 0 failed
+2026-04-21 19:03:39,793 - INFO - [fetch_active_positions] Iteration #8 - Syncing positions for all accounts...
+2026-04-21 19:03:39,811 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:03:39,812 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 19:03:40,681 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 19:03:41,450 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-21 19:03:41,623 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-21 19:03:41,623 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-21 19:03:42,135 - INFO - [fetch_active_positions] Iteration #8 complete: 1 successful, 0 failed
+2026-04-21 19:03:44,211 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-21 19:06:44,215 - INFO - [fetch_active_positions] Iteration #9 - Syncing positions for all accounts...
+2026-04-21 19:06:44,221 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:06:44,221 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 19:06:45,087 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 19:06:45,854 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-21 19:06:46,004 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-21 19:06:46,004 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-21 19:06:46,507 - INFO - [fetch_active_positions] Iteration #9 complete: 1 successful, 0 failed
+2026-04-21 19:06:48,568 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-21 19:09:48,571 - INFO - [fetch_active_positions] Iteration #10 - Syncing positions for all accounts...
+2026-04-21 19:09:48,589 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:09:48,590 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 19:09:49,472 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 19:09:50,238 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-21 19:09:50,360 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-21 19:09:50,360 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-21 19:09:50,876 - INFO - [fetch_active_positions] Iteration #10 complete: 1 successful, 0 failed
+2026-04-21 19:09:52,919 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-21 19:12:52,925 - INFO - [fetch_active_positions] Iteration #11 - Syncing positions for all accounts...
+2026-04-21 19:12:52,931 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:12:52,931 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 19:12:53,824 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 19:12:54,584 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-21 19:12:54,647 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-21 19:12:54,647 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-21 19:12:55,150 - INFO - [fetch_active_positions] Iteration #11 complete: 1 successful, 0 failed
+2026-04-21 19:12:57,207 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-21 19:15:57,221 - INFO - [fetch_active_positions] Iteration #12 - Syncing positions for all accounts...
+2026-04-21 19:15:57,227 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:15:57,227 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 19:15:58,095 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 19:15:58,841 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-21 19:15:58,915 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-21 19:15:58,915 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-21 19:15:59,427 - INFO - [fetch_active_positions] Iteration #12 complete: 1 successful, 0 failed
+2026-04-21 19:16:01,465 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-21 19:19:01,477 - INFO - [fetch_active_positions] Iteration #13 - Syncing positions for all accounts...
+2026-04-21 19:19:01,496 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:19:01,496 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 19:19:03,344 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 19:19:04,088 - INFO - [fetch_active_positions] Cleared 10 position(s) for account_id=1 (master)
+2026-04-21 19:19:04,260 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 10 total positions
+2026-04-21 19:19:04,260 - INFO - [fetch_active_positions] [master] Positions sync complete (10 positions)
+2026-04-21 19:19:04,771 - INFO - [fetch_active_positions] Iteration #13 complete: 1 successful, 0 failed
+2026-04-21 19:19:06,822 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-21 19:22:06,833 - INFO - [fetch_active_positions] Iteration #14 - Syncing positions for all accounts...
+2026-04-21 19:22:06,866 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:22:06,866 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 19:22:07,775 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 19:22:08,524 - INFO - [fetch_active_positions] Cleared 10 position(s) for account_id=1 (master)
+2026-04-21 19:22:08,695 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 10 total positions
+2026-04-21 19:22:08,695 - INFO - [fetch_active_positions] [master] Positions sync complete (10 positions)
+2026-04-21 19:22:09,203 - INFO - [fetch_active_positions] Iteration #14 complete: 1 successful, 0 failed
+2026-04-21 19:25:13,261 - INFO - [fetch_active_positions] Iteration #15 - Syncing positions for all accounts...
+2026-04-21 19:25:13,266 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:25:13,267 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 19:25:14,404 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 19:25:15,214 - INFO - [fetch_active_positions] Cleared 10 position(s) for account_id=1 (master)
+2026-04-21 19:25:15,401 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 10 total positions
+2026-04-21 19:25:15,401 - INFO - [fetch_active_positions] [master] Positions sync complete (10 positions)
+2026-04-21 19:25:15,916 - INFO - [fetch_active_positions] Iteration #15 complete: 1 successful, 0 failed
+2026-04-21 19:28:20,009 - INFO - [fetch_active_positions] Iteration #16 - Syncing positions for all accounts...
+2026-04-21 19:28:20,013 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:28:20,014 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 19:28:20,870 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 19:28:22,148 - INFO - [fetch_active_positions] Cleared 11 position(s) for account_id=1 (master)
+2026-04-21 19:28:22,347 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 11 total positions
+2026-04-21 19:28:22,347 - INFO - [fetch_active_positions] [master] Positions sync complete (11 positions)
+2026-04-21 19:28:22,856 - INFO - [fetch_active_positions] Iteration #16 complete: 1 successful, 0 failed
+2026-04-21 19:28:24,927 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-21 19:31:24,933 - INFO - [fetch_active_positions] Iteration #17 - Syncing positions for all accounts...
+2026-04-21 19:31:24,939 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:31:25,759 - INFO - [fetch_active_positions] Cleared 12 position(s) for account_id=1 (master)
+2026-04-21 19:31:25,888 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 12 total positions
+2026-04-21 19:31:25,888 - INFO - [fetch_active_positions] [master] Positions sync complete (12 positions)
+2026-04-21 19:31:26,394 - INFO - [fetch_active_positions] Iteration #17 complete: 1 successful, 0 failed
+2026-04-21 19:31:28,453 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-21 19:34:28,453 - INFO - [fetch_active_positions] Iteration #18 - Syncing positions for all accounts...
+2026-04-21 19:34:28,472 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:34:29,468 - INFO - [fetch_active_positions] Cleared 14 position(s) for account_id=1 (master)
+2026-04-21 19:34:29,732 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 14 total positions
+2026-04-21 19:34:29,732 - INFO - [fetch_active_positions] [master] Positions sync complete (14 positions)
+2026-04-21 19:34:30,232 - INFO - [fetch_active_positions] Iteration #18 complete: 1 successful, 0 failed
+2026-04-21 19:34:32,350 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-21 19:37:32,358 - INFO - [fetch_active_positions] Iteration #19 - Syncing positions for all accounts...
+2026-04-21 19:37:32,376 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:37:33,418 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 19:37:33,536 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 19:37:33,536 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 19:37:34,040 - INFO - [fetch_active_positions] Iteration #19 complete: 1 successful, 0 failed
+2026-04-21 19:37:36,085 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-21 19:40:36,096 - INFO - [fetch_active_positions] Iteration #20 - Syncing positions for all accounts...
+2026-04-21 19:40:36,116 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:40:36,116 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 19:40:48,751 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 19:40:49,722 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 19:40:49,836 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 19:40:49,836 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 19:40:50,349 - INFO - [fetch_active_positions] Iteration #20 complete: 1 successful, 0 failed
+2026-04-21 19:43:54,444 - INFO - [fetch_active_positions] Iteration #21 - Syncing positions for all accounts...
+2026-04-21 19:43:54,461 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:43:54,462 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 19:43:56,374 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 19:43:57,380 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 19:43:57,583 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 19:43:57,583 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 19:43:58,098 - INFO - [fetch_active_positions] Iteration #21 complete: 1 successful, 0 failed
+2026-04-21 19:47:02,184 - INFO - [fetch_active_positions] Iteration #22 - Syncing positions for all accounts...
+2026-04-21 19:47:02,202 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:47:02,202 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 19:47:03,097 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 19:47:04,072 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 19:47:04,288 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 19:47:04,289 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 19:47:04,803 - INFO - [fetch_active_positions] Iteration #22 complete: 1 successful, 0 failed
+2026-04-21 19:50:08,892 - INFO - [fetch_active_positions] Iteration #23 - Syncing positions for all accounts...
+2026-04-21 19:50:08,897 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:50:08,897 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 19:50:09,814 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 19:50:10,798 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 19:50:10,918 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 19:50:10,918 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 19:50:11,432 - INFO - [fetch_active_positions] Iteration #23 complete: 1 successful, 0 failed
+2026-04-21 19:53:15,527 - INFO - [fetch_active_positions] Iteration #24 - Syncing positions for all accounts...
+2026-04-21 19:53:15,533 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:53:15,533 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 19:53:17,414 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 19:53:18,429 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 19:53:18,690 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 19:53:18,690 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 19:53:19,202 - INFO - [fetch_active_positions] Iteration #24 complete: 1 successful, 0 failed
+2026-04-21 19:56:23,265 - INFO - [fetch_active_positions] Iteration #25 - Syncing positions for all accounts...
+2026-04-21 19:56:23,283 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:56:23,283 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 19:56:24,123 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 19:56:25,103 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 19:56:25,335 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 19:56:25,335 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 19:56:25,847 - INFO - [fetch_active_positions] Iteration #25 complete: 1 successful, 0 failed
+2026-04-21 19:59:29,950 - INFO - [fetch_active_positions] Iteration #26 - Syncing positions for all accounts...
+2026-04-21 19:59:29,968 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 19:59:29,968 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 19:59:30,896 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 19:59:31,894 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 19:59:32,043 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 19:59:32,043 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 19:59:32,547 - INFO - [fetch_active_positions] Iteration #26 complete: 1 successful, 0 failed
+2026-04-21 20:02:36,622 - INFO - [fetch_active_positions] Iteration #27 - Syncing positions for all accounts...
+2026-04-21 20:02:36,654 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 20:02:36,654 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 20:02:37,541 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 20:02:38,540 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 20:02:38,723 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 20:02:38,724 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 20:02:39,234 - INFO - [fetch_active_positions] Iteration #27 complete: 1 successful, 0 failed
+2026-04-21 20:05:43,332 - INFO - [fetch_active_positions] Iteration #28 - Syncing positions for all accounts...
+2026-04-21 20:05:43,337 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 20:05:43,338 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 20:05:45,278 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 20:05:53,901 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 20:05:54,038 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 20:05:54,038 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 20:05:54,552 - INFO - [fetch_active_positions] Iteration #28 complete: 1 successful, 0 failed
+2026-04-21 20:08:58,654 - INFO - [fetch_active_positions] Iteration #29 - Syncing positions for all accounts...
+2026-04-21 20:08:58,686 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 20:08:58,687 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 20:09:11,161 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 20:09:12,142 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 20:09:12,373 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 20:09:12,373 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 20:09:12,884 - INFO - [fetch_active_positions] Iteration #29 complete: 1 successful, 0 failed
+2026-04-21 20:12:16,979 - INFO - [fetch_active_positions] Iteration #30 - Syncing positions for all accounts...
+2026-04-21 20:12:16,997 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 20:12:16,997 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 20:12:23,452 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 20:12:25,399 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 20:12:25,670 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 20:12:25,670 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 20:12:26,180 - INFO - [fetch_active_positions] Iteration #30 complete: 1 successful, 0 failed
+2026-04-21 20:15:30,281 - INFO - [fetch_active_positions] Iteration #31 - Syncing positions for all accounts...
+2026-04-21 20:15:30,286 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 20:15:30,286 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 20:15:32,733 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 20:15:36,364 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 20:15:36,532 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 20:15:36,532 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 20:15:37,045 - INFO - [fetch_active_positions] Iteration #31 complete: 1 successful, 0 failed
+2026-04-21 20:18:41,172 - INFO - [fetch_active_positions] Iteration #32 - Syncing positions for all accounts...
+2026-04-21 20:18:41,190 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 20:18:41,191 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 20:18:45,587 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 20:18:54,129 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 20:18:54,355 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 20:18:54,355 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 20:18:54,868 - INFO - [fetch_active_positions] Iteration #32 complete: 1 successful, 0 failed
+2026-04-21 20:21:58,955 - INFO - [fetch_active_positions] Iteration #33 - Syncing positions for all accounts...
+2026-04-21 20:21:58,973 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 20:21:58,973 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 20:21:59,846 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 20:22:00,840 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 20:22:01,020 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 20:22:01,020 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 20:22:01,523 - INFO - [fetch_active_positions] Iteration #33 complete: 1 successful, 0 failed
+2026-04-21 20:25:05,636 - INFO - [fetch_active_positions] Iteration #34 - Syncing positions for all accounts...
+2026-04-21 20:25:05,641 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 20:25:05,641 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 20:25:08,011 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 20:25:11,589 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 20:25:11,854 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 20:25:11,854 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 20:25:12,358 - INFO - [fetch_active_positions] Iteration #34 complete: 1 successful, 0 failed
+2026-04-21 20:28:16,463 - INFO - [fetch_active_positions] Iteration #35 - Syncing positions for all accounts...
+2026-04-21 20:28:16,469 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 20:28:16,469 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 20:28:17,367 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 20:28:18,378 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 20:28:18,643 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 20:28:18,643 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 20:28:19,159 - INFO - [fetch_active_positions] Iteration #35 complete: 1 successful, 0 failed
+2026-04-21 20:31:23,253 - INFO - [fetch_active_positions] Iteration #36 - Syncing positions for all accounts...
+2026-04-21 20:31:23,271 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 20:31:23,272 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 20:31:24,149 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 20:31:25,095 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 20:31:25,367 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 20:31:25,368 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 20:31:25,878 - INFO - [fetch_active_positions] Iteration #36 complete: 1 successful, 0 failed
+2026-04-21 20:34:29,980 - INFO - [fetch_active_positions] Iteration #37 - Syncing positions for all accounts...
+2026-04-21 20:34:29,999 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 20:34:29,999 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 20:34:30,888 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 20:34:31,895 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 20:34:32,035 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 20:34:32,035 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 20:34:32,549 - INFO - [fetch_active_positions] Iteration #37 complete: 1 successful, 0 failed
+2026-04-21 20:37:36,654 - INFO - [fetch_active_positions] Iteration #38 - Syncing positions for all accounts...
+2026-04-21 20:37:36,671 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 20:37:36,672 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 20:37:45,082 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 20:37:47,085 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 20:37:47,265 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 20:37:47,265 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 20:37:47,767 - INFO - [fetch_active_positions] Iteration #38 complete: 1 successful, 0 failed
+2026-04-21 20:40:51,869 - INFO - [fetch_active_positions] Iteration #39 - Syncing positions for all accounts...
+2026-04-21 20:40:51,887 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 20:40:51,887 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 20:41:06,892 - ERROR - [root] \u274c login: HTTPSConnectionPool(host='demo-api-capital.backend-capital.com', port=443): Max retries exceeded with url: /api/v1/session (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x00000269A1D50970>, 'Connection to demo-api-capital.backend-capital.com timed out. (connect timeout=15)'))
+2026-04-21 20:41:06,892 - WARNING - [root] [Capital.com] Exception during login for anastacia1289@gmail.com. Retrying in 10 seconds... (attempt 1/3)
+2026-04-21 20:41:16,895 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True) (retry 1/2)
+2026-04-21 20:41:20,342 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com (after 1 retries)
+2026-04-21 20:41:22,366 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 20:41:22,584 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 20:41:22,584 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 20:41:23,097 - INFO - [fetch_active_positions] Iteration #39 complete: 1 successful, 0 failed
+2026-04-21 20:44:27,209 - INFO - [fetch_active_positions] Iteration #40 - Syncing positions for all accounts...
+2026-04-21 20:44:27,214 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 20:44:27,214 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 20:44:29,138 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 20:44:30,078 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 20:44:30,278 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 20:44:30,279 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 20:44:30,791 - INFO - [fetch_active_positions] Iteration #40 complete: 1 successful, 0 failed
+2026-04-21 20:47:34,879 - INFO - [fetch_active_positions] Iteration #41 - Syncing positions for all accounts...
+2026-04-21 20:47:34,897 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 20:47:34,897 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 20:47:35,852 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 20:47:36,838 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 20:47:37,022 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 20:47:37,022 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 20:47:37,531 - INFO - [fetch_active_positions] Iteration #41 complete: 1 successful, 0 failed
+2026-04-21 20:50:41,638 - INFO - [fetch_active_positions] Iteration #42 - Syncing positions for all accounts...
+2026-04-21 20:50:41,657 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 20:50:41,657 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 20:50:42,547 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 20:50:43,514 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 20:50:43,827 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 20:50:43,827 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 20:50:44,339 - INFO - [fetch_active_positions] Iteration #42 complete: 1 successful, 0 failed
+2026-04-21 20:53:48,455 - INFO - [fetch_active_positions] Iteration #43 - Syncing positions for all accounts...
+2026-04-21 20:53:48,462 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 20:53:48,463 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 20:53:49,362 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 20:53:50,337 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 20:53:50,591 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 20:53:50,591 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 20:53:51,102 - INFO - [fetch_active_positions] Iteration #43 complete: 1 successful, 0 failed
+2026-04-21 20:56:55,191 - INFO - [fetch_active_positions] Iteration #44 - Syncing positions for all accounts...
+2026-04-21 20:56:55,197 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 20:56:55,197 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 20:56:56,111 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 20:56:57,173 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 20:56:57,422 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 20:56:57,422 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 20:56:57,936 - INFO - [fetch_active_positions] Iteration #44 complete: 1 successful, 0 failed
+2026-04-21 21:00:02,039 - INFO - [fetch_active_positions] Iteration #45 - Syncing positions for all accounts...
+2026-04-21 21:00:02,045 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:00:02,045 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:00:03,109 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:00:04,081 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:00:04,272 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:00:04,272 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:00:04,778 - INFO - [fetch_active_positions] Iteration #45 complete: 1 successful, 0 failed
+2026-04-21 21:03:08,881 - INFO - [fetch_active_positions] Iteration #46 - Syncing positions for all accounts...
+2026-04-21 21:03:08,900 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:03:08,900 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:03:09,796 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:03:10,762 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:03:11,102 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:03:11,102 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:03:11,611 - INFO - [fetch_active_positions] Iteration #46 complete: 1 successful, 0 failed
+2026-04-21 21:06:15,707 - INFO - [fetch_active_positions] Iteration #47 - Syncing positions for all accounts...
+2026-04-21 21:06:15,712 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:06:15,712 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:06:16,624 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:06:17,626 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:06:17,943 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:06:17,943 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:06:18,451 - INFO - [fetch_active_positions] Iteration #47 complete: 1 successful, 0 failed
+2026-04-21 21:09:22,562 - INFO - [fetch_active_positions] Iteration #48 - Syncing positions for all accounts...
+2026-04-21 21:09:22,579 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:09:22,579 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:09:23,457 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:09:24,499 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:09:24,703 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:09:24,703 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:09:25,212 - INFO - [fetch_active_positions] Iteration #48 complete: 1 successful, 0 failed
+2026-04-21 21:12:29,327 - INFO - [fetch_active_positions] Iteration #49 - Syncing positions for all accounts...
+2026-04-21 21:12:29,333 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:12:29,333 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:12:30,226 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:12:31,237 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:12:31,453 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:12:31,453 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:12:31,963 - INFO - [fetch_active_positions] Iteration #49 complete: 1 successful, 0 failed
+2026-04-21 21:15:36,074 - INFO - [fetch_active_positions] Iteration #50 - Syncing positions for all accounts...
+2026-04-21 21:15:36,080 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:15:36,080 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:15:36,970 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:15:37,938 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:15:38,229 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:15:38,229 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:15:38,740 - INFO - [fetch_active_positions] Iteration #50 complete: 1 successful, 0 failed
+2026-04-21 21:18:42,823 - INFO - [fetch_active_positions] Iteration #51 - Syncing positions for all accounts...
+2026-04-21 21:18:42,842 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:18:42,842 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:18:43,965 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:18:46,742 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:18:46,996 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:18:46,996 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:18:47,504 - INFO - [fetch_active_positions] Iteration #51 complete: 1 successful, 0 failed
+2026-04-21 21:21:51,607 - INFO - [fetch_active_positions] Iteration #52 - Syncing positions for all accounts...
+2026-04-21 21:21:51,614 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:21:51,614 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:21:52,491 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:21:53,475 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:21:53,821 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:21:53,821 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:21:54,330 - INFO - [fetch_active_positions] Iteration #52 complete: 1 successful, 0 failed
+2026-04-21 21:24:58,419 - INFO - [fetch_active_positions] Iteration #53 - Syncing positions for all accounts...
+2026-04-21 21:24:58,441 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:24:58,441 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:24:59,643 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:25:00,616 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:25:00,830 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:25:00,831 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:25:01,345 - INFO - [fetch_active_positions] Iteration #53 complete: 1 successful, 0 failed
+2026-04-21 21:28:05,450 - INFO - [fetch_active_positions] Iteration #54 - Syncing positions for all accounts...
+2026-04-21 21:28:05,456 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:28:05,457 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:28:06,442 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:28:07,434 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:28:07,596 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:28:07,596 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:28:08,110 - INFO - [fetch_active_positions] Iteration #54 complete: 1 successful, 0 failed
+2026-04-21 21:31:12,213 - INFO - [fetch_active_positions] Iteration #55 - Syncing positions for all accounts...
+2026-04-21 21:31:12,220 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:31:12,221 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:31:13,092 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:31:14,002 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:31:14,188 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:31:14,188 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:31:14,700 - INFO - [fetch_active_positions] Iteration #55 complete: 1 successful, 0 failed
+2026-04-21 21:34:18,812 - INFO - [fetch_active_positions] Iteration #56 - Syncing positions for all accounts...
+2026-04-21 21:34:18,820 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:34:18,821 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:34:19,668 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:34:20,639 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:34:20,816 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:34:20,816 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:34:21,322 - INFO - [fetch_active_positions] Iteration #56 complete: 1 successful, 0 failed
+2026-04-21 21:37:25,410 - INFO - [fetch_active_positions] Iteration #57 - Syncing positions for all accounts...
+2026-04-21 21:37:25,417 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:37:25,417 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:37:26,287 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:37:27,209 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:37:27,410 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:37:27,411 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:37:27,918 - INFO - [fetch_active_positions] Iteration #57 complete: 1 successful, 0 failed
+2026-04-21 21:40:31,998 - INFO - [fetch_active_positions] Iteration #58 - Syncing positions for all accounts...
+2026-04-21 21:40:32,006 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:40:32,006 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:40:32,828 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:40:33,789 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:40:33,935 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:40:33,936 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:40:34,440 - INFO - [fetch_active_positions] Iteration #58 complete: 1 successful, 0 failed
+2026-04-21 21:43:38,531 - INFO - [fetch_active_positions] Iteration #59 - Syncing positions for all accounts...
+2026-04-21 21:43:38,552 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:43:38,553 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:43:39,384 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:43:40,358 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:43:40,456 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:43:40,456 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:43:40,966 - INFO - [fetch_active_positions] Iteration #59 complete: 1 successful, 0 failed
+2026-04-21 21:46:45,041 - INFO - [fetch_active_positions] Iteration #60 - Syncing positions for all accounts...
+2026-04-21 21:46:45,046 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:46:45,046 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:46:45,941 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:46:46,966 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:46:47,170 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:46:47,170 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:46:47,679 - INFO - [fetch_active_positions] Iteration #60 complete: 1 successful, 0 failed
+2026-04-21 21:49:51,790 - INFO - [fetch_active_positions] Iteration #61 - Syncing positions for all accounts...
+2026-04-21 21:49:51,796 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:49:51,796 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:49:52,641 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:49:53,581 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:49:53,819 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:49:53,819 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:49:54,327 - INFO - [fetch_active_positions] Iteration #61 complete: 1 successful, 0 failed
+2026-04-21 21:52:58,423 - INFO - [fetch_active_positions] Iteration #62 - Syncing positions for all accounts...
+2026-04-21 21:52:58,441 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:52:58,441 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:52:59,347 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:53:00,298 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:53:00,548 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:53:00,548 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:53:01,058 - INFO - [fetch_active_positions] Iteration #62 complete: 1 successful, 0 failed
+2026-04-21 21:56:05,162 - INFO - [fetch_active_positions] Iteration #63 - Syncing positions for all accounts...
+2026-04-21 21:56:05,168 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:56:05,168 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:56:06,021 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:56:06,911 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:56:07,040 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:56:07,040 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:56:07,547 - INFO - [fetch_active_positions] Iteration #63 complete: 1 successful, 0 failed
+2026-04-21 21:59:11,629 - INFO - [fetch_active_positions] Iteration #64 - Syncing positions for all accounts...
+2026-04-21 21:59:11,647 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 21:59:11,648 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 21:59:12,492 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 21:59:13,399 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 21:59:13,643 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 21:59:13,643 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 21:59:14,151 - INFO - [fetch_active_positions] Iteration #64 complete: 1 successful, 0 failed
+2026-04-21 22:02:18,222 - INFO - [fetch_active_positions] Iteration #65 - Syncing positions for all accounts...
+2026-04-21 22:02:18,228 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:02:18,228 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:02:19,050 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:02:19,953 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:02:20,126 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:02:20,126 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:02:20,638 - INFO - [fetch_active_positions] Iteration #65 complete: 1 successful, 0 failed
+2026-04-21 22:05:24,759 - INFO - [fetch_active_positions] Iteration #66 - Syncing positions for all accounts...
+2026-04-21 22:05:24,777 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:05:24,777 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:05:25,695 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:05:26,651 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:05:26,824 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:05:26,825 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:05:27,332 - INFO - [fetch_active_positions] Iteration #66 complete: 1 successful, 0 failed
+2026-04-21 22:08:31,433 - INFO - [fetch_active_positions] Iteration #67 - Syncing positions for all accounts...
+2026-04-21 22:08:31,452 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:08:31,452 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:08:32,284 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:08:33,192 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:08:33,427 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:08:33,427 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:08:33,939 - INFO - [fetch_active_positions] Iteration #67 complete: 1 successful, 0 failed
+2026-04-21 22:11:38,012 - INFO - [fetch_active_positions] Iteration #68 - Syncing positions for all accounts...
+2026-04-21 22:11:38,031 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:11:38,031 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:11:38,900 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:11:39,870 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:11:40,090 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:11:40,090 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:11:40,602 - INFO - [fetch_active_positions] Iteration #68 complete: 1 successful, 0 failed
+2026-04-21 22:14:44,696 - INFO - [fetch_active_positions] Iteration #69 - Syncing positions for all accounts...
+2026-04-21 22:14:44,701 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:14:44,701 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:14:45,538 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:14:46,470 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:14:46,778 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:14:46,779 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:14:47,286 - INFO - [fetch_active_positions] Iteration #69 complete: 1 successful, 0 failed
+2026-04-21 22:17:51,367 - INFO - [fetch_active_positions] Iteration #70 - Syncing positions for all accounts...
+2026-04-21 22:17:51,373 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:17:51,373 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:17:52,216 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:17:53,110 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:17:53,346 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:17:53,346 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:17:53,861 - INFO - [fetch_active_positions] Iteration #70 complete: 1 successful, 0 failed
+2026-04-21 22:20:57,953 - INFO - [fetch_active_positions] Iteration #71 - Syncing positions for all accounts...
+2026-04-21 22:20:57,971 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:20:57,971 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:20:58,793 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:20:59,730 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:20:59,971 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:20:59,971 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:21:00,481 - INFO - [fetch_active_positions] Iteration #71 complete: 1 successful, 0 failed
+2026-04-21 22:24:04,581 - INFO - [fetch_active_positions] Iteration #72 - Syncing positions for all accounts...
+2026-04-21 22:24:04,587 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:24:04,587 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:24:05,409 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:24:06,300 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:24:06,615 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:24:06,615 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:24:07,127 - INFO - [fetch_active_positions] Iteration #72 complete: 1 successful, 0 failed
+2026-04-21 22:27:11,202 - INFO - [fetch_active_positions] Iteration #73 - Syncing positions for all accounts...
+2026-04-21 22:27:11,222 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:27:11,222 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:27:12,059 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:27:12,989 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:27:13,226 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:27:13,226 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:27:13,733 - INFO - [fetch_active_positions] Iteration #73 complete: 1 successful, 0 failed
+2026-04-21 22:30:17,822 - INFO - [fetch_active_positions] Iteration #74 - Syncing positions for all accounts...
+2026-04-21 22:30:17,828 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:30:17,828 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:30:18,684 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:30:19,649 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:30:19,794 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:30:19,794 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:30:20,297 - INFO - [fetch_active_positions] Iteration #74 complete: 1 successful, 0 failed
+2026-04-21 22:33:24,368 - INFO - [fetch_active_positions] Iteration #75 - Syncing positions for all accounts...
+2026-04-21 22:33:24,385 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:33:24,386 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:33:25,244 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:33:26,194 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:33:26,412 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:33:26,412 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:33:26,916 - INFO - [fetch_active_positions] Iteration #75 complete: 1 successful, 0 failed
+2026-04-21 22:36:31,013 - INFO - [fetch_active_positions] Iteration #76 - Syncing positions for all accounts...
+2026-04-21 22:36:31,019 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:36:31,019 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:36:31,844 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:36:32,748 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:36:33,049 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:36:33,049 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:36:33,562 - INFO - [fetch_active_positions] Iteration #76 complete: 1 successful, 0 failed
+2026-04-21 22:39:37,638 - INFO - [fetch_active_positions] Iteration #77 - Syncing positions for all accounts...
+2026-04-21 22:39:37,657 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:39:37,657 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:39:38,465 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:39:39,440 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:39:39,657 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:39:39,657 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:39:40,158 - INFO - [fetch_active_positions] Iteration #77 complete: 1 successful, 0 failed
+2026-04-21 22:42:44,260 - INFO - [fetch_active_positions] Iteration #78 - Syncing positions for all accounts...
+2026-04-21 22:42:44,266 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:42:44,267 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:42:45,138 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:42:46,009 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:42:46,290 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:42:46,291 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:42:46,806 - INFO - [fetch_active_positions] Iteration #78 complete: 1 successful, 0 failed
+2026-04-21 22:45:50,881 - INFO - [fetch_active_positions] Iteration #79 - Syncing positions for all accounts...
+2026-04-21 22:45:50,886 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:45:50,887 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:45:51,745 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:45:52,721 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:45:52,990 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:45:52,990 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:45:53,503 - INFO - [fetch_active_positions] Iteration #79 complete: 1 successful, 0 failed
+2026-04-21 22:48:57,587 - INFO - [fetch_active_positions] Iteration #80 - Syncing positions for all accounts...
+2026-04-21 22:48:57,593 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:48:57,593 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:48:58,448 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:48:59,388 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:48:59,690 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:48:59,691 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:49:00,202 - INFO - [fetch_active_positions] Iteration #80 complete: 1 successful, 0 failed
+2026-04-21 22:52:04,277 - INFO - [fetch_active_positions] Iteration #81 - Syncing positions for all accounts...
+2026-04-21 22:52:04,295 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:52:04,295 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:52:05,137 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:52:06,056 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:52:06,275 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:52:06,275 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:52:06,783 - INFO - [fetch_active_positions] Iteration #81 complete: 1 successful, 0 failed
+2026-04-21 22:55:10,876 - INFO - [fetch_active_positions] Iteration #82 - Syncing positions for all accounts...
+2026-04-21 22:55:10,894 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:55:10,895 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:55:11,795 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:55:12,715 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:55:13,028 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:55:13,028 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:55:13,537 - INFO - [fetch_active_positions] Iteration #82 complete: 1 successful, 0 failed
+2026-04-21 22:58:17,615 - INFO - [fetch_active_positions] Iteration #83 - Syncing positions for all accounts...
+2026-04-21 22:58:17,634 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 22:58:17,634 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 22:58:18,714 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 22:58:19,636 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 22:58:19,962 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 22:58:19,962 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 22:58:20,470 - INFO - [fetch_active_positions] Iteration #83 complete: 1 successful, 0 failed
+2026-04-21 23:01:24,584 - INFO - [fetch_active_positions] Iteration #84 - Syncing positions for all accounts...
+2026-04-21 23:01:24,589 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:01:24,589 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:01:25,489 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:01:26,404 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:01:26,711 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:01:26,711 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:01:27,221 - INFO - [fetch_active_positions] Iteration #84 complete: 1 successful, 0 failed
+2026-04-21 23:04:31,316 - INFO - [fetch_active_positions] Iteration #85 - Syncing positions for all accounts...
+2026-04-21 23:04:31,334 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:04:31,335 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:04:32,149 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:04:33,088 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:04:33,338 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:04:33,338 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:04:33,847 - INFO - [fetch_active_positions] Iteration #85 complete: 1 successful, 0 failed
+2026-04-21 23:07:37,941 - INFO - [fetch_active_positions] Iteration #86 - Syncing positions for all accounts...
+2026-04-21 23:07:37,960 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:07:37,960 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:07:38,831 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:07:39,737 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:07:39,995 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:07:39,995 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:07:40,505 - INFO - [fetch_active_positions] Iteration #86 complete: 1 successful, 0 failed
+2026-04-21 23:10:44,615 - INFO - [fetch_active_positions] Iteration #87 - Syncing positions for all accounts...
+2026-04-21 23:10:44,633 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:10:44,633 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:10:45,464 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:10:46,389 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:10:46,685 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:10:46,685 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:10:47,198 - INFO - [fetch_active_positions] Iteration #87 complete: 1 successful, 0 failed
+2026-04-21 23:13:51,295 - INFO - [fetch_active_positions] Iteration #88 - Syncing positions for all accounts...
+2026-04-21 23:13:51,314 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:13:51,314 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:13:52,180 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:13:53,095 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:13:53,397 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:13:53,397 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:13:53,908 - INFO - [fetch_active_positions] Iteration #88 complete: 1 successful, 0 failed
+2026-04-21 23:16:58,001 - INFO - [fetch_active_positions] Iteration #89 - Syncing positions for all accounts...
+2026-04-21 23:16:58,018 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:16:58,018 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:16:58,903 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:16:59,828 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:17:00,123 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:17:00,124 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:17:00,634 - INFO - [fetch_active_positions] Iteration #89 complete: 1 successful, 0 failed
+2026-04-21 23:20:04,731 - INFO - [fetch_active_positions] Iteration #90 - Syncing positions for all accounts...
+2026-04-21 23:20:04,748 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:20:04,749 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:20:05,584 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:20:06,556 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:20:06,802 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:20:06,802 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:20:07,308 - INFO - [fetch_active_positions] Iteration #90 complete: 1 successful, 0 failed
+2026-04-21 23:23:11,392 - INFO - [fetch_active_positions] Iteration #91 - Syncing positions for all accounts...
+2026-04-21 23:23:11,397 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:23:11,397 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:23:12,228 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:23:13,128 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:23:13,411 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:23:13,411 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:23:13,922 - INFO - [fetch_active_positions] Iteration #91 complete: 1 successful, 0 failed
+2026-04-21 23:26:18,010 - INFO - [fetch_active_positions] Iteration #92 - Syncing positions for all accounts...
+2026-04-21 23:26:18,015 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:26:18,015 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:26:19,248 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:26:20,176 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:26:20,332 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:26:20,332 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:26:20,845 - INFO - [fetch_active_positions] Iteration #92 complete: 1 successful, 0 failed
+2026-04-21 23:29:24,918 - INFO - [fetch_active_positions] Iteration #93 - Syncing positions for all accounts...
+2026-04-21 23:29:24,923 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:29:24,924 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:29:25,743 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:29:26,843 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:29:27,073 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:29:27,073 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:29:27,585 - INFO - [fetch_active_positions] Iteration #93 complete: 1 successful, 0 failed
+2026-04-21 23:32:31,675 - INFO - [fetch_active_positions] Iteration #94 - Syncing positions for all accounts...
+2026-04-21 23:32:31,693 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:32:31,693 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:32:32,534 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:32:33,535 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:32:33,831 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:32:33,831 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:32:34,345 - INFO - [fetch_active_positions] Iteration #94 complete: 1 successful, 0 failed
+2026-04-21 23:35:38,445 - INFO - [fetch_active_positions] Iteration #95 - Syncing positions for all accounts...
+2026-04-21 23:35:38,463 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:35:38,463 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:35:39,333 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:35:40,239 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:35:40,457 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:35:40,457 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:35:40,970 - INFO - [fetch_active_positions] Iteration #95 complete: 1 successful, 0 failed
+2026-04-21 23:38:45,061 - INFO - [fetch_active_positions] Iteration #96 - Syncing positions for all accounts...
+2026-04-21 23:38:45,067 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:38:45,067 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:38:45,960 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:38:46,911 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:38:47,105 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:38:47,105 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:38:47,613 - INFO - [fetch_active_positions] Iteration #96 complete: 1 successful, 0 failed
+2026-04-21 23:41:51,700 - INFO - [fetch_active_positions] Iteration #97 - Syncing positions for all accounts...
+2026-04-21 23:41:51,718 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:41:51,718 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:41:52,563 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:41:53,516 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:41:53,766 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:41:53,766 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:41:54,278 - INFO - [fetch_active_positions] Iteration #97 complete: 1 successful, 0 failed
+2026-04-21 23:44:58,325 - INFO - [fetch_active_positions] Iteration #98 - Syncing positions for all accounts...
+2026-04-21 23:44:58,343 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:44:58,343 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:44:59,244 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:45:00,141 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:45:00,359 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:45:00,359 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:45:00,873 - INFO - [fetch_active_positions] Iteration #98 complete: 1 successful, 0 failed
+2026-04-21 23:48:04,944 - INFO - [fetch_active_positions] Iteration #99 - Syncing positions for all accounts...
+2026-04-21 23:48:04,962 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:48:04,962 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:48:05,818 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:48:06,735 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:48:06,957 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:48:06,957 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:48:07,458 - INFO - [fetch_active_positions] Iteration #99 complete: 1 successful, 0 failed
+2026-04-21 23:51:11,544 - INFO - [fetch_active_positions] Iteration #100 - Syncing positions for all accounts...
+2026-04-21 23:51:11,550 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:51:11,550 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:51:12,427 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:51:13,340 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:51:13,619 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:51:13,619 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:51:14,120 - INFO - [fetch_active_positions] Iteration #100 complete: 1 successful, 0 failed
+2026-04-21 23:54:18,216 - INFO - [fetch_active_positions] Iteration #101 - Syncing positions for all accounts...
+2026-04-21 23:54:18,222 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:54:18,222 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:54:19,185 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:54:20,064 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:54:20,203 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:54:20,203 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:54:20,716 - INFO - [fetch_active_positions] Iteration #101 complete: 1 successful, 0 failed
+2026-04-21 23:57:24,768 - INFO - [fetch_active_positions] Iteration #102 - Syncing positions for all accounts...
+2026-04-21 23:57:24,785 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-21 23:57:24,786 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-21 23:57:25,632 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-21 23:57:26,538 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-21 23:57:26,707 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-21 23:57:26,707 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-21 23:57:27,221 - INFO - [fetch_active_positions] Iteration #102 complete: 1 successful, 0 failed
+2026-04-22 00:00:31,309 - INFO - [fetch_active_positions] Iteration #103 - Syncing positions for all accounts...
+2026-04-22 00:00:31,326 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:00:31,326 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:00:32,184 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:00:33,136 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:00:33,324 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:00:33,324 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:00:33,837 - INFO - [fetch_active_positions] Iteration #103 complete: 1 successful, 0 failed
+2026-04-22 00:03:37,906 - INFO - [fetch_active_positions] Iteration #104 - Syncing positions for all accounts...
+2026-04-22 00:03:37,923 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:03:37,923 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:03:38,759 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:03:39,676 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:03:39,848 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:03:39,848 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:03:40,349 - INFO - [fetch_active_positions] Iteration #104 complete: 1 successful, 0 failed
+2026-04-22 00:06:44,431 - INFO - [fetch_active_positions] Iteration #105 - Syncing positions for all accounts...
+2026-04-22 00:06:44,436 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:06:44,436 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:06:45,281 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:06:46,228 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:06:46,385 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:06:46,385 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:06:46,900 - INFO - [fetch_active_positions] Iteration #105 complete: 1 successful, 0 failed
+2026-04-22 00:09:50,978 - INFO - [fetch_active_positions] Iteration #106 - Syncing positions for all accounts...
+2026-04-22 00:09:50,996 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:09:50,996 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:09:51,826 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:09:52,734 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:09:52,942 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:09:52,943 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:09:53,456 - INFO - [fetch_active_positions] Iteration #106 complete: 1 successful, 0 failed
+2026-04-22 00:12:57,506 - INFO - [fetch_active_positions] Iteration #107 - Syncing positions for all accounts...
+2026-04-22 00:12:57,541 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:12:57,542 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:12:58,442 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:12:59,382 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:12:59,548 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:12:59,548 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:13:00,053 - INFO - [fetch_active_positions] Iteration #107 complete: 1 successful, 0 failed
+2026-04-22 00:16:04,121 - INFO - [fetch_active_positions] Iteration #108 - Syncing positions for all accounts...
+2026-04-22 00:16:04,126 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:16:04,126 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:16:05,032 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:16:05,968 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:16:06,159 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:16:06,160 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:16:06,670 - INFO - [fetch_active_positions] Iteration #108 complete: 1 successful, 0 failed
+2026-04-22 00:19:10,749 - INFO - [fetch_active_positions] Iteration #109 - Syncing positions for all accounts...
+2026-04-22 00:19:10,755 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:19:10,755 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:19:11,585 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:19:12,546 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:19:12,767 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:19:12,767 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:19:13,277 - INFO - [fetch_active_positions] Iteration #109 complete: 1 successful, 0 failed
+2026-04-22 00:22:17,356 - INFO - [fetch_active_positions] Iteration #110 - Syncing positions for all accounts...
+2026-04-22 00:22:17,361 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:22:17,361 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:22:18,297 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:22:19,293 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:22:19,547 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:22:19,547 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:22:20,060 - INFO - [fetch_active_positions] Iteration #110 complete: 1 successful, 0 failed
+2026-04-22 00:25:24,187 - INFO - [fetch_active_positions] Iteration #111 - Syncing positions for all accounts...
+2026-04-22 00:25:24,204 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:25:24,204 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:25:25,062 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:25:26,033 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:25:26,275 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:25:26,275 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:25:26,775 - INFO - [fetch_active_positions] Iteration #111 complete: 1 successful, 0 failed
+2026-04-22 00:28:30,874 - INFO - [fetch_active_positions] Iteration #112 - Syncing positions for all accounts...
+2026-04-22 00:28:30,880 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:28:30,880 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:28:31,808 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:28:32,767 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:28:33,020 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:28:33,020 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:28:33,521 - INFO - [fetch_active_positions] Iteration #112 complete: 1 successful, 0 failed
+2026-04-22 00:31:37,562 - INFO - [fetch_active_positions] Iteration #113 - Syncing positions for all accounts...
+2026-04-22 00:31:37,567 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:31:37,567 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:31:38,514 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:31:39,515 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:31:39,758 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:31:39,758 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:31:40,263 - INFO - [fetch_active_positions] Iteration #113 complete: 1 successful, 0 failed
+2026-04-22 00:34:44,340 - INFO - [fetch_active_positions] Iteration #114 - Syncing positions for all accounts...
+2026-04-22 00:34:44,358 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:34:44,359 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:34:45,239 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:34:46,262 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:34:46,464 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:34:46,464 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:34:46,966 - INFO - [fetch_active_positions] Iteration #114 complete: 1 successful, 0 failed
+2026-04-22 00:37:51,018 - INFO - [fetch_active_positions] Iteration #115 - Syncing positions for all accounts...
+2026-04-22 00:37:51,036 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:37:51,036 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:37:52,027 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:37:52,979 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:37:53,220 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:37:53,220 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:37:53,727 - INFO - [fetch_active_positions] Iteration #115 complete: 1 successful, 0 failed
+2026-04-22 00:40:57,799 - INFO - [fetch_active_positions] Iteration #116 - Syncing positions for all accounts...
+2026-04-22 00:40:57,834 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:40:57,834 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:40:58,738 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:40:59,703 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:41:00,000 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:41:00,000 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:41:00,504 - INFO - [fetch_active_positions] Iteration #116 complete: 1 successful, 0 failed
+2026-04-22 00:44:04,569 - INFO - [fetch_active_positions] Iteration #117 - Syncing positions for all accounts...
+2026-04-22 00:44:04,575 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:44:04,576 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:44:05,473 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:44:06,505 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:44:06,786 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:44:06,786 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:44:07,298 - INFO - [fetch_active_positions] Iteration #117 complete: 1 successful, 0 failed
+2026-04-22 00:47:11,411 - INFO - [fetch_active_positions] Iteration #118 - Syncing positions for all accounts...
+2026-04-22 00:47:11,418 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:47:11,418 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:47:12,326 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:47:13,320 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:47:13,553 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:47:13,553 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:47:14,067 - INFO - [fetch_active_positions] Iteration #118 complete: 1 successful, 0 failed
+2026-04-22 00:50:18,150 - INFO - [fetch_active_positions] Iteration #119 - Syncing positions for all accounts...
+2026-04-22 00:50:18,157 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:50:18,158 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:50:19,055 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:50:20,045 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:50:20,284 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:50:20,284 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:50:20,791 - INFO - [fetch_active_positions] Iteration #119 complete: 1 successful, 0 failed
+2026-04-22 00:53:24,867 - INFO - [fetch_active_positions] Iteration #120 - Syncing positions for all accounts...
+2026-04-22 00:53:24,888 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:53:24,888 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:53:25,769 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:53:26,757 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:53:26,915 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:53:26,915 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:53:27,440 - INFO - [fetch_active_positions] Iteration #120 complete: 1 successful, 0 failed
+2026-04-22 00:56:31,500 - INFO - [fetch_active_positions] Iteration #121 - Syncing positions for all accounts...
+2026-04-22 00:56:31,509 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:56:31,509 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:56:32,421 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:56:33,409 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:56:33,583 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:56:33,583 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:56:34,091 - INFO - [fetch_active_positions] Iteration #121 complete: 1 successful, 0 failed
+2026-04-22 00:59:38,187 - INFO - [fetch_active_positions] Iteration #122 - Syncing positions for all accounts...
+2026-04-22 00:59:38,197 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 00:59:38,197 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 00:59:39,084 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 00:59:40,594 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 00:59:40,742 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 00:59:40,742 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 00:59:41,256 - INFO - [fetch_active_positions] Iteration #122 complete: 1 successful, 0 failed
+2026-04-22 01:02:45,349 - INFO - [fetch_active_positions] Iteration #123 - Syncing positions for all accounts...
+2026-04-22 01:02:45,357 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:02:45,358 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:02:46,533 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:02:47,484 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:02:47,596 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:02:47,596 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:02:48,097 - INFO - [fetch_active_positions] Iteration #123 complete: 1 successful, 0 failed
+2026-04-22 01:05:52,162 - INFO - [fetch_active_positions] Iteration #124 - Syncing positions for all accounts...
+2026-04-22 01:05:52,172 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:05:52,172 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:05:53,046 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:05:54,011 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:05:54,139 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:05:54,139 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:05:54,640 - INFO - [fetch_active_positions] Iteration #124 complete: 1 successful, 0 failed
+2026-04-22 01:08:58,740 - INFO - [fetch_active_positions] Iteration #125 - Syncing positions for all accounts...
+2026-04-22 01:08:58,749 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:08:58,749 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:08:59,648 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:09:00,609 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:09:00,735 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:09:00,735 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:09:01,250 - INFO - [fetch_active_positions] Iteration #125 complete: 1 successful, 0 failed
+2026-04-22 01:12:05,348 - INFO - [fetch_active_positions] Iteration #126 - Syncing positions for all accounts...
+2026-04-22 01:12:05,366 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:12:05,367 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:12:06,253 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:12:07,250 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:12:07,429 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:12:07,429 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:12:07,940 - INFO - [fetch_active_positions] Iteration #126 complete: 1 successful, 0 failed
+2026-04-22 01:15:11,989 - INFO - [fetch_active_positions] Iteration #127 - Syncing positions for all accounts...
+2026-04-22 01:15:12,008 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:15:12,008 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:15:13,098 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:15:14,051 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:15:14,363 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:15:14,363 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:15:14,876 - INFO - [fetch_active_positions] Iteration #127 complete: 1 successful, 0 failed
+2026-04-22 01:18:18,964 - INFO - [fetch_active_positions] Iteration #128 - Syncing positions for all accounts...
+2026-04-22 01:18:18,970 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:18:18,970 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:18:19,851 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:18:20,853 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:18:21,156 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:18:21,156 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:18:21,657 - INFO - [fetch_active_positions] Iteration #128 complete: 1 successful, 0 failed
+2026-04-22 01:21:25,750 - INFO - [fetch_active_positions] Iteration #129 - Syncing positions for all accounts...
+2026-04-22 01:21:25,755 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:21:25,756 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:21:26,682 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:21:27,601 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:21:27,891 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:21:27,891 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:21:28,404 - INFO - [fetch_active_positions] Iteration #129 complete: 1 successful, 0 failed
+2026-04-22 01:24:33,507 - INFO - [fetch_active_positions] Iteration #130 - Syncing positions for all accounts...
+2026-04-22 01:24:33,515 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:24:33,515 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:24:34,365 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:24:35,313 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:24:35,644 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:24:35,644 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:24:36,146 - INFO - [fetch_active_positions] Iteration #130 complete: 1 successful, 0 failed
+2026-04-22 01:27:40,240 - INFO - [fetch_active_positions] Iteration #131 - Syncing positions for all accounts...
+2026-04-22 01:27:40,258 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:27:40,259 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:27:41,172 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:27:42,181 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:27:42,500 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:27:42,500 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:27:43,013 - INFO - [fetch_active_positions] Iteration #131 complete: 1 successful, 0 failed
+2026-04-22 01:30:47,097 - INFO - [fetch_active_positions] Iteration #132 - Syncing positions for all accounts...
+2026-04-22 01:30:47,104 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:30:47,104 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:30:47,996 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:30:48,943 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:30:49,248 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:30:49,248 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:30:49,762 - INFO - [fetch_active_positions] Iteration #132 complete: 1 successful, 0 failed
+2026-04-22 01:33:53,848 - INFO - [fetch_active_positions] Iteration #133 - Syncing positions for all accounts...
+2026-04-22 01:33:53,866 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:33:53,867 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:33:54,776 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:33:55,711 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:33:55,985 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:33:55,985 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:33:56,499 - INFO - [fetch_active_positions] Iteration #133 complete: 1 successful, 0 failed
+2026-04-22 01:37:00,583 - INFO - [fetch_active_positions] Iteration #134 - Syncing positions for all accounts...
+2026-04-22 01:37:00,589 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:37:00,589 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:37:01,526 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:37:02,536 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:37:02,857 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:37:02,857 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:37:03,372 - INFO - [fetch_active_positions] Iteration #134 complete: 1 successful, 0 failed
+2026-04-22 01:40:07,426 - INFO - [fetch_active_positions] Iteration #135 - Syncing positions for all accounts...
+2026-04-22 01:40:07,433 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:40:07,433 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:40:08,410 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:40:09,380 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:40:09,581 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:40:09,581 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:40:10,089 - INFO - [fetch_active_positions] Iteration #135 complete: 1 successful, 0 failed
+2026-04-22 01:43:14,137 - INFO - [fetch_active_positions] Iteration #136 - Syncing positions for all accounts...
+2026-04-22 01:43:14,143 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:43:14,143 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:43:15,019 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:43:15,992 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:43:16,268 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:43:16,268 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:43:16,773 - INFO - [fetch_active_positions] Iteration #136 complete: 1 successful, 0 failed
+2026-04-22 01:46:20,827 - INFO - [fetch_active_positions] Iteration #137 - Syncing positions for all accounts...
+2026-04-22 01:46:20,833 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:46:20,833 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:46:21,737 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:46:22,695 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:46:22,975 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:46:22,976 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:46:23,488 - INFO - [fetch_active_positions] Iteration #137 complete: 1 successful, 0 failed
+2026-04-22 01:49:27,549 - INFO - [fetch_active_positions] Iteration #138 - Syncing positions for all accounts...
+2026-04-22 01:49:27,555 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:49:27,555 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:49:28,470 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:49:29,479 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:49:29,674 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:49:29,674 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:49:30,179 - INFO - [fetch_active_positions] Iteration #138 complete: 1 successful, 0 failed
+2026-04-22 01:52:34,241 - INFO - [fetch_active_positions] Iteration #139 - Syncing positions for all accounts...
+2026-04-22 01:52:34,259 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:52:34,259 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:52:35,156 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:52:36,132 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:52:36,392 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:52:36,392 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:52:36,904 - INFO - [fetch_active_positions] Iteration #139 complete: 1 successful, 0 failed
+2026-04-22 01:55:40,957 - INFO - [fetch_active_positions] Iteration #140 - Syncing positions for all accounts...
+2026-04-22 01:55:40,975 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:55:40,975 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:55:41,853 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:55:42,778 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:55:43,017 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:55:43,017 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:55:43,523 - INFO - [fetch_active_positions] Iteration #140 complete: 1 successful, 0 failed
+2026-04-22 01:58:47,602 - INFO - [fetch_active_positions] Iteration #141 - Syncing positions for all accounts...
+2026-04-22 01:58:47,608 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 01:58:47,609 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 01:58:48,492 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 01:58:49,441 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 01:58:49,661 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 01:58:49,661 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 01:58:50,171 - INFO - [fetch_active_positions] Iteration #141 complete: 1 successful, 0 failed
+2026-04-22 02:01:54,285 - INFO - [fetch_active_positions] Iteration #142 - Syncing positions for all accounts...
+2026-04-22 02:01:54,292 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 02:01:54,292 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 02:01:55,189 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 02:01:56,143 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 02:01:56,348 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 02:01:56,348 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 02:01:56,856 - INFO - [fetch_active_positions] Iteration #142 complete: 1 successful, 0 failed
+2026-04-22 02:05:00,934 - INFO - [fetch_active_positions] Iteration #143 - Syncing positions for all accounts...
+2026-04-22 02:05:00,939 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 02:05:00,939 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 02:05:01,833 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 02:05:02,815 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 02:05:03,085 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 02:05:03,085 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 02:05:03,597 - INFO - [fetch_active_positions] Iteration #143 complete: 1 successful, 0 failed
+2026-04-22 02:08:07,644 - INFO - [fetch_active_positions] Iteration #144 - Syncing positions for all accounts...
+2026-04-22 02:08:07,663 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 02:08:07,663 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 02:08:08,519 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 02:08:09,506 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 02:08:09,746 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 02:08:09,746 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 02:08:10,253 - INFO - [fetch_active_positions] Iteration #144 complete: 1 successful, 0 failed
+2026-04-22 02:11:14,315 - INFO - [fetch_active_positions] Iteration #145 - Syncing positions for all accounts...
+2026-04-22 02:11:14,323 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 02:11:14,323 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 02:11:15,227 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 02:11:16,160 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 02:11:16,472 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 02:11:16,472 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 02:11:16,984 - INFO - [fetch_active_positions] Iteration #145 complete: 1 successful, 0 failed
+2026-04-22 02:14:21,037 - INFO - [fetch_active_positions] Iteration #146 - Syncing positions for all accounts...
+2026-04-22 02:14:21,044 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 02:14:21,045 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 02:14:21,940 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 02:14:22,915 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 02:14:23,205 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 02:14:23,205 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 02:14:23,705 - INFO - [fetch_active_positions] Iteration #146 complete: 1 successful, 0 failed
+2026-04-22 08:53:35,011 - INFO - [fetch_active_positions] Iteration #147 - Syncing positions for all accounts...
+2026-04-22 08:53:35,016 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 08:53:35,016 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 08:53:35,908 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 08:53:36,921 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 08:53:37,060 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 08:53:37,060 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 08:53:37,570 - INFO - [fetch_active_positions] Iteration #147 complete: 1 successful, 0 failed
+2026-04-22 08:56:41,684 - INFO - [fetch_active_positions] Iteration #148 - Syncing positions for all accounts...
+2026-04-22 08:56:41,718 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 08:56:41,718 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 08:56:42,584 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 08:56:43,582 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 08:56:43,674 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 08:56:43,674 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 08:56:44,186 - INFO - [fetch_active_positions] Iteration #148 complete: 1 successful, 0 failed
+2026-04-22 08:59:48,310 - INFO - [fetch_active_positions] Iteration #149 - Syncing positions for all accounts...
+2026-04-22 08:59:48,344 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 08:59:48,344 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 08:59:49,256 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 08:59:50,274 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 08:59:50,466 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 08:59:50,466 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 08:59:50,972 - INFO - [fetch_active_positions] Iteration #149 complete: 1 successful, 0 failed
+2026-04-22 09:02:55,086 - INFO - [fetch_active_positions] Iteration #150 - Syncing positions for all accounts...
+2026-04-22 09:02:55,091 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:02:55,091 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:02:55,949 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:02:56,856 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:02:57,033 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:02:57,033 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:02:57,545 - INFO - [fetch_active_positions] Iteration #150 complete: 1 successful, 0 failed
+2026-04-22 09:06:01,630 - INFO - [fetch_active_positions] Iteration #151 - Syncing positions for all accounts...
+2026-04-22 09:06:01,663 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:06:01,664 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:06:02,519 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:06:03,493 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:06:03,709 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:06:03,709 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:06:04,221 - INFO - [fetch_active_positions] Iteration #151 complete: 1 successful, 0 failed
+2026-04-22 09:09:08,328 - INFO - [fetch_active_positions] Iteration #152 - Syncing positions for all accounts...
+2026-04-22 09:09:08,346 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:09:08,346 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:09:09,182 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:09:10,129 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:09:10,361 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:09:10,361 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:09:10,873 - INFO - [fetch_active_positions] Iteration #152 complete: 1 successful, 0 failed
+2026-04-22 09:12:14,987 - INFO - [fetch_active_positions] Iteration #153 - Syncing positions for all accounts...
+2026-04-22 09:12:14,992 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:12:14,992 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:12:15,842 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:12:16,794 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:12:16,981 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:12:16,981 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:12:17,493 - INFO - [fetch_active_positions] Iteration #153 complete: 1 successful, 0 failed
+2026-04-22 09:15:21,624 - INFO - [fetch_active_positions] Iteration #154 - Syncing positions for all accounts...
+2026-04-22 09:15:21,643 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:15:21,643 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:15:22,509 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:15:23,461 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:15:23,663 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:15:23,663 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:15:24,176 - INFO - [fetch_active_positions] Iteration #154 complete: 1 successful, 0 failed
+2026-04-22 09:18:28,282 - INFO - [fetch_active_positions] Iteration #155 - Syncing positions for all accounts...
+2026-04-22 09:18:28,287 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:18:28,287 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:18:29,163 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:18:30,112 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:18:30,299 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:18:30,299 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:18:30,814 - INFO - [fetch_active_positions] Iteration #155 complete: 1 successful, 0 failed
+2026-04-22 09:21:34,936 - INFO - [fetch_active_positions] Iteration #156 - Syncing positions for all accounts...
+2026-04-22 09:21:34,948 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:21:34,948 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:21:35,783 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:21:37,008 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:21:37,272 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:21:37,272 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:21:37,788 - INFO - [fetch_active_positions] Iteration #156 complete: 1 successful, 0 failed
+2026-04-22 09:24:41,863 - INFO - [fetch_active_positions] Iteration #157 - Syncing positions for all accounts...
+2026-04-22 09:24:41,881 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:24:41,881 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:24:42,769 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:24:43,748 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:24:43,972 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:24:43,972 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:24:44,483 - INFO - [fetch_active_positions] Iteration #157 complete: 1 successful, 0 failed
+2026-04-22 09:27:48,546 - INFO - [fetch_active_positions] Iteration #158 - Syncing positions for all accounts...
+2026-04-22 09:27:48,552 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:27:48,552 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:27:49,431 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:27:50,297 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:27:50,426 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:27:50,427 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:27:50,933 - INFO - [fetch_active_positions] Iteration #158 complete: 1 successful, 0 failed
+2026-04-22 09:30:55,039 - INFO - [fetch_active_positions] Iteration #159 - Syncing positions for all accounts...
+2026-04-22 09:30:55,060 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:30:55,060 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:30:55,979 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:30:56,901 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:30:57,184 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:30:57,184 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:30:57,695 - INFO - [fetch_active_positions] Iteration #159 complete: 1 successful, 0 failed
+2026-04-22 09:34:01,778 - INFO - [fetch_active_positions] Iteration #160 - Syncing positions for all accounts...
+2026-04-22 09:34:01,796 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:34:01,796 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:34:02,672 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:34:03,652 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:34:03,933 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:34:03,933 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:34:04,448 - INFO - [fetch_active_positions] Iteration #160 complete: 1 successful, 0 failed
+2026-04-22 09:37:08,522 - INFO - [fetch_active_positions] Iteration #161 - Syncing positions for all accounts...
+2026-04-22 09:37:08,528 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:37:08,528 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:37:09,362 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:37:10,292 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:37:10,563 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:37:10,563 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:37:11,074 - INFO - [fetch_active_positions] Iteration #161 complete: 1 successful, 0 failed
+2026-04-22 09:40:15,162 - INFO - [fetch_active_positions] Iteration #162 - Syncing positions for all accounts...
+2026-04-22 09:40:15,168 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:40:15,168 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:40:16,024 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:40:16,952 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:40:17,263 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:40:17,263 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:40:17,764 - INFO - [fetch_active_positions] Iteration #162 complete: 1 successful, 0 failed
+2026-04-22 09:43:21,849 - INFO - [fetch_active_positions] Iteration #163 - Syncing positions for all accounts...
+2026-04-22 09:43:21,854 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:43:21,855 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:43:22,707 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:43:23,645 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:43:23,927 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:43:23,927 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:43:24,441 - INFO - [fetch_active_positions] Iteration #163 complete: 1 successful, 0 failed
+2026-04-22 09:46:28,548 - INFO - [fetch_active_positions] Iteration #164 - Syncing positions for all accounts...
+2026-04-22 09:46:28,553 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:46:28,554 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:46:29,396 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:46:30,321 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:46:30,630 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:46:30,630 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:46:31,140 - INFO - [fetch_active_positions] Iteration #164 complete: 1 successful, 0 failed
+2026-04-22 09:49:35,242 - INFO - [fetch_active_positions] Iteration #165 - Syncing positions for all accounts...
+2026-04-22 09:49:35,248 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:49:35,248 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:49:36,154 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:49:37,103 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:49:37,320 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:49:37,320 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:49:37,825 - INFO - [fetch_active_positions] Iteration #165 complete: 1 successful, 0 failed
+2026-04-22 09:52:41,905 - INFO - [fetch_active_positions] Iteration #166 - Syncing positions for all accounts...
+2026-04-22 09:52:41,917 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:52:41,918 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:52:42,797 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:52:43,703 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:52:43,907 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:52:43,907 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:52:44,418 - INFO - [fetch_active_positions] Iteration #166 complete: 1 successful, 0 failed
+2026-04-22 09:55:48,508 - INFO - [fetch_active_positions] Iteration #167 - Syncing positions for all accounts...
+2026-04-22 09:55:48,528 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:55:48,528 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:55:49,363 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:55:50,329 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:55:50,593 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:55:50,593 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:55:51,093 - INFO - [fetch_active_positions] Iteration #167 complete: 1 successful, 0 failed
+2026-04-22 09:58:55,178 - INFO - [fetch_active_positions] Iteration #168 - Syncing positions for all accounts...
+2026-04-22 09:58:55,183 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 09:58:55,183 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 09:58:56,041 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 09:58:56,933 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 09:58:57,189 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 09:58:57,189 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 09:58:57,701 - INFO - [fetch_active_positions] Iteration #168 complete: 1 successful, 0 failed
+2026-04-22 10:02:01,780 - INFO - [fetch_active_positions] Iteration #169 - Syncing positions for all accounts...
+2026-04-22 10:02:01,786 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 10:02:01,786 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 10:02:02,675 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 10:02:03,604 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 10:02:03,919 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 10:02:03,919 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 10:02:04,431 - INFO - [fetch_active_positions] Iteration #169 complete: 1 successful, 0 failed
+2026-04-22 10:05:08,493 - INFO - [fetch_active_positions] Iteration #170 - Syncing positions for all accounts...
+2026-04-22 10:05:08,499 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 10:05:08,499 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 10:05:09,360 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 10:05:10,248 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 10:05:10,537 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 10:05:10,537 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 10:05:11,045 - INFO - [fetch_active_positions] Iteration #170 complete: 1 successful, 0 failed
+2026-04-22 10:08:15,128 - INFO - [fetch_active_positions] Iteration #171 - Syncing positions for all accounts...
+2026-04-22 10:08:15,146 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 10:08:15,146 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 10:08:16,041 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 10:08:16,951 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 10:08:17,210 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 10:08:17,210 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 10:08:17,721 - INFO - [fetch_active_positions] Iteration #171 complete: 1 successful, 0 failed
+2026-04-22 10:11:21,793 - INFO - [fetch_active_positions] Iteration #172 - Syncing positions for all accounts...
+2026-04-22 10:11:21,811 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 10:11:21,811 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 10:11:22,628 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 10:11:23,596 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 10:11:23,989 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 10:11:23,989 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 10:11:24,502 - INFO - [fetch_active_positions] Iteration #172 complete: 1 successful, 0 failed
+2026-04-22 10:14:28,591 - INFO - [fetch_active_positions] Iteration #173 - Syncing positions for all accounts...
+2026-04-22 10:14:28,609 - INFO - [fetch_active_positions] Loaded 1 accounts from API
+2026-04-22 10:14:28,609 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 10:14:29,488 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 10:14:30,620 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 10:14:30,872 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 10:14:30,872 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 10:14:31,387 - INFO - [fetch_active_positions] Iteration #173 complete: 1 successful, 0 failed
+2026-04-22 10:17:35,474 - INFO - [fetch_active_positions] Iteration #174 - Syncing positions for all accounts...
+2026-04-22 10:17:35,480 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 10:17:35,480 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 10:17:36,639 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 10:17:37,585 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 10:17:37,819 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 10:17:37,819 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 10:17:38,331 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 10:17:39,014 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:17:39,014 - WARNING - [fetch_active_positions] [seed-capital-25293010] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:17:39,528 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 10:17:40,258 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:17:40,258 - WARNING - [fetch_active_positions] [seed-capital-fa9fb7c5] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:17:40,766 - INFO - [fetch_active_positions] Iteration #174 complete: 3 successful, 0 failed
+2026-04-22 10:20:44,868 - INFO - [fetch_active_positions] Iteration #175 - Syncing positions for all accounts...
+2026-04-22 10:20:44,887 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 10:20:44,887 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 10:20:45,595 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:20:45,596 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:20:46,101 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 10:20:46,864 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:20:46,865 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:20:47,366 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 10:20:48,241 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 10:20:49,184 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 10:20:49,363 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 10:20:49,363 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 10:20:49,876 - INFO - [fetch_active_positions] Iteration #175 complete: 3 successful, 0 failed
+2026-04-22 10:23:53,968 - INFO - [fetch_active_positions] Iteration #176 - Syncing positions for all accounts...
+2026-04-22 10:23:53,974 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 10:23:53,975 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 10:23:54,688 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:23:54,688 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:23:55,195 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 10:23:55,880 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:23:55,881 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:23:56,384 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 10:23:57,221 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 10:23:58,143 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 10:23:58,440 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 10:23:58,440 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 10:23:58,955 - INFO - [fetch_active_positions] Iteration #176 complete: 3 successful, 0 failed
+2026-04-22 10:27:03,067 - INFO - [fetch_active_positions] Iteration #177 - Syncing positions for all accounts...
+2026-04-22 10:27:03,086 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 10:27:03,086 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 10:27:03,806 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:27:03,806 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:27:04,312 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 10:27:04,999 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:27:05,000 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:27:05,511 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 10:27:06,370 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 10:27:07,319 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 10:27:07,486 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 10:27:07,486 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 10:27:07,995 - INFO - [fetch_active_positions] Iteration #177 complete: 3 successful, 0 failed
+2026-04-22 10:30:12,064 - INFO - [fetch_active_positions] Iteration #178 - Syncing positions for all accounts...
+2026-04-22 10:30:12,083 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 10:30:12,084 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 10:30:12,794 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:30:12,795 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:30:13,308 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 10:30:13,984 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:30:13,985 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:30:14,493 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 10:30:15,334 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 10:30:16,295 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 10:30:16,560 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 10:30:16,560 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 10:30:17,067 - INFO - [fetch_active_positions] Iteration #178 complete: 3 successful, 0 failed
+2026-04-22 10:33:21,179 - INFO - [fetch_active_positions] Iteration #179 - Syncing positions for all accounts...
+2026-04-22 10:33:21,198 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 10:33:21,199 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 10:33:21,978 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:33:21,978 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:33:22,490 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 10:33:23,169 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:33:23,169 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:33:23,676 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 10:33:24,534 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 10:33:25,519 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 10:33:25,756 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 10:33:25,756 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 10:33:26,256 - INFO - [fetch_active_positions] Iteration #179 complete: 3 successful, 0 failed
+2026-04-22 10:36:30,370 - INFO - [fetch_active_positions] Iteration #180 - Syncing positions for all accounts...
+2026-04-22 10:36:30,376 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 10:36:30,376 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 10:36:31,095 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:36:31,095 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:36:31,610 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 10:36:32,341 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:36:32,341 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:36:32,846 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 10:36:33,711 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 10:36:34,650 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 10:36:34,877 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 10:36:34,877 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 10:36:35,387 - INFO - [fetch_active_positions] Iteration #180 complete: 3 successful, 0 failed
+2026-04-22 10:39:39,494 - INFO - [fetch_active_positions] Iteration #181 - Syncing positions for all accounts...
+2026-04-22 10:39:39,514 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 10:39:39,514 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 10:39:40,258 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:39:40,258 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:39:40,759 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 10:39:41,498 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:39:41,498 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:39:42,008 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 10:39:42,897 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 10:39:43,800 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 10:39:43,900 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 10:39:43,900 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 10:39:44,409 - INFO - [fetch_active_positions] Iteration #181 complete: 3 successful, 0 failed
+2026-04-22 10:42:48,515 - INFO - [fetch_active_positions] Iteration #182 - Syncing positions for all accounts...
+2026-04-22 10:42:48,521 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 10:42:48,521 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 10:42:49,236 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:42:49,236 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:42:49,743 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 10:42:50,427 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:42:50,427 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:42:50,932 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 10:42:51,773 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 10:42:52,677 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 10:42:52,985 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 10:42:52,985 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 10:42:53,501 - INFO - [fetch_active_positions] Iteration #182 complete: 3 successful, 0 failed
+2026-04-22 10:45:57,586 - INFO - [fetch_active_positions] Iteration #183 - Syncing positions for all accounts...
+2026-04-22 10:45:57,593 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 10:45:57,593 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 10:45:58,290 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:45:58,290 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:45:58,795 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 10:45:59,470 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:45:59,470 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:45:59,971 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 10:46:00,823 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 10:46:01,720 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 10:46:02,002 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 10:46:02,002 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 10:46:02,502 - INFO - [fetch_active_positions] Iteration #183 complete: 3 successful, 0 failed
+2026-04-22 10:49:06,545 - INFO - [fetch_active_positions] Iteration #184 - Syncing positions for all accounts...
+2026-04-22 10:49:06,551 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 10:49:06,551 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 10:49:07,255 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:49:07,255 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:49:07,766 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 10:49:08,486 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 10:49:08,486 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 10:49:08,999 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 10:49:09,907 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 10:49:10,825 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 10:49:11,080 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 10:49:11,080 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 10:49:11,591 - INFO - [fetch_active_positions] Iteration #184 complete: 3 successful, 0 failed

@@ -1,0 +1,268 @@
+================================================================================
+Account: marc
+Email: marc_brewaeys@yahoo.com
+Account ID: 33
+Demo: No
+Total Transactions: 26
+  - TRADE: 26
+================================================================================
+
+--- TRADE Transaction #1 ---
+Date: 2026-01-29T01:49:39.314
+Date UTC: 2026-01-28T18:49:39.314
+Reference: 118155818244636
+Type: TRADE
+*** PnL (size): 21.18 EUR ***
+Instrument: GOLD
+Size (PnL): 21.18 EUR
+dealId: 00601567-0001-54c4-0000-00008c1e758c
+
+--- TRADE Transaction #2 ---
+Date: 2026-01-29T01:49:38.786
+Date UTC: 2026-01-28T18:49:38.786
+Reference: 118155817196051
+Type: TRADE
+*** PnL (size): 20.87 EUR ***
+Instrument: GOLD
+Size (PnL): 20.87 EUR
+dealId: 00601567-0001-54c4-0000-00008c1f1a97
+
+--- TRADE Transaction #3 ---
+Date: 2026-01-29T01:49:38.301
+Date UTC: 2026-01-28T18:49:38.301
+Reference: 118155817196037
+Type: TRADE
+*** PnL (size): 23.02 EUR ***
+Instrument: GOLD
+Size (PnL): 23.02 EUR
+dealId: 00601567-0001-54c4-0000-00008c1df720
+
+--- TRADE Transaction #4 ---
+Date: 2026-01-29T01:49:37.865
+Date UTC: 2026-01-28T18:49:37.865
+Reference: 118155816147456
+Type: TRADE
+*** PnL (size): 20.11 EUR ***
+Instrument: GOLD
+Size (PnL): 20.11 EUR
+dealId: 00601567-0001-54c4-0000-00008c1ecea8
+
+--- TRADE Transaction #5 ---
+Date: 2026-01-29T01:49:37.438
+Date UTC: 2026-01-28T18:49:37.438
+Reference: 118155816147448
+Type: TRADE
+*** PnL (size): 22.22 EUR ***
+Instrument: GOLD
+Size (PnL): 22.22 EUR
+dealId: 00601567-0001-54c4-0000-00008c1e2b2d
+
+--- TRADE Transaction #6 ---
+Date: 2026-01-29T01:49:36.989
+Date UTC: 2026-01-28T18:49:36.989
+Reference: 118155815098858
+Type: TRADE
+*** PnL (size): 21.32 EUR ***
+Instrument: GOLD
+Size (PnL): 21.32 EUR
+dealId: 00601567-0001-54c4-0000-00008c1efde3
+
+--- TRADE Transaction #7 ---
+Date: 2026-01-29T01:49:36.603
+Date UTC: 2026-01-28T18:49:36.603
+Reference: 118155815098835
+Type: TRADE
+*** PnL (size): 22.75 EUR ***
+Instrument: GOLD
+Size (PnL): 22.75 EUR
+dealId: 00601567-0001-54c4-0000-00008c1e3c76
+
+--- TRADE Transaction #8 ---
+Date: 2026-01-29T01:49:36.230
+Date UTC: 2026-01-28T18:49:36.230
+Reference: 118155815098816
+Type: TRADE
+*** PnL (size): 21.98 EUR ***
+Instrument: GOLD
+Size (PnL): 21.98 EUR
+dealId: 00601567-0001-54c4-0000-00008c1e8a8a
+
+--- TRADE Transaction #9 ---
+Date: 2026-01-29T01:49:35.680
+Date UTC: 2026-01-28T18:49:35.680
+Reference: 118155814050208
+Type: TRADE
+*** PnL (size): 22.34 EUR ***
+Instrument: GOLD
+Size (PnL): 22.34 EUR
+dealId: 00601567-0001-54c4-0000-00008c1e501b
+
+--- TRADE Transaction #10 ---
+Date: 2026-01-27T21:26:34.856
+Date UTC: 2026-01-27T14:26:34.856
+Reference: 118048669458829
+Type: TRADE
+*** PnL (size): 1.69 EUR ***
+Instrument: GOLD
+Size (PnL): 1.69 EUR
+dealId: 00601567-0001-54c4-0000-00008c15ef2a
+
+--- TRADE Transaction #11 ---
+Date: 2026-01-27T21:26:34.425
+Date UTC: 2026-01-27T14:26:34.425
+Reference: 118048669458822
+Type: TRADE
+*** PnL (size): 0.3 EUR ***
+Instrument: GOLD
+Size (PnL): 0.3 EUR
+dealId: 00601567-0001-54c4-0000-00008c162c2c
+
+--- TRADE Transaction #12 ---
+Date: 2026-01-27T21:26:34.024
+Date UTC: 2026-01-27T14:26:34.024
+Reference: 118048669458819
+Type: TRADE
+*** PnL (size): -0.5 EUR ***
+Instrument: GOLD
+Size (PnL): -0.5 EUR
+dealId: 00601567-0001-54c4-0000-00008c161c54
+
+--- TRADE Transaction #13 ---
+Date: 2026-01-27T21:26:33.559
+Date UTC: 2026-01-27T14:26:33.559
+Reference: 118048668410233
+Type: TRADE
+*** PnL (size): -0.91 EUR ***
+Instrument: GOLD
+Size (PnL): -0.91 EUR
+dealId: 00601567-0001-54c4-0000-00008c16b608
+
+--- TRADE Transaction #14 ---
+Date: 2026-01-27T21:26:33.151
+Date UTC: 2026-01-27T14:26:33.151
+Reference: 118048668410226
+Type: TRADE
+*** PnL (size): -0.23 EUR ***
+Instrument: GOLD
+Size (PnL): -0.23 EUR
+dealId: 00601567-0001-54c4-0000-00008c161348
+
+--- TRADE Transaction #15 ---
+Date: 2026-01-27T21:26:32.693
+Date UTC: 2026-01-27T14:26:32.693
+Reference: 118048667361640
+Type: TRADE
+*** PnL (size): -0.86 EUR ***
+Instrument: GOLD
+Size (PnL): -0.86 EUR
+dealId: 00601567-0001-54c4-0000-00008c1693ca
+
+--- TRADE Transaction #16 ---
+Date: 2026-01-27T21:26:31.861
+Date UTC: 2026-01-27T14:26:31.861
+Reference: 118048666313050
+Type: TRADE
+*** PnL (size): -0.71 EUR ***
+Instrument: GOLD
+Size (PnL): -0.71 EUR
+dealId: 00601567-0001-54c4-0000-00008c16acae
+
+--- TRADE Transaction #17 ---
+Date: 2026-01-27T21:26:31.459
+Date UTC: 2026-01-27T14:26:31.459
+Reference: 118048666313043
+Type: TRADE
+*** PnL (size): -2.44 EUR ***
+Instrument: GOLD
+Size (PnL): -2.44 EUR
+dealId: 00601567-0001-54c4-0000-00008c17abe5
+
+--- TRADE Transaction #18 ---
+Date: 2026-01-27T21:26:31.015
+Date UTC: 2026-01-27T14:26:31.015
+Reference: 118048666313034
+Type: TRADE
+*** PnL (size): -0.29 EUR ***
+Instrument: GOLD
+Size (PnL): -0.29 EUR
+dealId: 00601567-0001-54c4-0000-00008c15fdd4
+
+--- TRADE Transaction #19 ---
+Date: 2026-01-27T01:14:27.570
+Date UTC: 2026-01-26T18:14:27.570
+Reference: 117972409744087
+Type: TRADE
+*** PnL (size): -1.91 EUR ***
+Instrument: GOLD
+Size (PnL): -1.91 EUR
+dealId: 00601567-0001-54c4-0000-00008c103478
+
+--- TRADE Transaction #20 ---
+Date: 2026-01-27T01:14:26.555
+Date UTC: 2026-01-26T18:14:26.555
+Reference: 117972408695486
+Type: TRADE
+*** PnL (size): -2.07 EUR ***
+Instrument: GOLD
+Size (PnL): -2.07 EUR
+dealId: 00601567-0001-54c4-0000-00008c0fdfb0
+
+--- TRADE Transaction #21 ---
+Date: 2026-01-27T01:14:26.123
+Date UTC: 2026-01-26T18:14:26.123
+Reference: 117972408695481
+Type: TRADE
+*** PnL (size): -1.41 EUR ***
+Instrument: GOLD
+Size (PnL): -1.41 EUR
+dealId: 00601567-0001-54c4-0000-00008c0f7c3c
+
+--- TRADE Transaction #22 ---
+Date: 2026-01-27T01:14:25.742
+Date UTC: 2026-01-26T18:14:25.742
+Reference: 117972407646895
+Type: TRADE
+*** PnL (size): -1.4 EUR ***
+Instrument: GOLD
+Size (PnL): -1.4 EUR
+dealId: 00601567-0001-54c4-0000-00008c0fa206
+
+--- TRADE Transaction #23 ---
+Date: 2026-01-27T01:14:25.341
+Date UTC: 2026-01-26T18:14:25.341
+Reference: 117972407646888
+Type: TRADE
+*** PnL (size): -1.48 EUR ***
+Instrument: GOLD
+Size (PnL): -1.48 EUR
+dealId: 00601567-0001-54c4-0000-00008c0f4007
+
+--- TRADE Transaction #24 ---
+Date: 2026-01-27T01:14:24.884
+Date UTC: 2026-01-26T18:14:24.884
+Reference: 117972406598308
+Type: TRADE
+*** PnL (size): -2.56 EUR ***
+Instrument: GOLD
+Size (PnL): -2.56 EUR
+dealId: 00601567-0001-54c4-0000-00008c101c5c
+
+--- TRADE Transaction #25 ---
+Date: 2026-01-27T01:14:24.361
+Date UTC: 2026-01-26T18:14:24.361
+Reference: 117972406598300
+Type: TRADE
+*** PnL (size): -1.84 EUR ***
+Instrument: GOLD
+Size (PnL): -1.84 EUR
+dealId: 00601567-0001-54c4-0000-00008c0f6101
+
+--- TRADE Transaction #26 ---
+Date: 2026-01-26T18:04:55.578
+Date UTC: 2026-01-26T11:04:55.578
+Reference: 117945385755871
+Type: TRADE
+*** PnL (size): -0.07 EUR ***
+Instrument: BTCUSD
+Size (PnL): -0.07 EUR
+dealId: 000940dd-0001-54c4-0000-000084d3afbc

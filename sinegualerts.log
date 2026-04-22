@@ -1,0 +1,5 @@
+This Flask supports new actions
+BUY
+SELL
+exit long
+exit short

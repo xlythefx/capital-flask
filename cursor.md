@@ -1,0 +1,122 @@
+﻿# Cursor notes — Sinegu Main (stratIntegrated)
+
+## PHP API (WAMP)
+
+- Bot and workers talk to PHP under **`API_BASE_URL`** in **`src/config.py`** (default local: **http://localhost/sinegu-api**).
+- On Windows, open a shell and run:
+
+  `cd C:\wamp64\www\sinegu-api`
+
+- That tree is the PHP API (`flask/*.php`) used by **`src.main`**, **`src.accounts_listener`**, and the fetch scripts.
+- Bot startup loads config from: **`{API_BASE_URL}/flask/fetch_bot_config.php`** — it must return **valid JSON** (not HTML or PHP warnings).
+
+### Insert position row (`insert_position.php`)
+
+Flask and **`src/fetch_active_positions.py`** persist each open leg with:
+
+- **URL:** **`POST {API_BASE_URL}/flask/insert_position.php`**
+- **Body (JSON):**
+
+| Field | Required | Description |
+|--------|----------|-------------|
+| **`account_id`** | Yes | Internal account id (matches `accounts` / `fetch_accounts.php`). |
+| **`ticker`** | Yes | Normalized symbol (e.g. epic without hyphen). |
+| **`price`** | No | Entry / level from market order fill (`resolve_market_order_fill`). |
+| **`unrealized_pnl`** | No | From Capital.com `position.upl` at open. |
+| **`deal_id`** | No | Permanent Capital.com **deal id** → `positions.deal_id`. Used for targeted delete on close and idempotency. |
+| **`side`** | No | **`BUY`** or **`SELL`** — direction of the opening order. Always set by `trading_handler`. |
+| **`strategy`** | No | Strategy label from the TradingView webhook JSON (e.g. `"trend_momentum"`). |
+
+PHP should bind **`deal_id`** into the **`positions`** table when present. The bot resolves ids from **GET `/api/v1/positions`** (`position.dealId`, `affectedDeals`, or **GET `/api/v1/confirms/{dealReference}`** when only an `o_…` reference exists); see **`src/capital_api.py`** (`resolve_open_position_deal_id`).
+
+### Bulk position sync (`sync_positions.php`)
+
+Incremental sync (no per-account **DELETE all** before insert):
+
+- **URL:** **`POST {API_BASE_URL}/flask/sync_positions.php`**
+- **Body:** `{"account_id": <int>, "positions": [ {"ticker", "deal_id", "price", "unrealized_pnl}, ... ]}`
+- **Empty `positions`:** deletes all rows for that `account_id` (explicit wipe — Flask normally does not send this when Capital returns 0 rows, to avoid clearing on API glitches).
+- **Non-empty:** deletes rows whose **`deal_id`** is not in the snapshot (closed on broker); upserts each leg (**UPDATE** by `account_id`+`deal_id`, else **INSERT**); handles **`deal_id`** null legs per ticker as documented in the PHP file header.
+
+Flask uses **`src/position_sync.py`** (`positions_by_asset_to_sync_rows`) and **`db_replace_positions`** in **`src/main.py`** (same name, new behaviour). **`src/fetch_active_positions.py`** calls the same endpoint.
+
+### Delete position (`delete_position.php`)
+
+- **`POST`** with **`{"account_id", "deal_id"}`** — deletes the single row matching that Capital.com deal id (used right after a successful close).
+- **`POST`** with **`{"account_id", "ticker"}`** — deletes all rows for that account and symbol (full exit cleanup).
+
+### Completed trade (`insert_trade.php`)
+
+Optional JSON **`side`**: **`LONG`** / **`SHORT`** (which side was closed) on exit rows.
+
+### Trading log (`insert_trading_transaction.php`)
+
+Optional JSON on entry/exit: **`side`** (e.g. **`BUY`** / **`SELL`** on entry, **`LONG`** / **`SHORT`** on exit), **`deal_id`**, **`unrealized_pnl`**, **`strategy`**. Ensure MySQL **`capital_trades_transactions`** has these columns if you use them (add via phpMyAdmin if inserts fail).
+
+---
+
+## TradingView → Flask webhook (`POST /webhook`)
+
+The Flask app in **`src/main.py`** receives **JSON** from TradingView alerts. Use a body like this (placeholders expand when the alert fires):
+
+```json
+{
+  "secret": "sinegual_test1",
+  "strategy": "trend_momentum",
+  "action": "{{strategy.order.comment}}",
+  "symbol": "{{ticker}}"
+}
+```
+
+| Field | Role |
+|--------|------|
+| **`secret`** | Must match **`webhook_secret`** from bot config (DB / `fetch_bot_config.php`). Wrong secret → `403`. |
+| **`strategy`** | Optional label for your alert (e.g. strategy name). Used when persisting exit-related data; if omitted on exits, defaults are applied in code. |
+| **`action`** | Trading instruction after normalization (e.g. `BUY`, `SELL`, `EXIT_LONG`, `EXIT_SHORT`, `EXIT`). TradingView often maps this from **`{{strategy.order.comment}}`** or a fixed string. |
+| **`symbol`** | Ticker / epic key (also accepts **`ticker`** as an alias in the parser). |
+
+**Optional fields** the handler may use: `price`, `close`, `type` (e.g. `demo` to target demo accounts only).
+
+Point TradingView’s webhook URL at your running bot, e.g. **`http://<host>:5000/webhook`** (port from your deployment; default Flask bind is **5000** in `src/main.py`).
+
+---
+
+## Webhook queue, pacing, and 429 handling
+
+### How it works
+
+All incoming TradingView signals are placed in a single in-process `queue.Queue` and processed one at a time by a dedicated daemon thread (`_webhook_worker`). This replaces the old approach of spawning a new thread per alert, which could flood the Capital.com API during burst windows.
+
+```
+TradingView -> POST /webhook -> _webhook_queue (bounded) -> one worker thread -> Capital.com
+```
+
+### Backlog math
+
+With **300 enabled accounts** and a `WEBHOOK_INTER_ACCOUNT_DELAY` of 1 second, one signal takes roughly **300 seconds** (~5 min) of Capital-facing work. If **5 signals queue up** simultaneously, the last one may not execute for **~25 minutes**. This is intentional: the project policy is **"slower is acceptable, missing a trade is not"**.
+
+### Back-pressure (503)
+
+If the queue is already at `WEBHOOK_QUEUE_MAXSIZE` (default **200**) jobs, `/webhook` returns **`503 Server busy`**. TradingView will log the failure; you can inspect it to see if the queue is ever overwhelmed. In practice, the queue should never fill given typical daily volumes (20-40 trades).
+
+### 429 retry policy (inside the worker)
+
+| Scenario | Behaviour |
+|----------|-----------|
+| Rate-limited, **0 accounts executed** | Quick-retry up to **3x** (2s gap) -> sleep **10s** -> one final attempt -> if still rate-limited, **requeue at tail** (up to **5x** before dropping with a CRITICAL log) |
+| Rate-limited, **>=1 account already executed** | **Not replayed** -- re-running would duplicate orders already placed. A CRITICAL log is written so you can investigate manually. |
+
+### Tuning constants (`src/config.py`)
+
+| Constant | Default | Purpose |
+|----------|---------|---------|
+| `WEBHOOK_INTER_ACCOUNT_DELAY` | 1s | Sleep between consecutive account calls in one job |
+| `WEBHOOK_QUEUE_MAXSIZE` | 200 | Max queued jobs before 503 is returned |
+| `WEBHOOK_RATE_LIMIT_MAX_QUICK_RETRIES` | 3 | Immediate retries on full-429 (0 executed) |
+| `WEBHOOK_RATE_LIMIT_QUICK_SLEEP_SEC` | 2s | Sleep between quick retries |
+| `WEBHOOK_RATE_LIMIT_LONG_SLEEP_SEC` | 10s | Sleep before final attempt after quick retries exhaust |
+| `WEBHOOK_RATE_LIMIT_MAX_END_REQUEUES` | 5 | Max times a job is re-queued at tail before drop |
+
+### Queue is in-memory
+
+Jobs are **lost on Flask restart**. This is an accepted trade-off -- an external queue (Redis, DB table) was explicitly out of scope. At current signal frequency (20-40/day) and burst size (<=10), the queue will typically be empty during any planned restart.
