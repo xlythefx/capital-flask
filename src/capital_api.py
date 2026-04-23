@@ -131,6 +131,7 @@ class CapitalComAPI:
         session_last_used_at: Optional[Any] = None,
         account_id: Optional[int] = None,
         db_update_session_callback: Optional[Callable[[int, str, str], None]] = None,
+        session_retry_on_429: bool = True,
     ):
         self.api_key = api_key
         self.identifier = identifier
@@ -144,6 +145,11 @@ class CapitalComAPI:
         self._session_last_used_at = _parse_session_last_used_at(session_last_used_at)
         self.cst = cst if cst else None
         self.security_token = security_token if security_token else None
+        # When False (background fetchers), login() makes a single attempt on 429 — no retries.
+        # When True (trading / webhook path), retries up to 3x with 10s delay as before.
+        self.session_retry_on_429: bool = session_retry_on_429
+        # HTTP status of the last authenticated Capital.com request (GET/POST/DELETE).
+        self._last_capital_http_status: Optional[int] = None
 
     def _is_session_valid(self) -> bool:
         """True if we have CST and X-SECURITY-TOKEN and they are within validity window (9 min)."""
@@ -176,49 +182,73 @@ class CapitalComAPI:
     def login(self) -> bool:
         """
         Authenticate with Capital.com API and retrieve session tokens.
-        Retries up to 2 times with longer delay for 429 (too many requests).
-        Sets self._last_login_status_code on failure so callers can distinguish 429 from invalid credentials.
+
+        When ``session_retry_on_429=True`` (default / trading path): retries up to 2 times with
+        a 10s delay on 429 so transient rate limits recover automatically.
+
+        When ``session_retry_on_429=False`` (background fetchers / accounts_listener session
+        loop): single attempt only — on 429 log once, set ``_last_login_status_code = 429``,
+        return False immediately so the caller can skip the account without a 30s stall.
+
+        Sets ``_last_login_status_code`` on any failure so callers can distinguish 429 from
+        invalid credentials (401 / 403 / other).
         Returns True on success, False on failure.
         """
         self._last_login_status_code = None
-        max_retries = 2
-        retry_delay = 10  # seconds (longer to avoid rate limit)
-        
+        max_retries = 2 if self.session_retry_on_429 else 0
+        retry_delay = 10  # seconds — only used when session_retry_on_429 is True
+
         for attempt in range(max_retries + 1):
-            logging.info(f"[Capital.com] Attempting login for {self.identifier} (demo={self.demo})" + (f" (retry {attempt}/{max_retries})" if attempt > 0 else ""))
+            logging.info(
+                f"[Capital.com] Attempting login for {self.identifier} (demo={self.demo})"
+                + (f" (retry {attempt}/{max_retries})" if attempt > 0 else "")
+            )
             try:
                 url = f"{self.base_url}/api/v1/session"
                 payload = {"identifier": self.identifier, "password": self.password}
                 resp = requests.post(url, json=payload, headers=self.headers, timeout=15)
-                
-                # Check for 429 error (too many requests) - retry with delay
+
                 if resp.status_code == 429:
                     self._last_login_status_code = 429
-                    if attempt < max_retries:
-                        logging.warning(f"[Capital.com] Rate limited (429) for {self.identifier}. Retrying in {retry_delay} seconds... (attempt {attempt + 1}/{max_retries + 1})")
+                    if self.session_retry_on_429 and attempt < max_retries:
+                        logging.warning(
+                            f"[Capital.com] Rate limited (429) for {self.identifier}. "
+                            f"Retrying in {retry_delay}s... (attempt {attempt + 1}/{max_retries + 1})"
+                        )
                         time.sleep(retry_delay)
                         continue
-                    logging.error(f"[Capital.com] Login failed for {self.identifier} → 429 {resp.text} (max retries reached)")
+                    logging.warning(
+                        f"[Capital.com] Login skipped — rate limited (429) for {self.identifier}"
+                        + (" (background fetch, no retry)" if not self.session_retry_on_429 else " (max retries reached)")
+                    )
                     return False
-                
+
                 if resp.status_code in (200, 201):
                     self.cst = resp.headers.get("CST")
                     self.security_token = resp.headers.get("X-SECURITY-TOKEN")
-                    logging.info(f"[Capital.com] Login successful for {self.identifier}" + (f" (after {attempt} retries)" if attempt > 0 else ""))
+                    logging.info(
+                        f"[Capital.com] Login successful for {self.identifier}"
+                        + (f" (after {attempt} retries)" if attempt > 0 else "")
+                    )
                     return True
-                
+
                 self._last_login_status_code = resp.status_code
-                logging.error(f"[Capital.com] Login failed for {self.identifier} → {resp.status_code} {resp.text}")
+                logging.error(
+                    f"[Capital.com] Login failed for {self.identifier} → {resp.status_code} {resp.text}"
+                )
                 return False
             except Exception as e:
                 self._last_login_status_code = None
                 logging.error(f"❌ login: {e}")
-                if attempt < max_retries:
-                    logging.warning(f"[Capital.com] Exception during login for {self.identifier}. Retrying in {retry_delay} seconds... (attempt {attempt + 1}/{max_retries + 1})")
+                if self.session_retry_on_429 and attempt < max_retries:
+                    logging.warning(
+                        f"[Capital.com] Exception during login for {self.identifier}. "
+                        f"Retrying in {retry_delay}s... (attempt {attempt + 1}/{max_retries + 1})"
+                    )
                     time.sleep(retry_delay)
                     continue
                 return False
-        
+
         return False
 
     def _auth_headers(self) -> Dict[str, str]:
@@ -232,14 +262,37 @@ class CapitalComAPI:
             h["X-SECURITY-TOKEN"] = self.security_token
         return h
 
+    def should_skip_background_fetch(self) -> Optional[str]:
+        """
+        Return a skip reason string when the last Capital.com interaction produced an error that
+        background fetchers should treat as "skip this account, log a row, move on".
+
+        Returns one of: ``'rate_limited'``, ``'invalid_api_key'``, ``'login_failed'``, or ``None``
+        (no skip — everything is fine or the error is unrelated).
+
+        Intended only for background fetchers (``session_retry_on_429=False``); trading path does
+        its own structured result via ``_capital_session_error_result``.
+        """
+        login_code = getattr(self, "_last_login_status_code", None)
+        last_http  = getattr(self, "_last_capital_http_status", None)
+        if login_code == 429 or last_http == 429:
+            return "rate_limited"
+        if login_code == 401 or last_http == 401:
+            return "invalid_api_key"
+        if login_code in (403,) or last_http in (403,):
+            return "login_failed"
+        return None
+
     def _request_get(self, url: str, params: Optional[Dict] = None, timeout: int = 15):
         """GET with auth; on 401 re-login and retry once. Returns response or None."""
         if not self._ensure_auth():
             return None
         resp = requests.get(url, headers=self._auth_headers(), params=params, timeout=timeout)
+        self._last_capital_http_status = resp.status_code
         if resp.status_code == 401:
             if self._handle_401():
                 resp = requests.get(url, headers=self._auth_headers(), params=params, timeout=timeout)
+                self._last_capital_http_status = resp.status_code
         return resp
 
     def _request_post(self, url: str, json_payload: Optional[Dict] = None, timeout: int = 20):
@@ -247,9 +300,11 @@ class CapitalComAPI:
         if not self._ensure_auth():
             return None
         resp = requests.post(url, json=json_payload, headers=self._auth_headers(), timeout=timeout)
+        self._last_capital_http_status = resp.status_code
         if resp.status_code == 401:
             if self._handle_401():
                 resp = requests.post(url, json=json_payload, headers=self._auth_headers(), timeout=timeout)
+                self._last_capital_http_status = resp.status_code
         return resp
 
     def _request_delete(self, url: str, timeout: int = 15):
@@ -257,9 +312,11 @@ class CapitalComAPI:
         if not self._ensure_auth():
             return None
         resp = requests.delete(url, headers=self._auth_headers(), timeout=timeout)
+        self._last_capital_http_status = resp.status_code
         if resp.status_code == 401:
             if self._handle_401():
                 resp = requests.delete(url, headers=self._auth_headers(), timeout=timeout)
+                self._last_capital_http_status = resp.status_code
         return resp
 
     def get_account_info(
@@ -687,6 +744,9 @@ class CapitalComAPI:
                     normalized_transactions.append(normalized)
                 
                 return normalized_transactions
+            elif resp.status_code == 429:
+                logging.warning(f"[Capital.com] Transaction history rate limited (HTTP 429) — skip fetch")
+                return None
             elif resp.status_code == 401:
                 logging.error(f"[Capital.com] Authentication failed (HTTP 401) - login may have expired")
                 return None

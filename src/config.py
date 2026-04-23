@@ -13,15 +13,15 @@ API_BASE_URL = "http://localhost/sinegu-api"  # Local development
 BALANCE_LOOP_INTERVAL = 180  # seconds (3 minutes) — how often to fetch balances
 
 # Transaction Fetching Configuration
-TRANSACTION_LOOP_INTERVAL = 10  # seconds - How often to fetch transactions
+TRANSACTION_LOOP_INTERVAL = 300  # seconds (5 minutes) — how often to fetch transactions
 TRANSACTION_MAX_RETRIES = 3  #  3 Maximum retries for API calls
 TRANSACTION_RETRY_DELAY = 2  # 2 Seconds to wait between retries
 
 # Positions Fetching Configuration
 POSITIONS_LOOP_INTERVAL = 180  # seconds (3 minutes) — how often to fetch active positions
 
-# Login Loop Configuration (session reuse - tokens valid 10 min after last use)
-LOGIN_LOOP_INTERVAL = 10  # seconds (5 min) - How often to refresh Capital.com session tokens
+# Login Loop Configuration (accounts_listener session refresh; tokens valid ~10 min after last use)
+LOGIN_LOOP_INTERVAL = 60  # seconds (1 minute) — how often the accounts listener refreshes sessions
 
 # Accounts listener (receives PHP webhook when broker connected; forwards to main.py refresh)
 ACCOUNTS_LISTENER_PORT = 5001

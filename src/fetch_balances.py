@@ -3,7 +3,7 @@
 """
 Fetch Balances from Capital.com API
 Continuously fetches account balances for all accounts and updates the database.
-Runs in an infinite loop, checking every 30 seconds (configurable).
+Runs in an infinite loop; interval from config (default 3 minutes).
 
 This script keeps account balances up-to-date in the database, which the frontend
 can then poll or receive via webhook for real-time updates.
@@ -16,15 +16,9 @@ from typing import Dict, Any
 
 import requests
 from .capital_api import CapitalComAPI
+from .capital_api_logs_client import post_capital_api_log
 
-# Import configuration from config
-try:
-    from .config import API_BASE_URL, BALANCE_LOOP_INTERVAL, ACCOUNTS_API_BACKOFF
-except ImportError:
-    # Fallback if config is missing
-    API_BASE_URL = "http://localhost/sinegu-api"
-    BALANCE_LOOP_INTERVAL = 60
-    ACCOUNTS_API_BACKOFF = 20
+from .config import API_BASE_URL, BALANCE_LOOP_INTERVAL, ACCOUNTS_API_BACKOFF
 
 BASE_DIR = os.path.expanduser("~/Desktop/SineguAuto")
 LOG_FILE = os.path.join(BASE_DIR, "fetch_balances.log")
@@ -209,10 +203,29 @@ def refresh_account_balance(account_name: str, account_config: Dict[str, Any]) -
             session_last_used_at=account_config.get("session_last_used_at"),
             account_id=account_config.get("id"),
             db_update_session_callback=db_update_account_session,
+            session_retry_on_429=False,
         )
         info = api.get_account_info(db_update_account_balance=db_update_account_balance)
-        
+
         if not info:
+            skip = api.should_skip_background_fetch()
+            if skip:
+                logger.warning(
+                    "[%s] Skipping balance refresh — %s (HTTP %s)",
+                    account_name,
+                    skip,
+                    api._last_login_status_code or api._last_capital_http_status,
+                )
+                post_capital_api_log(
+                    skip,
+                    account_id=account_config.get("id"),
+                    account_name=account_name,
+                    http_status=api._last_login_status_code or api._last_capital_http_status,
+                    source="fetch_balances",
+                    message=f"Balance refresh skipped: {skip}",
+                    send_email=False,
+                )
+                return False
             logger.warning(f"[{account_name}] ⚠️ No account info returned from API")
             return False
         

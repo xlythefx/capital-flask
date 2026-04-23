@@ -12,7 +12,6 @@ Runs on port 5001 so main.py stays purely for trade insertion.
 """
 
 import logging
-import os
 import threading
 import time
 from typing import Dict, Any
@@ -20,23 +19,16 @@ from typing import Dict, Any
 import requests
 from flask import Flask, request, jsonify
 from .capital_api import CapitalComAPI
+from .capital_api_logs_client import post_capital_api_log
 
-try:
-    from .config import (
-        API_BASE_URL,
-        ACCOUNTS_LISTENER_PORT,
-        ACCOUNTS_LISTENER_SECRET,
-        MAIN_APP_URL,
-        LOGIN_LOOP_INTERVAL,
-        ACCOUNTS_API_BACKOFF,
-    )
-except ImportError:
-    API_BASE_URL = os.environ.get("API_BASE_URL", "http://localhost/sinegu-api")
-    ACCOUNTS_LISTENER_PORT = int(os.environ.get("ACCOUNTS_LISTENER_PORT", "5001"))
-    ACCOUNTS_LISTENER_SECRET = os.environ.get("ACCOUNTS_LISTENER_SECRET", "sinegu-accounts-listener-secret")
-    MAIN_APP_URL = os.environ.get("MAIN_APP_URL", "http://localhost:5000")
-    LOGIN_LOOP_INTERVAL = int(os.environ.get("LOGIN_LOOP_INTERVAL", "300"))
-    ACCOUNTS_API_BACKOFF = int(os.environ.get("ACCOUNTS_API_BACKOFF", "30"))
+from .config import (
+    API_BASE_URL,
+    ACCOUNTS_LISTENER_PORT,
+    ACCOUNTS_LISTENER_SECRET,
+    MAIN_APP_URL,
+    LOGIN_LOOP_INTERVAL,
+    ACCOUNTS_API_BACKOFF,
+)
 
 logging.basicConfig(
     level=logging.INFO,
@@ -99,7 +91,12 @@ def db_update_account_session(account_id, cst: str, x_security_token: str) -> bo
 
 
 def refresh_account_session(account_name: str, account_config: Dict[str, Any]) -> bool:
-    """Log in to Capital.com for one account and store session in DB. Never deletes accounts."""
+    """Log in to Capital.com for one account and store session in DB. Never deletes accounts.
+
+    Uses ``session_retry_on_429=False`` so a rate-limited account is skipped immediately
+    (single attempt) rather than blocking the loop for 20–30 seconds.  The failure is
+    recorded in ``capital_api_logs`` without an admin email.
+    """
     account_id = account_config.get("id")
     if not account_id:
         return False
@@ -110,20 +107,40 @@ def refresh_account_session(account_name: str, account_config: Dict[str, Any]) -
             account_config["password"],
             account_config.get("demo", False),
             account_name=account_name,
+            session_retry_on_429=False,
         )
         if not api.login():
             status = getattr(api, "_last_login_status_code", None)
             if status == 429:
-                logger.warning("[%s] Login skipped (rate limited).", account_name)
+                logger.warning("[%s] Session refresh skipped — rate limited (429).", account_name)
+                post_capital_api_log(
+                    "rate_limited",
+                    account_id=account_id,
+                    account_name=account_name,
+                    http_status=429,
+                    source="accounts_listener_session",
+                    message="Session refresh skipped: rate limited (429)",
+                    send_email=False,
+                )
                 return False
             if status in (401, 403):
+                event_type = "invalid_api_key" if status == 401 else "login_failed"
                 logger.warning(
-                    "[%s] Login failed (invalid credentials %s); fix credentials in DB — account not deleted.",
+                    "[%s] Session refresh failed — invalid credentials (HTTP %s); fix in DB — account not deleted.",
                     account_name,
                     status,
                 )
+                post_capital_api_log(
+                    event_type,
+                    account_id=account_id,
+                    account_name=account_name,
+                    http_status=status,
+                    source="accounts_listener_session",
+                    message=f"Session refresh failed: HTTP {status}",
+                    send_email=False,
+                )
             else:
-                logger.warning("[%s] Login failed (status=%s); transient/unknown.", account_name, status)
+                logger.warning("[%s] Session refresh failed (status=%s); transient/unknown.", account_name, status)
             return False
         cst = api.cst
         security_token = api.security_token

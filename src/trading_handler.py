@@ -104,6 +104,37 @@ def is_user_asset_disabled(
         return False
 
 
+def _capital_session_error_result(api: Any) -> Dict[str, Any]:
+    """
+    When get_account_info (or similar) returns falsy, return a dict for the webhook
+    execution summary so main.py can log to capital_api_logs and not mis-count
+    `accounts_executed` (return None skips details entirely -- bad for 401/403).
+    """
+    status = getattr(api, "_last_login_status_code", None)
+    if status == 429:
+        return {
+            "error": "rate_limited",
+            "message": "Capital.com API rate limited (429). Slow down requests — try again in a few minutes.",
+        }
+    if status == 401:
+        return {
+            "error": "invalid_api_key",
+            "http_status": 401,
+            "message": "Capital.com rejected credentials (HTTP 401, e.g. error.invalid.api.key).",
+        }
+    if status is not None:
+        return {
+            "error": "login_failed",
+            "http_status": int(status),
+            "message": f"Could not open Capital.com session (HTTP {status}).",
+        }
+    return {
+        "error": "login_failed",
+        "http_status": None,
+        "message": "Could not get account info (login or session failed).",
+    }
+
+
 def handle_add(
     account_name: str,
     account_config: Dict[str, Any],
@@ -148,15 +179,12 @@ def handle_add(
     )
     account_info = api.get_account_info(db_update_account_balance=db_update_account_balance)
     if not account_info:
-        status = getattr(api, "_last_login_status_code", None)
-        if status == 429:
+        err = _capital_session_error_result(api)
+        if err.get("error") == "rate_limited":
             logging.warning(f"[{account_name}] ⚠️ Capital.com rate limited (429) — slow down requests")
-            return {
-                "error": "rate_limited",
-                "message": "Capital.com API rate limited (429). Slow down requests — try again in a few minutes.",
-            }
-        logging.error(f"[{account_name}] ❌ Could not get account info (login may have failed)")
-        return None
+        else:
+            logging.error(f"[{account_name}] ❌ Could not get account info (login may have failed)")
+        return err
     logging.info(f"[{account_name}] ✅ Logged in successfully for {ticker}")
 
     uni_id = account_config.get("uni_id")
@@ -334,15 +362,12 @@ def handle_sell(
     )
     account_info = api.get_account_info(db_update_account_balance=db_update_account_balance)
     if not account_info:
-        status = getattr(api, "_last_login_status_code", None)
-        if status == 429:
+        err = _capital_session_error_result(api)
+        if err.get("error") == "rate_limited":
             logging.warning(f"[{account_name}] ⚠️ Capital.com rate limited (429) — slow down requests")
-            return {
-                "error": "rate_limited",
-                "message": "Capital.com API rate limited (429). Slow down requests — try again in a few minutes.",
-            }
-        logging.error(f"[{account_name}] ❌ Could not get account info (login may have failed)")
-        return None
+        else:
+            logging.error(f"[{account_name}] ❌ Could not get account info (login may have failed)")
+        return err
     logging.info(f"[{account_name}] ✅ Logged in successfully for SELL {ticker}")
 
     uni_id = account_config.get("uni_id")
@@ -512,13 +537,18 @@ def handle_exit(
         db_update_session_callback=db_update_session_callback,
     )
     positions = api.get_positions()
-    status = getattr(api, "_last_login_status_code", None)
-    if status == 429:
+    st = getattr(api, "_last_login_status_code", None)
+    if st == 429:
         logging.warning(f"[{account_name}] ⚠️ Capital.com rate limited (429) — slow down requests")
         return {
             "error": "rate_limited",
             "message": "Capital.com API rate limited (429). Slow down requests — try again in a few minutes.",
         }
+    if st == 401 or st == 403:
+        logging.error(
+            f"[{account_name}] ❌ Session/auth failed (HTTP {st}) for {exit_label} — check API key and credentials"
+        )
+        return _capital_session_error_result(api)
     logging.info(f"[{account_name}] ✅ Logged in successfully for {exit_label} {ticker}")
     # Normalize ticker to base symbol so "GBPCHF_SHORT" -> "GBPCHF"; API returns epic like "GBP-CHF" or "IX.D.GBPJPY.DAILY.IP"
     ticker_base = ticker.replace("_SHORT", "").replace("_LONG", "").strip().upper()

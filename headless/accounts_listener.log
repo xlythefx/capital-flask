@@ -11802,3 +11802,457 @@
 2026-04-21 19:29:51,434 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
 2026-04-21 19:29:52,242 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
 2026-04-21 19:29:54,260 - INFO - [accounts_listener] Login loop iteration #3: 1 ok, 0 failed
+2026-04-22 14:19:14,381 - INFO - [accounts_listener] Starting accounts listener on port 5001 (forwarding to http://localhost:5000)
+2026-04-22 14:19:14,382 - INFO - [accounts_listener] Login loop thread started (interval=10s)
+ * Serving Flask app 'accounts_listener'
+ * Debug mode: off
+2026-04-22 14:19:14,395 - INFO - [werkzeug] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.0.102:5001
+2026-04-22 14:19:14,395 - INFO - [werkzeug] [33mPress CTRL+C to quit[0m
+2026-04-22 14:19:14,406 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:19:15,103 - WARNING - [root] [Capital.com] Login skipped — rate limited (429) for anastacia1289@gmail.com (background fetch, no retry)
+2026-04-22 14:19:15,103 - WARNING - [accounts_listener] [master] Session refresh skipped — rate limited (429).
+2026-04-22 14:19:17,121 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:19:17,826 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:19:17,827 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:19:19,863 - INFO - [accounts_listener] Login loop iteration #1: 0 ok, 2 failed
+2026-04-22 14:19:29,894 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:19:30,737 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:19:32,745 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:19:33,427 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:19:33,428 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:19:35,460 - INFO - [accounts_listener] Login loop iteration #2: 1 ok, 1 failed
+2026-04-22 14:19:45,478 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:19:46,332 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:19:48,365 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:19:49,089 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:19:49,089 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:19:51,125 - INFO - [accounts_listener] Login loop iteration #3: 1 ok, 1 failed
+2026-04-22 14:20:01,143 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:20:02,018 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:20:04,061 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:20:04,801 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:20:04,801 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:20:06,855 - INFO - [accounts_listener] Login loop iteration #4: 1 ok, 1 failed
+2026-04-22 14:20:16,871 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:20:17,697 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:20:19,730 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:20:20,473 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:20:20,473 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:20:22,506 - INFO - [accounts_listener] Login loop iteration #5: 1 ok, 1 failed
+2026-04-22 14:20:32,514 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:20:33,357 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:20:35,368 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:20:36,166 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:20:36,166 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:20:38,201 - INFO - [accounts_listener] Login loop iteration #6: 1 ok, 1 failed
+2026-04-22 14:20:48,210 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:20:49,069 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:20:51,102 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:20:51,824 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:20:51,824 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:20:53,866 - INFO - [accounts_listener] Login loop iteration #7: 1 ok, 1 failed
+2026-04-22 14:21:03,891 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:21:04,737 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:21:06,760 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:21:07,466 - WARNING - [root] [Capital.com] Login skipped — rate limited (429) for seed+fa9f@example.invalid (background fetch, no retry)
+2026-04-22 14:21:07,466 - WARNING - [accounts_listener] [Account 1] Session refresh skipped — rate limited (429).
+2026-04-22 14:21:09,516 - INFO - [accounts_listener] Login loop iteration #8: 1 ok, 1 failed
+2026-04-22 14:21:19,550 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:21:20,389 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:21:22,425 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:21:23,131 - WARNING - [root] [Capital.com] Login skipped — rate limited (429) for seed+fa9f@example.invalid (background fetch, no retry)
+2026-04-22 14:21:23,131 - WARNING - [accounts_listener] [Account 1] Session refresh skipped — rate limited (429).
+2026-04-22 14:21:25,189 - INFO - [accounts_listener] Login loop iteration #9: 1 ok, 1 failed
+2026-04-22 14:21:35,232 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:21:36,038 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:21:38,060 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:21:38,771 - WARNING - [root] [Capital.com] Login skipped — rate limited (429) for seed+fa9f@example.invalid (background fetch, no retry)
+2026-04-22 14:21:38,771 - WARNING - [accounts_listener] [Account 1] Session refresh skipped — rate limited (429).
+2026-04-22 14:21:40,778 - INFO - [accounts_listener] Login loop iteration #10: 1 ok, 1 failed
+2026-04-22 14:21:50,800 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:21:51,609 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:21:53,636 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:21:54,358 - WARNING - [root] [Capital.com] Login skipped — rate limited (429) for seed+fa9f@example.invalid (background fetch, no retry)
+2026-04-22 14:21:54,358 - WARNING - [accounts_listener] [Account 1] Session refresh skipped — rate limited (429).
+2026-04-22 14:21:56,395 - INFO - [accounts_listener] Login loop iteration #11: 1 ok, 1 failed
+2026-04-22 14:22:06,415 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:22:07,286 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:22:09,308 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:22:09,996 - WARNING - [root] [Capital.com] Login skipped — rate limited (429) for seed+fa9f@example.invalid (background fetch, no retry)
+2026-04-22 14:22:09,997 - WARNING - [accounts_listener] [Account 1] Session refresh skipped — rate limited (429).
+2026-04-22 14:22:12,020 - INFO - [accounts_listener] Login loop iteration #12: 1 ok, 1 failed
+2026-04-22 14:22:22,027 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:22:22,865 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:22:24,885 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:22:25,585 - WARNING - [root] [Capital.com] Login skipped — rate limited (429) for seed+fa9f@example.invalid (background fetch, no retry)
+2026-04-22 14:22:25,585 - WARNING - [accounts_listener] [Account 1] Session refresh skipped — rate limited (429).
+2026-04-22 14:22:27,621 - INFO - [accounts_listener] Login loop iteration #13: 1 ok, 1 failed
+2026-04-22 14:22:37,642 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:22:38,486 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:22:40,514 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:22:41,216 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:22:41,216 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:22:43,227 - INFO - [accounts_listener] Login loop iteration #14: 1 ok, 1 failed
+2026-04-22 14:22:53,273 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:22:54,109 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:22:56,134 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:22:56,904 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:22:56,905 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:22:58,921 - INFO - [accounts_listener] Login loop iteration #15: 1 ok, 1 failed
+2026-04-22 14:23:08,943 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:23:09,765 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:23:11,790 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:23:12,517 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:23:12,517 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:23:14,546 - INFO - [accounts_listener] Login loop iteration #16: 1 ok, 1 failed
+2026-04-22 14:23:24,564 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:23:25,385 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:23:27,408 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:23:28,122 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:23:28,122 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:23:30,130 - INFO - [accounts_listener] Login loop iteration #17: 1 ok, 1 failed
+2026-04-22 14:23:40,148 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:23:40,965 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:23:42,982 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:23:43,694 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:23:43,694 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:23:45,740 - INFO - [accounts_listener] Login loop iteration #18: 1 ok, 1 failed
+2026-04-22 14:23:55,762 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:23:56,636 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:23:58,643 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:23:59,360 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:23:59,360 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:24:01,394 - INFO - [accounts_listener] Login loop iteration #19: 1 ok, 1 failed
+2026-04-22 14:24:11,434 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:24:12,283 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:24:14,300 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:24:15,036 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:24:15,036 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:24:17,060 - INFO - [accounts_listener] Login loop iteration #20: 1 ok, 1 failed
+2026-04-22 14:24:27,071 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:24:27,906 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:24:29,919 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:24:30,639 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:24:30,639 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:24:32,685 - INFO - [accounts_listener] Login loop iteration #21: 1 ok, 1 failed
+2026-04-22 14:24:42,700 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:24:43,518 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:24:45,562 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:24:46,277 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:24:46,278 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:24:48,300 - INFO - [accounts_listener] Login loop iteration #22: 1 ok, 1 failed
+2026-04-22 14:24:58,335 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:24:59,137 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:25:01,166 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:25:01,872 - WARNING - [root] [Capital.com] Login skipped — rate limited (429) for seed+fa9f@example.invalid (background fetch, no retry)
+2026-04-22 14:25:01,872 - WARNING - [accounts_listener] [Account 1] Session refresh skipped — rate limited (429).
+2026-04-22 14:25:03,923 - INFO - [accounts_listener] Login loop iteration #23: 1 ok, 1 failed
+2026-04-22 14:25:13,943 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:25:14,778 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:25:16,797 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:25:17,784 - WARNING - [root] [Capital.com] Login skipped — rate limited (429) for seed+fa9f@example.invalid (background fetch, no retry)
+2026-04-22 14:25:17,784 - WARNING - [accounts_listener] [Account 1] Session refresh skipped — rate limited (429).
+2026-04-22 14:25:19,799 - INFO - [accounts_listener] Login loop iteration #24: 1 ok, 1 failed
+2026-04-22 14:25:29,819 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:25:30,630 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:25:32,648 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:25:33,392 - WARNING - [root] [Capital.com] Login skipped — rate limited (429) for seed+fa9f@example.invalid (background fetch, no retry)
+2026-04-22 14:25:33,393 - WARNING - [accounts_listener] [Account 1] Session refresh skipped — rate limited (429).
+2026-04-22 14:25:35,432 - INFO - [accounts_listener] Login loop iteration #25: 1 ok, 1 failed
+2026-04-22 14:25:45,459 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:25:46,290 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:25:48,306 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:25:49,007 - WARNING - [root] [Capital.com] Login skipped — rate limited (429) for seed+fa9f@example.invalid (background fetch, no retry)
+2026-04-22 14:25:49,007 - WARNING - [accounts_listener] [Account 1] Session refresh skipped — rate limited (429).
+2026-04-22 14:25:51,036 - INFO - [accounts_listener] Login loop iteration #26: 1 ok, 1 failed
+2026-04-22 14:26:01,068 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:26:01,896 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:26:03,942 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:26:04,620 - WARNING - [root] [Capital.com] Login skipped — rate limited (429) for seed+fa9f@example.invalid (background fetch, no retry)
+2026-04-22 14:26:04,620 - WARNING - [accounts_listener] [Account 1] Session refresh skipped — rate limited (429).
+2026-04-22 14:26:06,641 - INFO - [accounts_listener] Login loop iteration #27: 1 ok, 1 failed
+2026-04-22 14:26:16,660 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:26:17,518 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:26:19,551 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:26:20,232 - WARNING - [root] [Capital.com] Login skipped — rate limited (429) for seed+fa9f@example.invalid (background fetch, no retry)
+2026-04-22 14:26:20,232 - WARNING - [accounts_listener] [Account 1] Session refresh skipped — rate limited (429).
+2026-04-22 14:26:22,264 - INFO - [accounts_listener] Login loop iteration #28: 1 ok, 1 failed
+2026-04-22 14:26:32,272 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:26:33,085 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:26:35,118 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:26:35,841 - WARNING - [root] [Capital.com] Login skipped — rate limited (429) for seed+fa9f@example.invalid (background fetch, no retry)
+2026-04-22 14:26:35,841 - WARNING - [accounts_listener] [Account 1] Session refresh skipped — rate limited (429).
+2026-04-22 14:26:37,869 - INFO - [accounts_listener] Login loop iteration #29: 1 ok, 1 failed
+2026-04-22 14:26:47,889 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:26:48,718 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:26:50,752 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:26:51,487 - WARNING - [root] [Capital.com] Login skipped — rate limited (429) for seed+fa9f@example.invalid (background fetch, no retry)
+2026-04-22 14:26:51,487 - WARNING - [accounts_listener] [Account 1] Session refresh skipped — rate limited (429).
+2026-04-22 14:26:53,521 - INFO - [accounts_listener] Login loop iteration #30: 1 ok, 1 failed
+2026-04-22 14:27:03,542 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:27:04,360 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:27:06,412 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:45:40,087 - INFO - [accounts_listener] Starting accounts listener on port 5001 (forwarding to http://localhost:5000)
+2026-04-22 14:45:40,087 - INFO - [accounts_listener] Login loop thread started (interval=60s)
+ * Serving Flask app 'accounts_listener'
+ * Debug mode: off
+2026-04-22 14:45:40,098 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:45:40,135 - INFO - [werkzeug] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.0.102:5001
+2026-04-22 14:45:40,135 - INFO - [werkzeug] [33mPress CTRL+C to quit[0m
+2026-04-22 14:45:49,229 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:45:51,259 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:45:52,290 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:45:52,290 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:45:54,312 - INFO - [accounts_listener] Login loop iteration #1: 1 ok, 1 failed
+2026-04-22 14:46:54,344 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:46:55,221 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:46:57,237 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:46:58,173 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:46:58,173 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:47:00,184 - INFO - [accounts_listener] Login loop iteration #2: 1 ok, 1 failed
+2026-04-22 14:48:00,232 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:48:01,097 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:48:03,129 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:48:03,838 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:48:03,838 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:48:05,853 - INFO - [accounts_listener] Login loop iteration #3: 1 ok, 1 failed
+2026-04-22 14:49:05,868 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:49:06,745 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:49:08,765 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:49:09,470 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:49:09,470 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:49:11,492 - INFO - [accounts_listener] Login loop iteration #4: 1 ok, 1 failed
+2026-04-22 14:50:11,508 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:50:12,354 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:50:14,380 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:50:15,138 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:50:15,138 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:50:17,153 - INFO - [accounts_listener] Login loop iteration #5: 1 ok, 1 failed
+2026-04-22 14:51:17,160 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:51:18,027 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:51:20,043 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:51:20,758 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:51:20,758 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:51:22,783 - INFO - [accounts_listener] Login loop iteration #6: 1 ok, 1 failed
+2026-04-22 14:52:22,800 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:52:23,632 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:52:25,665 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:52:26,417 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:52:26,417 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:52:28,453 - INFO - [accounts_listener] Login loop iteration #7: 1 ok, 1 failed
+2026-04-22 14:53:28,496 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:53:29,380 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:53:31,412 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:53:32,118 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:53:32,119 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:53:34,155 - INFO - [accounts_listener] Login loop iteration #8: 1 ok, 1 failed
+2026-04-22 14:54:34,166 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:54:35,012 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:54:37,026 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:54:37,731 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:54:37,732 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:54:39,762 - INFO - [accounts_listener] Login loop iteration #9: 1 ok, 1 failed
+2026-04-22 14:55:39,779 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:55:40,650 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:55:42,677 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:55:43,374 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:55:43,374 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:55:45,397 - INFO - [accounts_listener] Login loop iteration #10: 1 ok, 1 failed
+2026-04-22 14:56:45,413 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:56:46,251 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:56:48,282 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:56:48,990 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:56:48,990 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:56:51,027 - INFO - [accounts_listener] Login loop iteration #11: 1 ok, 1 failed
+2026-04-22 14:57:51,035 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:57:51,857 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:57:53,897 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:57:54,629 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:57:54,629 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:57:56,645 - INFO - [accounts_listener] Login loop iteration #12: 1 ok, 1 failed
+2026-04-22 14:58:56,662 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:58:57,485 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:58:59,496 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:59:00,203 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:59:00,203 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 14:59:02,233 - INFO - [accounts_listener] Login loop iteration #13: 1 ok, 1 failed
+2026-04-22 15:00:02,263 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:00:03,092 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:00:05,128 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:00:05,815 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:00:05,816 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:00:07,852 - INFO - [accounts_listener] Login loop iteration #14: 1 ok, 1 failed
+2026-04-22 15:01:07,875 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:01:08,760 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:01:10,785 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:01:11,468 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:01:11,468 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:01:13,508 - INFO - [accounts_listener] Login loop iteration #15: 1 ok, 1 failed
+2026-04-22 15:02:13,520 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:02:14,394 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:02:16,411 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:02:17,141 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:02:17,141 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:02:19,153 - INFO - [accounts_listener] Login loop iteration #16: 1 ok, 1 failed
+2026-04-22 15:03:19,173 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:03:20,077 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:03:22,115 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:03:22,818 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:03:22,819 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:03:24,825 - INFO - [accounts_listener] Login loop iteration #17: 1 ok, 1 failed
+2026-04-22 15:04:24,848 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:04:25,724 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:04:27,736 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:04:28,484 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:04:28,485 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:04:30,512 - INFO - [accounts_listener] Login loop iteration #18: 1 ok, 1 failed
+2026-04-22 15:05:30,540 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:05:31,415 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:05:33,443 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:05:34,172 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:05:34,172 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:05:36,210 - INFO - [accounts_listener] Login loop iteration #19: 1 ok, 1 failed
+2026-04-22 15:06:36,233 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:06:37,400 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:06:39,415 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:06:40,117 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:06:40,117 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:06:42,147 - INFO - [accounts_listener] Login loop iteration #20: 1 ok, 1 failed
+2026-04-22 15:07:42,159 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:07:42,990 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:07:44,997 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:07:45,686 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:07:45,686 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:07:47,720 - INFO - [accounts_listener] Login loop iteration #21: 1 ok, 1 failed
+2026-04-22 15:08:47,739 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:08:48,569 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:08:50,579 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:08:51,245 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:08:51,245 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:08:53,257 - INFO - [accounts_listener] Login loop iteration #22: 1 ok, 1 failed
+2026-04-22 15:09:53,288 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:09:54,142 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:09:56,148 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:09:56,860 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:09:56,860 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:09:58,877 - INFO - [accounts_listener] Login loop iteration #23: 1 ok, 1 failed
+2026-04-22 15:10:58,896 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:10:59,722 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:11:01,741 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:11:02,422 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:11:02,422 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:11:04,444 - INFO - [accounts_listener] Login loop iteration #24: 1 ok, 1 failed
+2026-04-22 15:12:04,461 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:12:05,304 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:12:07,313 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:12:08,009 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:12:08,009 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:12:10,036 - INFO - [accounts_listener] Login loop iteration #25: 1 ok, 1 failed
+2026-04-22 15:13:10,066 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:13:11,197 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:13:13,229 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:13:13,927 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:13:13,927 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:13:15,952 - INFO - [accounts_listener] Login loop iteration #26: 1 ok, 1 failed
+2026-04-22 15:14:15,961 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:14:16,837 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:14:18,850 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:14:19,535 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:14:19,536 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:14:21,560 - INFO - [accounts_listener] Login loop iteration #27: 1 ok, 1 failed
+2026-04-22 15:15:21,587 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:15:22,445 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:15:24,479 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:15:25,208 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:15:25,208 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:15:27,220 - INFO - [accounts_listener] Login loop iteration #28: 1 ok, 1 failed
+2026-04-22 15:16:27,234 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:16:28,114 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:16:30,133 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:16:30,865 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:16:30,865 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:16:32,881 - INFO - [accounts_listener] Login loop iteration #29: 1 ok, 1 failed
+2026-04-22 15:17:32,901 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:17:33,741 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:17:35,756 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:17:36,468 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:17:36,469 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:17:38,487 - INFO - [accounts_listener] Login loop iteration #30: 1 ok, 1 failed
+2026-04-22 15:18:38,510 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:18:39,372 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:18:41,382 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:18:42,061 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:18:42,061 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:18:44,070 - INFO - [accounts_listener] Login loop iteration #31: 1 ok, 1 failed
+2026-04-22 15:19:44,090 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:19:44,984 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:19:46,990 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:19:47,730 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:19:47,730 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:19:49,769 - INFO - [accounts_listener] Login loop iteration #32: 1 ok, 1 failed
+2026-04-22 15:20:49,784 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:20:50,676 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:20:52,704 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:20:53,434 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:20:53,434 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:20:55,458 - INFO - [accounts_listener] Login loop iteration #33: 1 ok, 1 failed
+2026-04-22 15:21:55,470 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:21:56,313 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:21:58,321 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:21:59,067 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:21:59,067 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:22:01,090 - INFO - [accounts_listener] Login loop iteration #34: 1 ok, 1 failed
+2026-04-22 15:23:01,102 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:23:01,974 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:23:03,980 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:23:04,692 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:23:04,693 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:23:06,718 - INFO - [accounts_listener] Login loop iteration #35: 1 ok, 1 failed
+2026-04-22 15:24:06,751 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:24:07,578 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:24:09,622 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:24:10,333 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:24:10,333 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:24:12,365 - INFO - [accounts_listener] Login loop iteration #36: 1 ok, 1 failed
+2026-04-22 15:25:12,397 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:25:13,216 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:25:15,225 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:25:15,954 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:25:15,954 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:25:17,986 - INFO - [accounts_listener] Login loop iteration #37: 1 ok, 1 failed
+2026-04-22 15:26:17,997 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:26:18,823 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:26:20,848 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:26:21,549 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:26:21,549 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:26:23,556 - INFO - [accounts_listener] Login loop iteration #38: 1 ok, 1 failed
+2026-04-22 15:27:23,577 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:27:24,394 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:27:26,405 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:27:27,102 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:27:27,102 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:27:29,138 - INFO - [accounts_listener] Login loop iteration #39: 1 ok, 1 failed
+2026-04-22 15:28:29,149 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:28:30,027 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:28:32,044 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:28:32,796 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:28:32,797 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:28:34,805 - INFO - [accounts_listener] Login loop iteration #40: 1 ok, 1 failed
+2026-04-22 15:29:34,832 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:29:35,670 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:29:37,716 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:29:38,440 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:29:38,440 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:29:40,454 - INFO - [accounts_listener] Login loop iteration #41: 1 ok, 1 failed
+2026-04-22 15:30:40,478 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 15:30:41,359 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 15:30:43,395 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 15:30:44,075 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 15:30:44,075 - WARNING - [accounts_listener] [Account 1] Session refresh failed — invalid credentials (HTTP 401); fix in DB — account not deleted.
+2026-04-22 15:30:46,093 - INFO - [accounts_listener] Login loop iteration #42: 1 ok, 1 failed

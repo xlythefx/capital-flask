@@ -3,7 +3,7 @@
 """
 Fetch Transactions from Capital.com API
 Continuously fetches transaction history for all accounts and inserts into capital_transactions table.
-Runs in an infinite loop, checking every 5 seconds.
+Runs in an infinite loop; interval from config (default 5 minutes).
 
 Mode: Date Range - Fetches transactions from yesterday to today (2-day rolling window)
 - Uses from_date and to_date parameters (YYYY-MM-DDTHH:MM:SS format)
@@ -20,23 +20,15 @@ from typing import Dict, Any, Optional, List
 
 import requests
 from .capital_api import CapitalComAPI
+from .capital_api_logs_client import post_capital_api_log
 
-# Import configuration from config
-try:
-    from .config import (
-        API_BASE_URL,
-        TRANSACTION_LOOP_INTERVAL,
-        TRANSACTION_MAX_RETRIES,
-        TRANSACTION_RETRY_DELAY,
-        ACCOUNTS_API_BACKOFF,
-    )
-except ImportError:
-    # Fallback if config is missing
-    API_BASE_URL = "http://localhost/sinegu-api"
-    TRANSACTION_LOOP_INTERVAL = 5
-    TRANSACTION_MAX_RETRIES = 3
-    TRANSACTION_RETRY_DELAY = 2
-    ACCOUNTS_API_BACKOFF = 20
+from .config import (
+    API_BASE_URL,
+    TRANSACTION_LOOP_INTERVAL,
+    TRANSACTION_MAX_RETRIES,
+    TRANSACTION_RETRY_DELAY,
+    ACCOUNTS_API_BACKOFF,
+)
 
 BASE_DIR = os.path.expanduser("~/Desktop/SineguAuto")
 LOG_FILE = os.path.join(BASE_DIR, "fetch_transactions.log")
@@ -339,6 +331,7 @@ def process_account_transactions(account_name: str, account_config: Dict[str, An
             session_last_used_at=account_config.get("session_last_used_at"),
             account_id=account_config.get("id"),
             db_update_session_callback=db_update_account_session,
+            session_retry_on_429=False,
         )
         # Fetch transactions using date range (yesterday to current time)
         # Only fetch DEPOSIT and WITHDRAWAL transaction types
@@ -347,37 +340,51 @@ def process_account_transactions(account_name: str, account_config: Dict[str, An
         
         all_transactions = []
         date_range_failed = False
-        
-        # Fetch DEPOSIT transactions
+
+        # Fetch DEPOSIT transactions (single attempt — no Capital-side retry loop).
         deposit_transactions = None
-        for attempt in range(MAX_RETRIES):
-            try:
-                deposit_transactions = api.get_transaction_history(from_date=from_date, to_date=to_date, transaction_type="DEPOSIT")
-                if deposit_transactions is not None:
-                    break
+        try:
+            deposit_transactions = api.get_transaction_history(
+                from_date=from_date, to_date=to_date, transaction_type="DEPOSIT"
+            )
+            if deposit_transactions is None:
                 date_range_failed = True
-            except Exception as exc:
-                logger.warning(f"[{account_name}] ⚠️ DEPOSIT fetch attempt {attempt + 1}/{MAX_RETRIES} failed: {exc}")
-                date_range_failed = True
-                if attempt < MAX_RETRIES - 1:
-                    time.sleep(RETRY_DELAY)
-                    continue
-        
-        # Fetch WITHDRAWAL transactions
+        except Exception as exc:
+            logger.warning(f"[{account_name}] ⚠️ DEPOSIT fetch failed: {exc}")
+            date_range_failed = True
+
+        # Skip immediately if rate limited or invalid credentials.
+        skip = api.should_skip_background_fetch()
+        if skip:
+            logger.warning(
+                "[%s] Skipping transactions fetch — %s (HTTP %s)",
+                account_name,
+                skip,
+                api._last_login_status_code or api._last_capital_http_status,
+            )
+            post_capital_api_log(
+                skip,
+                account_id=account_config.get("id"),
+                account_name=account_name,
+                http_status=api._last_login_status_code or api._last_capital_http_status,
+                source="fetch_transactions",
+                message=f"Transactions fetch skipped: {skip}",
+                send_email=False,
+            )
+            return stats
+
+        # Fetch WITHDRAWAL transactions.
         withdrawal_transactions = None
-        for attempt in range(MAX_RETRIES):
-            try:
-                withdrawal_transactions = api.get_transaction_history(from_date=from_date, to_date=to_date, transaction_type="WITHDRAWAL")
-                if withdrawal_transactions is not None:
-                    break
+        try:
+            withdrawal_transactions = api.get_transaction_history(
+                from_date=from_date, to_date=to_date, transaction_type="WITHDRAWAL"
+            )
+            if withdrawal_transactions is None:
                 date_range_failed = True
-            except Exception as exc:
-                logger.warning(f"[{account_name}] ⚠️ WITHDRAWAL fetch attempt {attempt + 1}/{MAX_RETRIES} failed: {exc}")
-                date_range_failed = True
-                if attempt < MAX_RETRIES - 1:
-                    time.sleep(RETRY_DELAY)
-                    continue
-        
+        except Exception as exc:
+            logger.warning(f"[{account_name}] ⚠️ WITHDRAWAL fetch failed: {exc}")
+            date_range_failed = True
+
         # Combine both transaction types
         if deposit_transactions:
             all_transactions.extend(deposit_transactions)
@@ -385,20 +392,18 @@ def process_account_transactions(account_name: str, account_config: Dict[str, An
         if withdrawal_transactions:
             all_transactions.extend(withdrawal_transactions)
             logger.debug(f"[{account_name}] ✅ Fetched {len(withdrawal_transactions)} WITHDRAWAL transactions")
-        
+
         # If date range failed, try fallback to lastPeriod (last 24 hours = 86400 seconds)
         if date_range_failed and len(all_transactions) == 0:
             logger.warning(
                 f"[{account_name}] ⚠️ Date range failed, trying fallback with lastPeriod=86400 (last 24 hours)"
             )
             try:
-                # Try DEPOSIT with lastPeriod
                 deposit_fallback = api.get_transaction_history(last_period=86400, transaction_type="DEPOSIT")
                 if deposit_fallback:
                     all_transactions.extend(deposit_fallback)
                     logger.info(f"[{account_name}] ✅ Fallback DEPOSIT fetch succeeded: {len(deposit_fallback)} transactions")
-                
-                # Try WITHDRAWAL with lastPeriod
+
                 withdrawal_fallback = api.get_transaction_history(last_period=86400, transaction_type="WITHDRAWAL")
                 if withdrawal_fallback:
                     all_transactions.extend(withdrawal_fallback)

@@ -318,3 +318,138 @@
 2026-03-23 10:26:24,189 - INFO - [fetch_balances] \u2705 Loaded 1 accounts from API
 2026-03-23 10:26:24,189 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
 2026-03-23 10:26:25,099 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:19:14,289 - INFO - [fetch_balances] \U0001f680 Starting balance fetcher (infinite loop, every 1 minute)
+2026-04-22 14:19:14,290 - INFO - [fetch_balances] \U0001f4c1 Log file: C:\Users\Xlythe/Desktop/SineguAuto\fetch_balances.log
+2026-04-22 14:19:14,290 - INFO - [fetch_balances] \U0001f310 API base URL: http://localhost/sinegu-api
+2026-04-22 14:19:14,290 - INFO - [fetch_balances] \u23f0 Refresh interval: 180 seconds
+2026-04-22 14:19:14,290 - INFO - [fetch_balances] \U0001f504 Iteration #1 - Refreshing balances for all accounts...
+2026-04-22 14:19:14,311 - INFO - [fetch_balances] \u2705 Loaded 2 accounts from API
+2026-04-22 14:19:14,313 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:19:15,021 - WARNING - [root] [Capital.com] Login skipped — rate limited (429) for anastacia1289@gmail.com (background fetch, no retry)
+2026-04-22 14:19:15,021 - WARNING - [fetch_balances] [master] Skipping balance refresh — rate_limited (HTTP 429)
+2026-04-22 14:19:15,535 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:19:16,260 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:19:16,260 - WARNING - [fetch_balances] [Account 1] Skipping balance refresh — invalid_api_key (HTTP 401)
+2026-04-22 14:19:16,791 - INFO - [fetch_balances] \u2705 Iteration #1 complete: 0 successful, 2 failed across all accounts
+2026-04-22 14:22:16,800 - INFO - [fetch_balances] \U0001f504 Iteration #2 - Refreshing balances for all accounts...
+2026-04-22 14:22:16,805 - INFO - [fetch_balances] \u2705 Loaded 2 accounts from API
+2026-04-22 14:22:17,538 - INFO - [root] Account response: {
+  "accounts": [
+    {
+      "accountId": "301171542112687262",
+      "accountName": "Account",
+      "status": "ENABLED",
+      "accountType": "CFD",
+      "preferred": true,
+      "balance": {
+        "balance": 16740.8,
+        "deposit": 17154.53,
+        "profitLoss": -413.73,
+        "available": 15699.29
+      },
+      "currency": "EURd",
+      "symbol": "\u20ac"
+    }
+  ]
+}
+2026-04-22 14:22:17,538 - INFO - [fetch_balances] [master] Updating DB balance: account_id=1, balance=16740.8, equity=16740.8
+2026-04-22 14:22:17,565 - INFO - [fetch_balances] [master] \u2705 Balance row updated in database
+2026-04-22 14:22:17,565 - INFO - [fetch_balances] [master] \u2705 Balance refreshed: balance=16740.8, equity=16740.8, unrealized_pnl=-413.73, deposit_amount=17154.53
+2026-04-22 14:22:18,074 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:22:18,794 - WARNING - [root] [Capital.com] Login skipped — rate limited (429) for seed+fa9f@example.invalid (background fetch, no retry)
+2026-04-22 14:22:18,795 - WARNING - [fetch_balances] [Account 1] Skipping balance refresh — rate_limited (HTTP 429)
+2026-04-22 14:22:19,307 - INFO - [fetch_balances] \u2705 Iteration #2 complete: 1 successful, 1 failed across all accounts
+2026-04-22 14:25:19,319 - INFO - [fetch_balances] \U0001f504 Iteration #3 - Refreshing balances for all accounts...
+2026-04-22 14:25:19,351 - INFO - [fetch_balances] \u2705 Loaded 2 accounts from API
+2026-04-22 14:25:20,129 - INFO - [root] Account response: {
+  "accounts": [
+    {
+      "accountId": "301171542112687262",
+      "accountName": "Account",
+      "status": "ENABLED",
+      "accountType": "CFD",
+      "preferred": true,
+      "balance": {
+        "balance": 16749.97,
+        "deposit": 17154.53,
+        "profitLoss": -404.56,
+        "available": 15708.52
+      },
+      "currency": "EURd",
+      "symbol": "\u20ac"
+    }
+  ]
+}
+2026-04-22 14:25:20,130 - INFO - [fetch_balances] [master] Updating DB balance: account_id=1, balance=16749.97, equity=16749.969999999998
+2026-04-22 14:25:20,146 - INFO - [fetch_balances] [master] \u2705 Balance row updated in database
+2026-04-22 14:25:20,146 - INFO - [fetch_balances] [master] \u2705 Balance refreshed: balance=16749.97, equity=16749.969999999998, unrealized_pnl=-404.56, deposit_amount=17154.53
+2026-04-22 14:25:20,659 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:25:21,392 - WARNING - [root] [Capital.com] Login skipped — rate limited (429) for seed+fa9f@example.invalid (background fetch, no retry)
+2026-04-22 14:25:21,393 - WARNING - [fetch_balances] [Account 1] Skipping balance refresh — rate_limited (HTTP 429)
+2026-04-22 14:25:21,936 - INFO - [fetch_balances] \u2705 Iteration #3 complete: 1 successful, 1 failed across all accounts
+2026-04-22 14:32:03,935 - INFO - [fetch_balances] \U0001f680 Starting balance fetcher (infinite loop, every 1 minute)
+2026-04-22 14:32:03,935 - INFO - [fetch_balances] \U0001f4c1 Log file: C:\Users\Xlythe/Desktop/SineguAuto\fetch_balances.log
+2026-04-22 14:32:03,935 - INFO - [fetch_balances] \U0001f310 API base URL: http://localhost/sinegu-api
+2026-04-22 14:32:03,935 - INFO - [fetch_balances] \u23f0 Refresh interval: 180 seconds
+2026-04-22 14:32:03,935 - INFO - [fetch_balances] \U0001f504 Iteration #1 - Refreshing balances for all accounts...
+2026-04-22 14:32:03,963 - INFO - [fetch_balances] \u2705 Loaded 2 accounts from API
+2026-04-22 14:32:04,711 - INFO - [root] Account response: {
+  "accounts": [
+    {
+      "accountId": "301171542112687262",
+      "accountName": "Account",
+      "status": "ENABLED",
+      "accountType": "CFD",
+      "preferred": true,
+      "balance": {
+        "balance": 16725.62,
+        "deposit": 17154.53,
+        "profitLoss": -428.91,
+        "available": 15684.16
+      },
+      "currency": "EURd",
+      "symbol": "\u20ac"
+    }
+  ]
+}
+2026-04-22 14:32:04,711 - INFO - [fetch_balances] [master] Updating DB balance: account_id=1, balance=16725.62, equity=16725.62
+2026-04-22 14:32:04,717 - INFO - [fetch_balances] [master] \u2705 Balance row updated in database
+2026-04-22 14:32:04,718 - INFO - [fetch_balances] [master] \u2705 Balance refreshed: balance=16725.62, equity=16725.62, unrealized_pnl=-428.91, deposit_amount=17154.53
+2026-04-22 14:32:05,227 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:32:06,000 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:32:06,001 - WARNING - [fetch_balances] [Account 1] Skipping balance refresh — invalid_api_key (HTTP 401)
+2026-04-22 14:32:06,529 - INFO - [fetch_balances] \u2705 Iteration #1 complete: 1 successful, 1 failed across all accounts
+2026-04-22 14:43:07,621 - INFO - [fetch_balances] \U0001f680 Starting balance fetcher (infinite loop, every 1 minute)
+2026-04-22 14:43:07,621 - INFO - [fetch_balances] \U0001f4c1 Log file: C:\Users\Xlythe/Desktop/SineguAuto\fetch_balances.log
+2026-04-22 14:43:07,621 - INFO - [fetch_balances] \U0001f310 API base URL: http://localhost/sinegu-api
+2026-04-22 14:43:07,621 - INFO - [fetch_balances] \u23f0 Refresh interval: 180 seconds
+2026-04-22 14:43:07,621 - INFO - [fetch_balances] \U0001f504 Iteration #1 - Refreshing balances for all accounts...
+2026-04-22 14:43:07,630 - INFO - [fetch_balances] \u2705 Loaded 2 accounts from API
+2026-04-22 14:43:07,632 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:43:08,489 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:43:09,191 - INFO - [root] Account response: {
+  "accounts": [
+    {
+      "accountId": "301171542112687262",
+      "accountName": "Account",
+      "status": "ENABLED",
+      "accountType": "CFD",
+      "preferred": true,
+      "balance": {
+        "balance": 16687.83,
+        "deposit": 17154.53,
+        "profitLoss": -466.7,
+        "available": 15646.23
+      },
+      "currency": "EURd",
+      "symbol": "\u20ac"
+    }
+  ]
+}
+2026-04-22 14:43:09,192 - INFO - [fetch_balances] [master] Updating DB balance: account_id=1, balance=16687.83, equity=16687.829999999998
+2026-04-22 14:43:09,197 - INFO - [fetch_balances] [master] \u2705 Balance row updated in database
+2026-04-22 14:43:09,197 - INFO - [fetch_balances] [master] \u2705 Balance refreshed: balance=16687.83, equity=16687.829999999998, unrealized_pnl=-466.7, deposit_amount=17154.53
+2026-04-22 14:43:09,710 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:43:10,411 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:43:10,411 - WARNING - [fetch_balances] [Account 1] Skipping balance refresh — invalid_api_key (HTTP 401)
+2026-04-22 14:43:10,934 - INFO - [fetch_balances] \u2705 Iteration #1 complete: 1 successful, 1 failed across all accounts

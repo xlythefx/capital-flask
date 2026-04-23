@@ -1947,3 +1947,776 @@
 2026-04-22 11:36:27,600 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
 2026-04-22 11:36:27,600 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
 2026-04-22 11:36:28,100 - INFO - [fetch_active_positions] Iteration #199 complete: 3 successful, 0 failed
+2026-04-22 11:39:32,166 - INFO - [fetch_active_positions] Iteration #200 - Syncing positions for all accounts...
+2026-04-22 11:39:32,184 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 11:39:32,184 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 11:39:32,905 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 11:39:32,905 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 11:39:33,420 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 11:39:34,136 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 11:39:34,136 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 11:39:34,639 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:39:35,470 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:39:36,380 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 11:39:36,472 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 11:39:36,472 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 11:39:36,972 - INFO - [fetch_active_positions] Iteration #200 complete: 3 successful, 0 failed
+2026-04-22 11:42:41,040 - INFO - [fetch_active_positions] Iteration #201 - Syncing positions for all accounts...
+2026-04-22 11:42:41,046 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 11:42:41,046 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 11:42:41,802 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 11:42:41,802 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 11:42:42,316 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 11:42:43,015 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 11:42:43,016 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 11:42:43,525 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:42:44,388 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:42:45,303 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 11:42:45,557 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 11:42:45,557 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 11:42:46,067 - INFO - [fetch_active_positions] Iteration #201 complete: 3 successful, 0 failed
+2026-04-22 11:45:50,144 - INFO - [fetch_active_positions] Iteration #202 - Syncing positions for all accounts...
+2026-04-22 11:45:50,164 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 11:45:50,164 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 11:45:50,935 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 11:45:50,935 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 11:45:51,446 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 11:45:52,176 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 11:45:52,176 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 11:45:52,682 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:45:53,586 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:45:54,522 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 11:45:54,788 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 11:45:54,788 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 11:45:55,299 - INFO - [fetch_active_positions] Iteration #202 complete: 3 successful, 0 failed
+2026-04-22 11:48:59,406 - INFO - [fetch_active_positions] Iteration #203 - Syncing positions for all accounts...
+2026-04-22 11:48:59,412 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 11:48:59,412 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 11:49:00,151 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 11:49:00,151 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 11:49:00,664 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 11:49:01,430 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 11:49:01,430 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 11:49:01,933 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:49:02,807 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:49:03,734 - INFO - [fetch_active_positions] Cleared 15 position(s) for account_id=1 (master)
+2026-04-22 11:49:03,985 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 15 total positions
+2026-04-22 11:49:03,985 - INFO - [fetch_active_positions] [master] Positions sync complete (15 positions)
+2026-04-22 11:49:04,494 - INFO - [fetch_active_positions] Iteration #203 complete: 3 successful, 0 failed
+2026-04-22 11:52:08,585 - INFO - [fetch_active_positions] Iteration #204 - Syncing positions for all accounts...
+2026-04-22 11:52:08,603 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 11:52:08,603 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 11:52:09,362 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 11:52:09,362 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 11:52:09,873 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 11:52:10,636 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 11:52:10,637 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 11:52:11,146 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:52:11,960 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:52:12,937 - INFO - [fetch_active_positions] Cleared 16 position(s) for account_id=1 (master)
+2026-04-22 11:52:13,098 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 16 total positions
+2026-04-22 11:52:13,098 - INFO - [fetch_active_positions] [master] Positions sync complete (16 positions)
+2026-04-22 11:52:13,612 - INFO - [fetch_active_positions] Iteration #204 complete: 3 successful, 0 failed
+2026-04-22 11:52:15,667 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-22 11:55:15,672 - INFO - [fetch_active_positions] Iteration #205 - Syncing positions for all accounts...
+2026-04-22 11:55:15,691 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 11:55:15,691 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 11:55:16,391 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 11:55:16,391 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 11:55:16,906 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 11:55:17,694 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 11:55:17,694 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 11:55:18,199 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:55:19,099 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:55:20,147 - INFO - [fetch_active_positions] Cleared 16 position(s) for account_id=1 (master)
+2026-04-22 11:55:20,394 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 16 total positions
+2026-04-22 11:55:20,394 - INFO - [fetch_active_positions] [master] Positions sync complete (16 positions)
+2026-04-22 11:55:20,904 - INFO - [fetch_active_positions] Iteration #205 complete: 3 successful, 0 failed
+2026-04-22 11:58:24,993 - INFO - [fetch_active_positions] Iteration #206 - Syncing positions for all accounts...
+2026-04-22 11:58:25,011 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 11:58:25,011 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 11:58:25,742 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 11:58:25,742 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 11:58:26,255 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 11:58:26,964 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 11:58:26,965 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 11:58:27,468 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:58:28,295 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:58:29,084 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 11:58:29,158 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 11:58:29,158 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 11:58:29,672 - INFO - [fetch_active_positions] Iteration #206 complete: 3 successful, 0 failed
+2026-04-22 11:58:31,723 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-22 12:01:31,735 - INFO - [fetch_active_positions] Iteration #207 - Syncing positions for all accounts...
+2026-04-22 12:01:31,740 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:01:31,741 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:01:32,480 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:01:32,480 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:01:32,991 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:01:33,744 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:01:33,744 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:01:34,253 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:01:35,153 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:01:35,956 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:01:36,126 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:01:36,126 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:01:36,640 - INFO - [fetch_active_positions] Iteration #207 complete: 3 successful, 0 failed
+2026-04-22 12:01:38,700 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-22 12:04:38,713 - INFO - [fetch_active_positions] Iteration #208 - Syncing positions for all accounts...
+2026-04-22 12:04:38,732 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:04:38,732 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:04:39,483 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:04:39,483 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:04:39,985 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:04:41,002 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:04:41,002 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:04:41,517 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:04:42,433 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:04:43,245 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:04:43,355 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:04:43,356 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:04:43,866 - INFO - [fetch_active_positions] Iteration #208 complete: 3 successful, 0 failed
+2026-04-22 12:07:47,973 - INFO - [fetch_active_positions] Iteration #209 - Syncing positions for all accounts...
+2026-04-22 12:07:48,007 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:07:48,007 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:07:48,761 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:07:48,761 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:07:49,275 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:07:50,046 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:07:50,046 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:07:50,556 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:07:51,465 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:07:52,221 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:07:52,348 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:07:52,348 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:07:52,858 - INFO - [fetch_active_positions] Iteration #209 complete: 3 successful, 0 failed
+2026-04-22 12:10:56,967 - INFO - [fetch_active_positions] Iteration #210 - Syncing positions for all accounts...
+2026-04-22 12:10:56,973 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:10:56,974 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:10:57,718 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:10:57,718 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:10:58,230 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:10:58,971 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:10:58,971 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:10:59,478 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:11:00,333 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:11:01,134 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:11:01,274 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:11:01,274 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:11:01,785 - INFO - [fetch_active_positions] Iteration #210 complete: 3 successful, 0 failed
+2026-04-22 12:14:05,881 - INFO - [fetch_active_positions] Iteration #211 - Syncing positions for all accounts...
+2026-04-22 12:14:05,899 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:14:05,899 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:14:06,649 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:14:06,649 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:14:07,151 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:14:07,913 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:14:07,913 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:14:08,417 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:14:09,324 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:14:10,110 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:14:10,235 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:14:10,235 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:14:10,748 - INFO - [fetch_active_positions] Iteration #211 complete: 3 successful, 0 failed
+2026-04-22 12:17:14,819 - INFO - [fetch_active_positions] Iteration #212 - Syncing positions for all accounts...
+2026-04-22 12:17:14,825 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:17:14,825 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:17:15,613 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:17:15,613 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:17:16,115 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:17:16,867 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:17:16,867 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:17:17,381 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:17:18,285 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:17:19,099 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:17:19,209 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:17:19,209 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:17:19,720 - INFO - [fetch_active_positions] Iteration #212 complete: 3 successful, 0 failed
+2026-04-22 12:20:23,769 - INFO - [fetch_active_positions] Iteration #213 - Syncing positions for all accounts...
+2026-04-22 12:20:23,776 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:20:23,776 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:20:24,511 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:20:24,511 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:20:25,013 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:20:25,723 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:20:25,723 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:20:26,228 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:20:27,146 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:20:27,955 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:20:28,067 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:20:28,067 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:20:28,579 - INFO - [fetch_active_positions] Iteration #213 complete: 3 successful, 0 failed
+2026-04-22 12:23:32,678 - INFO - [fetch_active_positions] Iteration #214 - Syncing positions for all accounts...
+2026-04-22 12:23:32,685 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:23:32,685 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:23:33,481 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:23:33,481 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:23:33,990 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:23:34,708 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:23:34,709 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:23:35,224 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:23:36,169 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:23:36,984 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:23:37,066 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:23:37,066 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:23:37,573 - INFO - [fetch_active_positions] Iteration #214 complete: 3 successful, 0 failed
+2026-04-22 12:26:41,681 - INFO - [fetch_active_positions] Iteration #215 - Syncing positions for all accounts...
+2026-04-22 12:26:41,699 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:26:41,699 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:26:42,424 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:26:42,424 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:26:42,937 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:26:43,679 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:26:43,679 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:26:44,191 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:26:45,064 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:26:45,863 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:26:45,989 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:26:45,989 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:26:46,489 - INFO - [fetch_active_positions] Iteration #215 complete: 3 successful, 0 failed
+2026-04-22 12:29:50,554 - INFO - [fetch_active_positions] Iteration #216 - Syncing positions for all accounts...
+2026-04-22 12:29:50,572 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:29:50,572 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:29:51,304 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:29:51,305 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:29:51,807 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:29:52,573 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:29:52,573 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:29:53,075 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:29:53,943 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:29:54,723 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:29:54,850 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:29:54,850 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:29:55,364 - INFO - [fetch_active_positions] Iteration #216 complete: 3 successful, 0 failed
+2026-04-22 12:32:59,440 - INFO - [fetch_active_positions] Iteration #217 - Syncing positions for all accounts...
+2026-04-22 12:32:59,458 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:32:59,458 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:33:00,181 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:33:00,182 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:33:00,685 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:33:01,434 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:33:01,434 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:33:01,936 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:33:02,823 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:33:03,605 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:33:03,749 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:33:03,749 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:33:04,262 - INFO - [fetch_active_positions] Iteration #217 complete: 3 successful, 0 failed
+2026-04-22 12:36:08,346 - INFO - [fetch_active_positions] Iteration #218 - Syncing positions for all accounts...
+2026-04-22 12:36:08,355 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:36:08,356 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:36:09,096 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:36:09,096 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:36:09,610 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:36:10,367 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:36:10,367 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:36:10,874 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:36:11,734 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:36:12,544 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:36:12,643 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:36:12,643 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:36:13,148 - INFO - [fetch_active_positions] Iteration #218 complete: 3 successful, 0 failed
+2026-04-22 12:39:17,233 - INFO - [fetch_active_positions] Iteration #219 - Syncing positions for all accounts...
+2026-04-22 12:39:17,250 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:39:17,251 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:39:17,987 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:39:17,988 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:39:18,503 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:39:19,229 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:39:19,229 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:39:19,740 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:39:20,580 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:39:21,333 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:39:21,478 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:39:21,478 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:39:21,983 - INFO - [fetch_active_positions] Iteration #219 complete: 3 successful, 0 failed
+2026-04-22 12:42:26,032 - INFO - [fetch_active_positions] Iteration #220 - Syncing positions for all accounts...
+2026-04-22 12:42:26,038 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:42:26,038 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:42:26,782 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:42:26,782 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:42:27,290 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:42:28,007 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:42:28,007 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:42:28,512 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:42:29,405 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:42:30,225 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:42:30,320 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:42:30,321 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:42:30,823 - INFO - [fetch_active_positions] Iteration #220 complete: 3 successful, 0 failed
+2026-04-22 12:45:34,880 - INFO - [fetch_active_positions] Iteration #221 - Syncing positions for all accounts...
+2026-04-22 12:45:34,886 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:45:34,886 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:45:35,620 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:45:35,620 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:45:36,134 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:45:36,875 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:45:36,876 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:45:37,388 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:45:38,317 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:45:39,118 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:45:39,204 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:45:39,204 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:45:39,715 - INFO - [fetch_active_positions] Iteration #221 complete: 3 successful, 0 failed
+2026-04-22 12:48:43,736 - INFO - [fetch_active_positions] Iteration #222 - Syncing positions for all accounts...
+2026-04-22 12:48:43,743 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:48:43,743 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:48:44,489 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:48:44,489 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:48:45,003 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:48:45,730 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:48:45,730 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:48:46,235 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:48:47,121 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:48:47,876 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:48:48,041 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:48:48,041 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:48:48,543 - INFO - [fetch_active_positions] Iteration #222 complete: 3 successful, 0 failed
+2026-04-22 12:51:52,622 - INFO - [fetch_active_positions] Iteration #223 - Syncing positions for all accounts...
+2026-04-22 12:51:52,628 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:51:52,628 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:51:53,385 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:51:53,386 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:51:53,893 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:51:54,651 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:51:54,651 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:51:55,163 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:51:56,044 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:51:56,783 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:51:56,908 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:51:56,908 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:51:57,420 - INFO - [fetch_active_positions] Iteration #223 complete: 3 successful, 0 failed
+2026-04-22 12:55:01,481 - INFO - [fetch_active_positions] Iteration #224 - Syncing positions for all accounts...
+2026-04-22 12:55:01,486 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:55:01,487 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:55:02,234 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:55:02,234 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:55:02,736 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:55:03,473 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:55:03,474 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:55:03,978 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:55:04,876 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:55:05,661 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:55:05,806 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:55:05,806 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:55:06,315 - INFO - [fetch_active_positions] Iteration #224 complete: 3 successful, 0 failed
+2026-04-22 12:58:10,344 - INFO - [fetch_active_positions] Iteration #225 - Syncing positions for all accounts...
+2026-04-22 12:58:10,349 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 12:58:10,349 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 12:58:11,130 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:58:11,130 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:58:11,635 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 12:58:12,361 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 12:58:12,361 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 12:58:12,867 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 12:58:13,761 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 12:58:14,542 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 12:58:14,684 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 12:58:14,684 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 12:58:15,199 - INFO - [fetch_active_positions] Iteration #225 complete: 3 successful, 0 failed
+2026-04-22 13:01:19,267 - INFO - [fetch_active_positions] Iteration #226 - Syncing positions for all accounts...
+2026-04-22 13:01:19,273 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 13:01:19,273 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:01:20,026 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:01:20,026 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:01:20,529 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 13:01:21,303 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:01:21,303 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:01:21,812 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:01:22,721 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:01:23,528 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 13:01:23,655 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 13:01:23,655 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 13:01:24,167 - INFO - [fetch_active_positions] Iteration #226 complete: 3 successful, 0 failed
+2026-04-22 13:04:28,226 - INFO - [fetch_active_positions] Iteration #227 - Syncing positions for all accounts...
+2026-04-22 13:04:28,231 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 13:04:28,232 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:04:28,969 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:04:28,969 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:04:29,474 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 13:04:30,251 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:04:30,251 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:04:30,757 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:04:31,664 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:04:32,477 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 13:04:32,605 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 13:04:32,605 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 13:04:33,109 - INFO - [fetch_active_positions] Iteration #227 complete: 3 successful, 0 failed
+2026-04-22 13:07:37,200 - INFO - [fetch_active_positions] Iteration #228 - Syncing positions for all accounts...
+2026-04-22 13:07:37,219 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 13:07:37,219 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:07:37,979 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:07:37,979 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:07:38,493 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 13:07:39,297 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:07:39,297 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:07:39,801 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:07:40,676 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:07:41,413 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 13:07:41,536 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 13:07:41,536 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 13:07:42,047 - INFO - [fetch_active_positions] Iteration #228 complete: 3 successful, 0 failed
+2026-04-22 13:10:46,143 - INFO - [fetch_active_positions] Iteration #229 - Syncing positions for all accounts...
+2026-04-22 13:10:46,148 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 13:10:46,148 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:10:46,894 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:10:46,895 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:10:47,407 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 13:10:48,162 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:10:48,163 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:10:48,668 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:10:49,568 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:10:50,348 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 13:10:50,443 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 13:10:50,443 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 13:10:50,955 - INFO - [fetch_active_positions] Iteration #229 complete: 3 successful, 0 failed
+2026-04-22 13:13:55,063 - INFO - [fetch_active_positions] Iteration #230 - Syncing positions for all accounts...
+2026-04-22 13:13:55,081 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 13:13:55,082 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:13:55,815 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:13:55,816 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:13:56,324 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 13:13:57,085 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:13:57,085 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:13:57,589 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:13:58,476 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:13:59,269 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 13:13:59,401 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 13:13:59,401 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 13:13:59,910 - INFO - [fetch_active_positions] Iteration #230 complete: 3 successful, 0 failed
+2026-04-22 13:17:03,994 - INFO - [fetch_active_positions] Iteration #231 - Syncing positions for all accounts...
+2026-04-22 13:17:04,000 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 13:17:04,000 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:17:04,741 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:17:04,741 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:17:05,256 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 13:17:05,964 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:17:05,964 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:17:06,468 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:17:07,332 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:17:08,072 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 13:17:08,200 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 13:17:08,200 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 13:17:08,710 - INFO - [fetch_active_positions] Iteration #231 complete: 3 successful, 0 failed
+2026-04-22 13:20:12,803 - INFO - [fetch_active_positions] Iteration #232 - Syncing positions for all accounts...
+2026-04-22 13:20:12,809 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 13:20:12,809 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:20:13,569 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:20:13,570 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:20:14,080 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 13:20:14,795 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:20:14,795 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:20:15,306 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:20:16,208 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:20:16,989 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 13:20:17,105 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 13:20:17,105 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 13:20:17,608 - INFO - [fetch_active_positions] Iteration #232 complete: 3 successful, 0 failed
+2026-04-22 13:23:21,714 - INFO - [fetch_active_positions] Iteration #233 - Syncing positions for all accounts...
+2026-04-22 13:23:21,721 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 13:23:21,721 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:23:22,452 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:23:22,453 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:23:22,964 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 13:23:23,719 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:23:23,719 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:23:24,228 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:23:25,107 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:23:25,863 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 13:23:26,001 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 13:23:26,002 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 13:23:26,513 - INFO - [fetch_active_positions] Iteration #233 complete: 3 successful, 0 failed
+2026-04-22 13:26:30,574 - INFO - [fetch_active_positions] Iteration #234 - Syncing positions for all accounts...
+2026-04-22 13:26:30,609 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 13:26:30,609 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:26:31,342 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:26:31,342 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:26:31,849 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 13:26:32,554 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:26:32,555 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:26:33,057 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:26:33,961 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:26:34,744 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 13:26:34,886 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 13:26:34,886 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 13:26:35,391 - INFO - [fetch_active_positions] Iteration #234 complete: 3 successful, 0 failed
+2026-04-22 13:29:39,471 - INFO - [fetch_active_positions] Iteration #235 - Syncing positions for all accounts...
+2026-04-22 13:29:39,478 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 13:29:39,479 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:29:40,191 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:29:40,192 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:29:40,696 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 13:29:41,418 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:29:41,418 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:29:41,932 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:29:42,778 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:29:43,528 - INFO - [fetch_active_positions] Cleared 7 position(s) for account_id=1 (master)
+2026-04-22 13:29:43,643 - INFO - [fetch_active_positions] Positions reset for master: 6 tickers, 7 total positions
+2026-04-22 13:29:43,643 - INFO - [fetch_active_positions] [master] Positions sync complete (7 positions)
+2026-04-22 13:29:44,143 - INFO - [fetch_active_positions] Iteration #235 complete: 3 successful, 0 failed
+2026-04-22 13:32:48,229 - INFO - [fetch_active_positions] Iteration #236 - Syncing positions for all accounts...
+2026-04-22 13:32:48,247 - INFO - [fetch_active_positions] Loaded 3 accounts from API
+2026-04-22 13:32:48,247 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:32:48,989 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:32:48,989 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:32:49,493 - INFO - [root] [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 13:32:50,203 - ERROR - [root] [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:32:50,203 - WARNING - [fetch_active_positions] [Account 2] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:32:50,704 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:32:51,582 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:32:52,323 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 13:32:52,495 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 13:32:52,496 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 13:32:53,006 - INFO - [fetch_active_positions] Iteration #236 complete: 3 successful, 0 failed
+2026-04-22 13:32:55,053 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-22 13:35:55,055 - INFO - [fetch_active_positions] Iteration #237 - Syncing positions for all accounts...
+2026-04-22 13:35:55,060 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 13:35:55,060 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:35:55,783 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:35:55,784 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:35:56,286 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:35:57,205 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:35:57,989 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 13:35:58,081 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 13:35:58,081 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 13:35:58,591 - INFO - [fetch_active_positions] Iteration #237 complete: 2 successful, 0 failed
+2026-04-22 13:39:02,706 - INFO - [fetch_active_positions] Iteration #238 - Syncing positions for all accounts...
+2026-04-22 13:39:02,711 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 13:39:02,711 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:39:03,427 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:39:03,427 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:39:03,938 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:39:04,839 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:39:05,684 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 13:39:05,767 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 13:39:05,767 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 13:39:06,275 - INFO - [fetch_active_positions] Iteration #238 complete: 2 successful, 0 failed
+2026-04-22 13:42:10,319 - INFO - [fetch_active_positions] Iteration #239 - Syncing positions for all accounts...
+2026-04-22 13:42:10,326 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 13:42:10,326 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:42:11,057 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:42:11,058 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:42:11,570 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:42:12,491 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:42:13,262 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 13:42:13,412 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 13:42:13,413 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 13:42:13,924 - INFO - [fetch_active_positions] Iteration #239 complete: 2 successful, 0 failed
+2026-04-22 13:45:18,012 - INFO - [fetch_active_positions] Iteration #240 - Syncing positions for all accounts...
+2026-04-22 13:45:18,032 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 13:45:18,032 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:45:18,783 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:45:18,783 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:45:19,292 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:45:20,179 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:45:20,979 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 13:45:21,105 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 13:45:21,105 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 13:45:21,620 - INFO - [fetch_active_positions] Iteration #240 complete: 2 successful, 0 failed
+2026-04-22 13:48:25,704 - INFO - [fetch_active_positions] Iteration #241 - Syncing positions for all accounts...
+2026-04-22 13:48:25,724 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 13:48:25,724 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:48:26,480 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:48:26,480 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:48:26,982 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:48:27,877 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:48:28,670 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 13:48:28,801 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 13:48:28,801 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 13:48:29,311 - INFO - [fetch_active_positions] Iteration #241 complete: 2 successful, 0 failed
+2026-04-22 13:51:33,401 - INFO - [fetch_active_positions] Iteration #242 - Syncing positions for all accounts...
+2026-04-22 13:51:33,407 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 13:51:33,407 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:51:34,160 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:51:34,160 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:51:34,675 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:51:35,565 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:51:36,328 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 13:51:36,458 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 13:51:36,459 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 13:51:36,962 - INFO - [fetch_active_positions] Iteration #242 complete: 2 successful, 0 failed
+2026-04-22 13:54:41,058 - INFO - [fetch_active_positions] Iteration #243 - Syncing positions for all accounts...
+2026-04-22 13:54:41,077 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 13:54:41,077 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:54:41,795 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:54:41,795 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:54:42,308 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:54:43,194 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:54:43,975 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 13:54:44,052 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 13:54:44,052 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 13:54:44,562 - INFO - [fetch_active_positions] Iteration #243 complete: 2 successful, 0 failed
+2026-04-22 13:57:48,685 - INFO - [fetch_active_positions] Iteration #244 - Syncing positions for all accounts...
+2026-04-22 13:57:48,690 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 13:57:48,690 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:57:49,457 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:57:49,457 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 13:57:49,963 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:57:50,887 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:57:51,717 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 13:57:51,844 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 13:57:51,844 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 13:57:52,357 - INFO - [fetch_active_positions] Iteration #244 complete: 2 successful, 0 failed
+2026-04-22 14:00:56,445 - INFO - [fetch_active_positions] Iteration #245 - Syncing positions for all accounts...
+2026-04-22 14:00:56,451 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 14:00:56,451 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:00:57,227 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:00:57,227 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 14:00:57,728 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:00:58,614 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:00:59,391 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 14:00:59,548 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 14:00:59,549 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 14:01:00,063 - INFO - [fetch_active_positions] Iteration #245 complete: 2 successful, 0 failed
+2026-04-22 14:04:04,140 - INFO - [fetch_active_positions] Iteration #246 - Syncing positions for all accounts...
+2026-04-22 14:04:04,158 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 14:04:04,158 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:04:04,916 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:04:04,916 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 14:04:05,431 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:04:06,332 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:04:07,113 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 14:04:07,212 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 14:04:07,212 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 14:04:07,720 - INFO - [fetch_active_positions] Iteration #246 complete: 2 successful, 0 failed
+2026-04-22 14:07:11,804 - INFO - [fetch_active_positions] Iteration #247 - Syncing positions for all accounts...
+2026-04-22 14:07:11,821 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 14:07:11,822 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:07:12,552 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:07:12,552 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 14:07:13,060 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:07:13,945 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:07:14,734 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 14:07:14,790 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 14:07:14,790 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 14:07:15,303 - INFO - [fetch_active_positions] Iteration #247 complete: 2 successful, 0 failed
+2026-04-22 14:10:19,424 - INFO - [fetch_active_positions] Iteration #248 - Syncing positions for all accounts...
+2026-04-22 14:10:19,430 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 14:10:19,430 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:10:20,193 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:10:20,193 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 14:10:20,698 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:10:21,551 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:10:22,328 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 14:10:22,470 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 14:10:22,470 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 14:10:22,983 - INFO - [fetch_active_positions] Iteration #248 complete: 2 successful, 0 failed
+2026-04-22 14:13:27,057 - INFO - [fetch_active_positions] Iteration #249 - Syncing positions for all accounts...
+2026-04-22 14:13:27,075 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 14:13:27,075 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:13:27,782 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:13:27,783 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 14:13:28,283 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:13:29,163 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:13:29,924 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 14:13:30,070 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 14:13:30,070 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 14:13:30,583 - INFO - [fetch_active_positions] Iteration #249 complete: 2 successful, 0 failed
+2026-04-22 14:16:34,683 - INFO - [fetch_active_positions] Iteration #250 - Syncing positions for all accounts...
+2026-04-22 14:16:34,689 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 14:16:34,689 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:16:35,412 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:16:35,412 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 14:16:35,913 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:16:36,795 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:16:37,614 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 14:16:37,767 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 14:16:37,767 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 14:16:38,274 - INFO - [fetch_active_positions] Iteration #250 complete: 2 successful, 0 failed
+2026-04-22 14:19:42,339 - INFO - [fetch_active_positions] Iteration #251 - Syncing positions for all accounts...
+2026-04-22 14:19:42,359 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 14:19:42,359 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:19:43,062 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:19:43,062 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 14:19:44,352 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 14:19:44,445 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 14:19:44,445 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 14:19:44,958 - INFO - [fetch_active_positions] Iteration #251 complete: 2 successful, 0 failed
+2026-04-22 14:19:47,012 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-22 14:22:47,020 - INFO - [fetch_active_positions] Iteration #252 - Syncing positions for all accounts...
+2026-04-22 14:22:47,028 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 14:22:47,029 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:22:47,756 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:22:47,756 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 14:22:49,093 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 14:22:49,149 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 14:22:49,149 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 14:22:49,653 - INFO - [fetch_active_positions] Iteration #252 complete: 2 successful, 0 failed
+2026-04-22 14:22:51,726 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-22 14:25:51,741 - INFO - [fetch_active_positions] Iteration #253 - Syncing positions for all accounts...
+2026-04-22 14:25:51,746 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 14:25:51,746 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:25:52,479 - WARNING - [root] [Capital.com] Rate limited (429) for seed+fa9f@example.invalid. Retrying in 10 seconds... (attempt 1/3)
+2026-04-22 14:26:02,492 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True) (retry 1/2)
+2026-04-22 14:26:03,190 - WARNING - [root] [Capital.com] Rate limited (429) for seed+fa9f@example.invalid. Retrying in 10 seconds... (attempt 2/3)
+2026-04-22 14:26:13,193 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True) (retry 2/2)
+2026-04-22 14:26:13,938 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 429 {"errorCode":"error.too-many.requests"} (max retries reached)
+2026-04-22 14:26:13,938 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 14:26:15,218 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 14:26:15,310 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 14:26:15,311 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 14:26:15,811 - INFO - [fetch_active_positions] Iteration #253 complete: 2 successful, 0 failed
+2026-04-22 14:26:17,884 - INFO - [fetch_active_positions] Notified main.py to refresh positions from DB
+2026-04-22 14:29:17,888 - INFO - [fetch_active_positions] Iteration #254 - Syncing positions for all accounts...
+2026-04-22 14:29:17,893 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 14:29:17,893 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:29:18,641 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:29:18,641 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 14:29:19,975 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 14:29:20,036 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 14:29:20,036 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 14:29:20,547 - INFO - [fetch_active_positions] Iteration #254 complete: 2 successful, 0 failed
+2026-04-22 14:32:24,650 - INFO - [fetch_active_positions] Iteration #255 - Syncing positions for all accounts...
+2026-04-22 14:32:24,655 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 14:32:24,655 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:32:25,360 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:32:25,360 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 14:32:26,649 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 14:32:26,730 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 14:32:26,730 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 14:32:27,244 - INFO - [fetch_active_positions] Iteration #255 complete: 2 successful, 0 failed
+2026-04-22 14:35:31,328 - INFO - [fetch_active_positions] Iteration #256 - Syncing positions for all accounts...
+2026-04-22 14:35:31,334 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 14:35:31,334 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:35:32,077 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:35:32,077 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 14:35:33,417 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 14:35:33,565 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 14:35:33,566 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 14:35:34,074 - INFO - [fetch_active_positions] Iteration #256 complete: 2 successful, 0 failed
+2026-04-22 14:38:38,184 - INFO - [fetch_active_positions] Iteration #257 - Syncing positions for all accounts...
+2026-04-22 14:38:38,202 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 14:38:38,202 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:38:39,011 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:38:39,011 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 14:38:39,519 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:38:40,334 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:38:41,064 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 14:38:41,211 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 14:38:41,211 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 14:38:41,723 - INFO - [fetch_active_positions] Iteration #257 complete: 2 successful, 0 failed
+2026-04-22 14:41:45,817 - INFO - [fetch_active_positions] Iteration #258 - Syncing positions for all accounts...
+2026-04-22 14:41:45,836 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 14:41:45,836 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:41:46,547 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:41:46,548 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 14:41:47,060 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:41:47,897 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:41:48,689 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 14:41:48,877 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 14:41:48,877 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 14:41:49,377 - INFO - [fetch_active_positions] Iteration #258 complete: 2 successful, 0 failed
+2026-04-22 14:44:53,437 - INFO - [fetch_active_positions] Iteration #259 - Syncing positions for all accounts...
+2026-04-22 14:44:53,442 - INFO - [fetch_active_positions] Loaded 2 accounts from API
+2026-04-22 14:44:53,442 - INFO - [root] [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 14:44:54,125 - ERROR - [root] [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 14:44:54,125 - WARNING - [fetch_active_positions] [Account 1] Capital.com returned 0 positions — skipping DB overwrite (possible API glitch); keeping existing DB state
+2026-04-22 14:44:54,630 - INFO - [root] [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:44:55,431 - INFO - [root] [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:44:56,194 - INFO - [fetch_active_positions] Cleared 8 position(s) for account_id=1 (master)
+2026-04-22 14:44:56,382 - INFO - [fetch_active_positions] Positions reset for master: 7 tickers, 8 total positions
+2026-04-22 14:44:56,382 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 14:44:56,891 - INFO - [fetch_active_positions] Iteration #259 complete: 2 successful, 0 failed
+synced for master: upserted=8 (7 tickers, 8 legs)
+2026-04-22 14:44:10,341 - INFO - [fetch_active_positions] [master] Positions sync complete (8 positions)
+2026-04-22 14:44:10,852 - INFO - [fetch_active_positions] Iteration #1 complete: 1 successful, 1 failed

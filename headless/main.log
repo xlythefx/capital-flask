@@ -3076,3 +3076,897 @@ NameError: name 'Optional' is not defined
 2026-04-21 19:36:16,283 - INFO - 127.0.0.1 - - [21/Apr/2026 19:36:16] "POST /admin/refresh_positions HTTP/1.1" 200 -
 2026-04-21 19:37:36,084 - INFO - \u2705 Positions state refreshed from database
 2026-04-21 19:37:36,084 - INFO - 127.0.0.1 - - [21/Apr/2026 19:37:36] "POST /admin/refresh_positions HTTP/1.1" 200 -
+2026-04-22 11:49:58,856 - INFO - \u2699\ufe0f Configuration loaded (inline)
+2026-04-22 11:49:58,856 - INFO - \U0001f310 API base URL: http://localhost/sinegu-api
+2026-04-22 11:49:58,886 - INFO - \u2705 Bot config loaded from database (ID: 5163321)
+2026-04-22 11:49:58,886 - INFO - \u2705 All bot config values loaded and validated
+2026-04-22 11:49:58,886 - INFO - ============================================================
+2026-04-22 11:49:58,886 - INFO - \U0001f4cb BOT CONFIGURATION LOADED FROM DATABASE
+2026-04-22 11:49:58,886 - INFO - ============================================================
+2026-04-22 11:49:58,886 - INFO -   \U0001f916 Telegram Token: 7775673207...H0B4
+2026-04-22 11:49:58,886 - INFO -   \U0001f4ac Telegram Chat ID: 6695087929
+2026-04-22 11:49:58,887 - INFO -   \U0001f464 Authorized User ID: 6695087929
+2026-04-22 11:49:58,887 - INFO -   \U0001f510 Webhook Secret: sinegual_t...
+2026-04-22 11:49:58,887 - INFO -   \u26a1 Bot Status: ON
+2026-04-22 11:49:58,887 - INFO -   \U0001f4dd Notes: Main production Telegram bot config for Sinegual A...
+2026-04-22 11:49:58,887 - INFO -   \U0001f552 Last Updated: 2026-04-06 13:42:44
+2026-04-22 11:49:58,887 - INFO - ============================================================
+2026-04-22 11:49:58,904 - INFO - \u2705 Loaded 3 accounts from API
+2026-04-22 11:49:58,904 - INFO - \U0001f5c4\ufe0f Database access via PHP API endpoints
+2026-04-22 11:49:58,904 - INFO - \u2699\ufe0f Capital.com API enabled: True
+2026-04-22 11:49:58,904 - INFO - \U0001f4b6 Default virtual capital (mock mode): 1000.0
+2026-04-22 11:49:58,904 - INFO - \U0001f4e8 Telegram notifications enabled: True
+2026-04-22 11:49:58,948 - INFO - ================================================================================
+2026-04-22 11:49:58,948 - INFO - \U0001f4ca ASSETS LOADED FROM DATABASE
+2026-04-22 11:49:58,949 - INFO - ================================================================================
+2026-04-22 11:49:58,949 - INFO -   \u2705 1000PEPEUSDT | Max Increments:   2 | Base Size: 100000.000000 | Enabled: True
+2026-04-22 11:49:58,949 - INFO -   \u2705 1000SHIBUSDT | Max Increments:   5 | Base Size: 8000.000000 | Enabled: True
+2026-04-22 11:49:58,949 - INFO -   \u2705 AAPL     | Max Increments:   8 | Base Size:   0.200000 | Enabled: True
+2026-04-22 11:49:58,949 - INFO -   \u2705 AMZN     | Max Increments:  20 | Base Size:   0.100000 | Enabled: True
+2026-04-22 11:49:58,949 - INFO -   \u2705 AUDCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 11:49:58,949 - INFO -   \u2705 AVAXUSDT | Max Increments:  10 | Base Size:   5.000000 | Enabled: True
+2026-04-22 11:49:58,949 - INFO -   \u2705 BRKB     | Max Increments:  15 | Base Size:   0.200000 | Enabled: True
+2026-04-22 11:49:58,949 - INFO -   \u2705 BTCUSD   | Max Increments:  10 | Base Size:   0.000500 | Enabled: True
+2026-04-22 11:49:58,949 - INFO -   \u2705 BTCUSDT  | Max Increments:   5 | Base Size:   0.002000 | Enabled: True
+2026-04-22 11:49:58,949 - INFO -   \u2705 CADCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 11:49:58,949 - INFO -   \u2705 CRWD     | Max Increments:  10 | Base Size:   0.100000 | Enabled: True
+2026-04-22 11:49:58,949 - INFO -   \u2705 DASHUSDT | Max Increments:  10 | Base Size:   0.440000 | Enabled: True
+2026-04-22 11:49:58,949 - INFO -   \u2705 DOGEUSDT | Max Increments:   5 | Base Size: 1000.000000 | Enabled: True
+2026-04-22 11:49:58,949 - INFO -   \u2705 ETHUSD   | Max Increments:   4 | Base Size:   0.010000 | Enabled: True
+2026-04-22 11:49:58,949 - INFO -   \u2705 ETHUSDT  | Max Increments:   5 | Base Size:   0.050000 | Enabled: True
+2026-04-22 11:49:58,949 - INFO -   \u2705 EURCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 11:49:58,949 - INFO -   \u2705 EURJPY   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 11:49:58,949 - INFO -   \u2705 FLOWUSDT | Max Increments:  10 | Base Size: 100.000000 | Enabled: True
+2026-04-22 11:49:58,949 - INFO -   \u2705 GBPAUD   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 11:49:58,950 - INFO -   \u2705 GBPCAD   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 11:49:58,950 - INFO -   \u2705 GBPCHF   | Max Increments:   5 | Base Size: 10000.000000 | Enabled: True
+2026-04-22 11:49:58,950 - INFO -   \u2705 GBPJPY   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 11:49:58,950 - INFO -   \u2705 GBPNZD   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 11:49:58,950 - INFO -   \u2705 GOLD     | Max Increments:  10 | Base Size:   0.050000 | Enabled: True
+2026-04-22 11:49:58,950 - INFO -   \u2705 GOOGL    | Max Increments:  10 | Base Size:   0.100000 | Enabled: True
+2026-04-22 11:49:58,950 - INFO -   \u2705 LINKUSDT | Max Increments:  10 | Base Size:  12.000000 | Enabled: True
+2026-04-22 11:49:58,950 - INFO -   \u2705 LLY      | Max Increments:  10 | Base Size:   0.140000 | Enabled: True
+2026-04-22 11:49:58,950 - INFO -   \u2705 NFLX     | Max Increments:   8 | Base Size:   0.070000 | Enabled: True
+2026-04-22 11:49:58,950 - INFO -   \u2705 NVDA     | Max Increments:  10 | Base Size:   0.300000 | Enabled: True
+2026-04-22 11:49:58,950 - INFO -   \u2705 NZDCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 11:49:58,950 - INFO -   \u2705 SUIUSDT  | Max Increments:  10 | Base Size:  50.000000 | Enabled: True
+2026-04-22 11:49:58,950 - INFO -   \u2705 TAOUSDT  | Max Increments:   5 | Base Size:   0.300000 | Enabled: True
+2026-04-22 11:49:58,950 - INFO - ================================================================================
+2026-04-22 11:49:58,950 - INFO - \u2705 Total: 32 assets loaded from API
+2026-04-22 11:49:58,950 - INFO - ================================================================================
+2026-04-22 11:49:58,963 - INFO - \u2705 Loaded 3 global strategy flags from API
+2026-04-22 11:49:58,968 - INFO - \u2705 State loaded from database via PHP API
+2026-04-22 11:49:58,968 - INFO - \U0001f4ca Current state: {
+  "master": {
+    "AAPL": 1,
+    "AUDCHF": 1,
+    "BRKB": 1,
+    "BTCUSD": 8,
+    "CRWD": 1,
+    "EURCHF": 1,
+    "NZDCHF": 2
+  },
+  "Account 2": {
+    "BRKB": 1,
+    "CRWD": 1
+  },
+  "Account 1": {
+    "AAPL": 1,
+    "GOLD": 1
+  }
+}
+2026-04-22 11:49:58,971 - INFO - ================================================================================
+2026-04-22 11:49:58,971 - INFO - \U0001f680 STARTING SineguAlerts v3.4
+2026-04-22 11:49:58,971 - INFO - ================================================================================
+2026-04-22 11:49:58,971 - INFO - \u2705 Webhook queue worker started
+2026-04-22 11:49:58,972 - INFO - \U0001f504 Telegram polling started
+2026-04-22 11:49:58,972 - INFO - \u2705 Telegram polling started
+2026-04-22 11:49:58,974 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:49:59,828 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:50:00,586 - INFO - Account response: {
+  "accounts": [
+    {
+      "accountId": "301171542112687262",
+      "accountName": "Account",
+      "status": "ENABLED",
+      "accountType": "CFD",
+      "preferred": true,
+      "balance": {
+        "balance": 16746.06,
+        "deposit": 17106.5,
+        "profitLoss": -360.44,
+        "available": 15525.21
+      },
+      "currency": "EURd",
+      "symbol": "\u20ac"
+    }
+  ]
+}
+2026-04-22 11:50:00,586 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:50:01,401 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:50:03,620 - INFO - \U0001f4e4 Telegram sent: 200
+ * Serving Flask app 'main'
+ * Debug mode: off
+2026-04-22 11:50:03,683 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-22 11:50:03,683 - INFO - [33mPress CTRL+C to quit[0m
+2026-04-22 11:52:03,111 - INFO - ================================================================================
+2026-04-22 11:52:03,111 - INFO - \U0001f4e5 WEBHOOK RECEIVED FROM TRADINGVIEW
+2026-04-22 11:52:03,111 - INFO - {
+  "secret": "sinegual_test1",
+  "strategy": "trend_momentum",
+  "action": "BUY",
+  "symbol": "BTCUSD"
+}
+2026-04-22 11:52:03,111 - INFO - ================================================================================
+2026-04-22 11:52:03,112 - INFO - 127.0.0.1 - - [22/Apr/2026 11:52:03] "POST /webhook?secret=sinegual_test1 HTTP/1.1" 200 -
+2026-04-22 11:52:03,112 - INFO - [QUEUE] \u25b6 Processing job — action=BUY ticker=BTCUSD requeue_depth=0 episode_open=False queue_size=0
+2026-04-22 11:52:03,133 - INFO - [master] \U0001f50e Processing ADD for BTCUSD
+2026-04-22 11:52:03,133 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:52:04,013 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:52:04,766 - INFO - Account response: {
+  "accounts": [
+    {
+      "accountId": "301171542112687262",
+      "accountName": "Account",
+      "status": "ENABLED",
+      "accountType": "CFD",
+      "preferred": true,
+      "balance": {
+        "balance": 16748.27,
+        "deposit": 17106.5,
+        "profitLoss": -358.23,
+        "available": 15527.35
+      },
+      "currency": "EURd",
+      "symbol": "\u20ac"
+    }
+  ]
+}
+2026-04-22 11:52:04,820 - INFO - [API] \u2705 Updated metrics for master: balance=16748.27, unrealized_pnl=-358.23, equity=16748.27, deposit_amount=17106.5, broker_accountID=301171542112687262
+2026-04-22 11:52:04,820 - INFO - [master] \u2705 Logged in successfully for BTCUSD
+2026-04-22 11:52:04,897 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:52:05,680 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:52:06,451 - INFO - [master] \U0001f4dd place_order BUY response status=200 payload={'dealReference': 'o_ef59c840-8633-4140-b41e-a7c25998ef5a'}
+2026-04-22 11:52:06,451 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:52:07,275 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:52:08,047 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:52:08,813 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:52:09,560 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:52:10,349 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:52:11,353 - INFO - [API] \u2705 Position inserted: account_id=1 (master), ticker=BTCUSD, price=0.00, unrealized_pnl=0.00, deal_id=000940dd-0055-311e-0000-0000833c3d14, side=BUY, strategy=trend_momentum
+2026-04-22 11:52:11,385 - ERROR - [API] \u274c Failed inserting trading transaction for master/BTCUSD: Expecting value: line 1 column 1 (char 0)
+2026-04-22 11:52:12,193 - INFO - \U0001f4e4 Telegram sent: 200
+2026-04-22 11:52:13,204 - INFO - [Account 2] \U0001f50e Processing ADD for BTCUSD
+2026-04-22 11:52:13,204 - INFO - [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 11:52:13,946 - ERROR - [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 11:52:13,946 - ERROR - [Account 2] \u274c Could not get account info (login may have failed)
+2026-04-22 11:52:14,951 - INFO - [Account 1] \U0001f50e Processing ADD for BTCUSD
+2026-04-22 11:52:14,951 - INFO - [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 11:52:15,635 - ERROR - [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 11:52:15,635 - ERROR - [Account 1] \u274c Could not get account info (login may have failed)
+2026-04-22 11:52:15,666 - INFO - \u2705 Positions state refreshed from database
+2026-04-22 11:52:15,666 - INFO - 127.0.0.1 - - [22/Apr/2026 11:52:15] "POST /admin/refresh_positions HTTP/1.1" 200 -
+2026-04-22 11:52:16,644 - INFO - Execution summary: {
+  "action": "BUY",
+  "ticker": "BTCUSD",
+  "strategy": "trend_momentum",
+  "accounts_executed": 1,
+  "details": {
+    "master": {
+      "result": {
+        "dealReference": "o_ef59c840-8633-4140-b41e-a7c25998ef5a"
+      },
+      "capital": 15527.35,
+      "size": 0.007763675,
+      "increment": 9,
+      "price": 0.0,
+      "deal_id": "000940dd-0055-311e-0000-0000833c3d14"
+    }
+  },
+  "rate_limited": false
+}
+2026-04-22 11:57:00,847 - INFO - \u2699\ufe0f Configuration loaded (inline)
+2026-04-22 11:57:00,847 - INFO - \U0001f310 API base URL: http://localhost/sinegu-api
+2026-04-22 11:57:00,855 - INFO - \u2705 Bot config loaded from database (ID: 5163321)
+2026-04-22 11:57:00,855 - INFO - \u2705 All bot config values loaded and validated
+2026-04-22 11:57:00,855 - INFO - ============================================================
+2026-04-22 11:57:00,855 - INFO - \U0001f4cb BOT CONFIGURATION LOADED FROM DATABASE
+2026-04-22 11:57:00,855 - INFO - ============================================================
+2026-04-22 11:57:00,855 - INFO -   \U0001f916 Telegram Token: 7775673207...H0B4
+2026-04-22 11:57:00,856 - INFO -   \U0001f4ac Telegram Chat ID: 6695087929
+2026-04-22 11:57:00,856 - INFO -   \U0001f464 Authorized User ID: 6695087929
+2026-04-22 11:57:00,856 - INFO -   \U0001f510 Webhook Secret: sinegual_t...
+2026-04-22 11:57:00,856 - INFO -   \u26a1 Bot Status: ON
+2026-04-22 11:57:00,856 - INFO -   \U0001f4dd Notes: Main production Telegram bot config for Sinegual A...
+2026-04-22 11:57:00,856 - INFO -   \U0001f552 Last Updated: 2026-04-06 13:42:44
+2026-04-22 11:57:00,856 - INFO - ============================================================
+2026-04-22 11:57:00,860 - INFO - \u2705 Loaded 3 accounts from API
+2026-04-22 11:57:00,860 - INFO - \U0001f5c4\ufe0f Database access via PHP API endpoints
+2026-04-22 11:57:00,860 - INFO - \u2699\ufe0f Capital.com API enabled: True
+2026-04-22 11:57:00,860 - INFO - \U0001f4b6 Default virtual capital (mock mode): 1000.0
+2026-04-22 11:57:00,860 - INFO - \U0001f4e8 Telegram notifications enabled: True
+2026-04-22 11:57:00,863 - INFO - ================================================================================
+2026-04-22 11:57:00,863 - INFO - \U0001f4ca ASSETS LOADED FROM DATABASE
+2026-04-22 11:57:00,863 - INFO - ================================================================================
+2026-04-22 11:57:00,863 - INFO -   \u2705 1000PEPEUSDT | Max Increments:   2 | Base Size: 100000.000000 | Enabled: True
+2026-04-22 11:57:00,863 - INFO -   \u2705 1000SHIBUSDT | Max Increments:   5 | Base Size: 8000.000000 | Enabled: True
+2026-04-22 11:57:00,863 - INFO -   \u2705 AAPL     | Max Increments:   8 | Base Size:   0.200000 | Enabled: True
+2026-04-22 11:57:00,863 - INFO -   \u2705 AMZN     | Max Increments:  20 | Base Size:   0.100000 | Enabled: True
+2026-04-22 11:57:00,863 - INFO -   \u2705 AUDCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 11:57:00,863 - INFO -   \u2705 AVAXUSDT | Max Increments:  10 | Base Size:   5.000000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 BRKB     | Max Increments:  15 | Base Size:   0.200000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 BTCUSD   | Max Increments:  10 | Base Size:   0.000500 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 BTCUSDT  | Max Increments:   5 | Base Size:   0.002000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 CADCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 CRWD     | Max Increments:  10 | Base Size:   0.100000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 DASHUSDT | Max Increments:  10 | Base Size:   0.440000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 DOGEUSDT | Max Increments:   5 | Base Size: 1000.000000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 ETHUSD   | Max Increments:   4 | Base Size:   0.010000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 ETHUSDT  | Max Increments:   5 | Base Size:   0.050000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 EURCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 EURJPY   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 FLOWUSDT | Max Increments:  10 | Base Size: 100.000000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 GBPAUD   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 GBPCAD   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 GBPCHF   | Max Increments:   5 | Base Size: 10000.000000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 GBPJPY   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 GBPNZD   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 GOLD     | Max Increments:  10 | Base Size:   0.050000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 GOOGL    | Max Increments:  10 | Base Size:   0.100000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 LINKUSDT | Max Increments:  10 | Base Size:  12.000000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 LLY      | Max Increments:  10 | Base Size:   0.140000 | Enabled: True
+2026-04-22 11:57:00,864 - INFO -   \u2705 NFLX     | Max Increments:   8 | Base Size:   0.070000 | Enabled: True
+2026-04-22 11:57:00,865 - INFO -   \u2705 NVDA     | Max Increments:  10 | Base Size:   0.300000 | Enabled: True
+2026-04-22 11:57:00,865 - INFO -   \u2705 NZDCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 11:57:00,865 - INFO -   \u2705 SUIUSDT  | Max Increments:  10 | Base Size:  50.000000 | Enabled: True
+2026-04-22 11:57:00,865 - INFO -   \u2705 TAOUSDT  | Max Increments:   5 | Base Size:   0.300000 | Enabled: True
+2026-04-22 11:57:00,865 - INFO - ================================================================================
+2026-04-22 11:57:00,865 - INFO - \u2705 Total: 32 assets loaded from API
+2026-04-22 11:57:00,865 - INFO - ================================================================================
+2026-04-22 11:57:00,868 - INFO - \u2705 Loaded 3 global strategy flags from API
+2026-04-22 11:57:00,871 - INFO - \u2705 State loaded from database via PHP API
+2026-04-22 11:57:00,871 - INFO - \U0001f4ca Current state: {
+  "master": {
+    "AAPL": 1,
+    "AUDCHF": 1,
+    "BRKB": 1,
+    "BTCUSD": 9,
+    "CRWD": 1,
+    "EURCHF": 1,
+    "NZDCHF": 2
+  },
+  "Account 2": {
+    "BRKB": 1,
+    "CRWD": 1
+  },
+  "Account 1": {
+    "AAPL": 1,
+    "GOLD": 1
+  }
+}
+2026-04-22 11:57:00,874 - INFO - ================================================================================
+2026-04-22 11:57:00,874 - INFO - \U0001f680 STARTING SineguAlerts v3.4
+2026-04-22 11:57:00,874 - INFO - ================================================================================
+2026-04-22 11:57:00,874 - INFO - \u2705 Webhook queue worker started
+2026-04-22 11:57:00,874 - INFO - \U0001f504 Telegram polling started
+2026-04-22 11:57:00,874 - INFO - \u2705 Telegram polling started
+2026-04-22 11:57:00,877 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:57:01,740 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:57:02,498 - INFO - Account response: {
+  "accounts": [
+    {
+      "accountId": "301171542112687262",
+      "accountName": "Account",
+      "status": "ENABLED",
+      "accountType": "CFD",
+      "preferred": true,
+      "balance": {
+        "balance": 16748.15,
+        "deposit": 17106.5,
+        "profitLoss": -358.35,
+        "available": 15501.92
+      },
+      "currency": "EURd",
+      "symbol": "\u20ac"
+    }
+  ]
+}
+2026-04-22 11:57:02,498 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:57:03,320 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:57:05,090 - INFO - \U0001f4e4 Telegram sent: 200
+ * Serving Flask app 'main'
+ * Debug mode: off
+2026-04-22 11:57:05,129 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-22 11:57:05,129 - INFO - [33mPress CTRL+C to quit[0m
+2026-04-22 11:57:26,404 - INFO - ================================================================================
+2026-04-22 11:57:26,405 - INFO - \U0001f4e5 WEBHOOK RECEIVED FROM TRADINGVIEW
+2026-04-22 11:57:26,405 - INFO - {
+  "secret": "sinegual_test1",
+  "strategy": "trend_momentum",
+  "action": "EXIT_LONG",
+  "symbol": "BTCUSD"
+}
+2026-04-22 11:57:26,405 - INFO - ================================================================================
+2026-04-22 11:57:26,405 - INFO - 127.0.0.1 - - [22/Apr/2026 11:57:26] "POST /webhook?secret=sinegual_test1 HTTP/1.1" 200 -
+2026-04-22 11:57:26,405 - INFO - [QUEUE] \u25b6 Processing job — action=EXIT_LONG ticker=BTCUSD requeue_depth=0 episode_open=False queue_size=0
+2026-04-22 11:57:26,431 - INFO - [master] \U0001f6aa Processing Close all long for BTCUSD
+2026-04-22 11:57:26,431 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:57:27,266 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:57:28,276 - INFO - [master] \u2705 Logged in successfully for Close all long BTCUSD
+2026-04-22 11:57:28,276 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:57:29,066 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:57:29,806 - INFO - Account response: {
+  "accounts": [
+    {
+      "accountId": "301171542112687262",
+      "accountName": "Account",
+      "status": "ENABLED",
+      "accountType": "CFD",
+      "preferred": true,
+      "balance": {
+        "balance": 16750.1,
+        "deposit": 17106.5,
+        "profitLoss": -356.4,
+        "available": 15503.76
+      },
+      "currency": "EURd",
+      "symbol": "\u20ac"
+    }
+  ]
+}
+2026-04-22 11:57:29,864 - INFO - [API] \u2705 Updated metrics for master: balance=16750.1, unrealized_pnl=-356.4, equity=16750.1, deposit_amount=17106.5, broker_accountID=301171542112687262
+2026-04-22 11:57:29,864 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:57:30,682 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:57:31,406 - INFO - [master] \U0001f50d Position data before close: deal=000940dd-0055-311e-0000-0000833c08e1, upl=5.74, api_pnl=5.74
+2026-04-22 11:57:31,407 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:57:32,252 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:57:33,014 - INFO - [master] \U0001f4dd close_position deal=000940dd-0055-311e-0000-0000833c08e1 status=200 payload={'dealReference': 'p_000940dd-0055-311e-0000-0000833c08e1'} api_pnl=5.74
+2026-04-22 11:57:33,018 - INFO - [master] \U0001f50d Position data before close: deal=000940dd-0055-311e-0000-0000833c08f3, upl=6.20, api_pnl=6.20
+2026-04-22 11:57:33,019 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:57:33,883 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:57:34,618 - INFO - [master] \U0001f4dd close_position deal=000940dd-0055-311e-0000-0000833c08f3 status=200 payload={'dealReference': 'p_000940dd-0055-311e-0000-0000833c08f3'} api_pnl=6.20
+2026-04-22 11:57:34,621 - INFO - [master] \U0001f50d Position data before close: deal=000940dd-0055-311e-0000-0000833c0748, upl=5.45, api_pnl=5.45
+2026-04-22 11:57:34,621 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:57:35,451 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:57:36,200 - INFO - [master] \U0001f4dd close_position deal=000940dd-0055-311e-0000-0000833c0748 status=200 payload={'dealReference': 'p_000940dd-0055-311e-0000-0000833c0748'} api_pnl=5.45
+2026-04-22 11:57:36,204 - INFO - [master] \U0001f50d Position data before close: deal=000940dd-0055-311e-0000-0000833c0842, upl=6.73, api_pnl=6.73
+2026-04-22 11:57:36,204 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:57:37,001 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:57:37,724 - INFO - [master] \U0001f4dd close_position deal=000940dd-0055-311e-0000-0000833c0842 status=200 payload={'dealReference': 'p_000940dd-0055-311e-0000-0000833c0842'} api_pnl=6.73
+2026-04-22 11:57:37,750 - INFO - [master] \U0001f50d Position data before close: deal=000940dd-0055-311e-0000-0000833c0846, upl=6.74, api_pnl=6.74
+2026-04-22 11:57:37,751 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:57:38,570 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:57:39,308 - INFO - [master] \U0001f4dd close_position deal=000940dd-0055-311e-0000-0000833c0846 status=200 payload={'dealReference': 'p_000940dd-0055-311e-0000-0000833c0846'} api_pnl=6.74
+2026-04-22 11:57:39,331 - INFO - [master] \U0001f50d Position data before close: deal=000940dd-0055-311e-0000-0000833c08c6, upl=5.60, api_pnl=5.60
+2026-04-22 11:57:39,331 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:57:40,163 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:57:40,886 - INFO - [master] \U0001f4dd close_position deal=000940dd-0055-311e-0000-0000833c08c6 status=200 payload={'dealReference': 'p_000940dd-0055-311e-0000-0000833c08c6'} api_pnl=5.60
+2026-04-22 11:57:40,902 - INFO - [master] \U0001f50d Position data before close: deal=000940dd-0055-311e-0000-0000833c08b9, upl=5.62, api_pnl=5.62
+2026-04-22 11:57:40,902 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:57:41,692 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:57:42,452 - INFO - [master] \U0001f4dd close_position deal=000940dd-0055-311e-0000-0000833c08b9 status=200 payload={'dealReference': 'p_000940dd-0055-311e-0000-0000833c08b9'} api_pnl=5.62
+2026-04-22 11:57:42,456 - INFO - [master] \U0001f50d Position data before close: deal=000940dd-0055-311e-0000-0000833c08d4, upl=5.74, api_pnl=5.74
+2026-04-22 11:57:42,456 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:57:43,303 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:57:44,063 - INFO - [master] \U0001f4dd close_position deal=000940dd-0055-311e-0000-0000833c08d4 status=200 payload={'dealReference': 'p_000940dd-0055-311e-0000-0000833c08d4'} api_pnl=5.74
+2026-04-22 11:57:44,067 - INFO - [master] \U0001f50d Position data before close: deal=000940dd-0055-311e-0000-0000833c3d15, upl=-0.37, api_pnl=-0.37
+2026-04-22 11:57:44,068 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 11:57:44,882 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 11:57:45,656 - INFO - [master] \U0001f4dd close_position deal=000940dd-0055-311e-0000-0000833c3d15 status=200 payload={'dealReference': 'p_000940dd-0055-311e-0000-0000833c3d15'} api_pnl=-0.37
+2026-04-22 11:57:45,686 - INFO - [API] \u2705 Position deleted successfully: account_id=1 (master), ticker=BTCUSD (all positions for this ticker closed)
+2026-04-22 11:57:45,713 - INFO - [API] \u2705 Trade inserted successfully: account_id=1 (master), ticker=BTCUSD, PnL=$47.45 (+0.28%), closed_positions=9, price=$77567.50, date=2026-04-22, time=11:57:45
+2026-04-22 11:57:45,743 - ERROR - [API] \u274c Failed inserting trading transaction for master/BTCUSD: Expecting value: line 1 column 1 (char 0)
+2026-04-22 11:57:46,564 - INFO - \U0001f4e4 Telegram sent: 200
+2026-04-22 11:57:47,567 - INFO - [Account 2] \U0001f6aa Processing Close all long for BTCUSD
+2026-04-22 11:57:47,567 - INFO - [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 11:57:48,301 - ERROR - [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 11:57:48,301 - ERROR - [Account 2] \u274c Session/auth failed (HTTP 401) for Close all long — check API key and credentials
+2026-04-22 11:57:49,305 - INFO - [Account 1] \U0001f6aa Processing Close all long for BTCUSD
+2026-04-22 11:57:49,305 - INFO - [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 11:57:50,045 - ERROR - [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 11:57:50,045 - ERROR - [Account 1] \u274c Session/auth failed (HTTP 401) for Close all long — check API key and credentials
+2026-04-22 11:58:06,070 - WARNING - [API] \u26a0\ufe0f log_capital_api_event request failed: HTTPConnectionPool(host='localhost', port=80): Read timed out. (read timeout=15)
+2026-04-22 11:58:15,944 - INFO - [API] \u2705 capital_api_logs row id=3 event=invalid_api_key account=Account 1 ticker=BTCUSD emails_sent=3
+2026-04-22 11:58:15,945 - INFO - Execution summary: {
+  "action": "EXIT_LONG",
+  "ticker": "BTCUSD",
+  "strategy": "trend_momentum",
+  "accounts_executed": 1,
+  "details": {
+    "master": {
+      "result": {
+        "closed": [
+          {
+            "dealReference": "000940dd-0055-311e-0000-0000833c08e1"
+          },
+          {
+            "dealReference": "000940dd-0055-311e-0000-0000833c08f3"
+          },
+          {
+            "dealReference": "000940dd-0055-311e-0000-0000833c0748"
+          },
+          {
+            "dealReference": "000940dd-0055-311e-0000-0000833c0842"
+          },
+          {
+            "dealReference": "000940dd-0055-311e-0000-0000833c0846"
+          },
+          {
+            "dealReference": "000940dd-0055-311e-0000-0000833c08c6"
+          },
+          {
+            "dealReference": "000940dd-0055-311e-0000-0000833c08b9"
+          },
+          {
+            "dealReference": "000940dd-0055-311e-0000-0000833c08d4"
+          },
+          {
+            "dealReference": "000940dd-0055-311e-0000-0000833c3d15"
+          }
+        ],
+        "failed": 0,
+        "pnl": 47.45
+      },
+      "capital": 16750.1,
+      "pnl": 47.45,
+      "percentage": 0.3,
+      "price": 77567.5
+    },
+    "Account 2": {
+      "error": "invalid_api_key",
+      "http_status": 401,
+      "message": "Capital.com rejected credentials (HTTP 401, e.g. error.invalid.api.key)."
+    },
+    "Account 1": {
+      "error": "invalid_api_key",
+      "http_status": 401,
+      "message": "Capital.com rejected credentials (HTTP 401, e.g. error.invalid.api.key)."
+    }
+  },
+  "rate_limited": false
+}
+2026-04-22 11:58:31,723 - INFO - \u2705 Positions state refreshed from database
+2026-04-22 11:58:31,723 - INFO - 127.0.0.1 - - [22/Apr/2026 11:58:31] "POST /admin/refresh_positions HTTP/1.1" 200 -
+2026-04-22 12:01:38,699 - INFO - \u2705 Positions state refreshed from database
+2026-04-22 12:01:38,700 - INFO - 127.0.0.1 - - [22/Apr/2026 12:01:38] "POST /admin/refresh_positions HTTP/1.1" 200 -
+2026-04-22 13:30:37,924 - INFO - \u2699\ufe0f Configuration loaded (inline)
+2026-04-22 13:30:37,924 - INFO - \U0001f310 API base URL: http://localhost/sinegu-api
+2026-04-22 13:30:37,955 - INFO - \u2705 Bot config loaded from database (ID: 5163321)
+2026-04-22 13:30:37,955 - INFO - \u2705 All bot config values loaded and validated
+2026-04-22 13:30:37,955 - INFO - ============================================================
+2026-04-22 13:30:37,955 - INFO - \U0001f4cb BOT CONFIGURATION LOADED FROM DATABASE
+2026-04-22 13:30:37,955 - INFO - ============================================================
+2026-04-22 13:30:37,955 - INFO -   \U0001f916 Telegram Token: 7775673207...H0B4
+2026-04-22 13:30:37,955 - INFO -   \U0001f4ac Telegram Chat ID: 6695087929
+2026-04-22 13:30:37,955 - INFO -   \U0001f464 Authorized User ID: 6695087929
+2026-04-22 13:30:37,956 - INFO -   \U0001f510 Webhook Secret: sinegual_t...
+2026-04-22 13:30:37,956 - INFO -   \u26a1 Bot Status: ON
+2026-04-22 13:30:37,956 - INFO -   \U0001f4dd Notes: Main production Telegram bot config for Sinegual A...
+2026-04-22 13:30:37,956 - INFO -   \U0001f552 Last Updated: 2026-04-06 13:42:44
+2026-04-22 13:30:37,956 - INFO - ============================================================
+2026-04-22 13:30:37,988 - INFO - \u2705 Loaded 3 accounts from API
+2026-04-22 13:30:37,988 - INFO - \U0001f5c4\ufe0f Database access via PHP API endpoints
+2026-04-22 13:30:37,988 - INFO - \u2699\ufe0f Capital.com API enabled: True
+2026-04-22 13:30:37,988 - INFO - \U0001f4b6 Default virtual capital (mock mode): 1000.0
+2026-04-22 13:30:37,988 - INFO - \U0001f4e8 Telegram notifications enabled: True
+2026-04-22 13:30:37,993 - INFO - ================================================================================
+2026-04-22 13:30:37,993 - INFO - \U0001f4ca ASSETS LOADED FROM DATABASE
+2026-04-22 13:30:37,994 - INFO - ================================================================================
+2026-04-22 13:30:37,994 - INFO -   \u2705 1000PEPEUSDT | Max Increments:   2 | Base Size: 100000.000000 | Enabled: True
+2026-04-22 13:30:37,994 - INFO -   \u2705 1000SHIBUSDT | Max Increments:   5 | Base Size: 8000.000000 | Enabled: True
+2026-04-22 13:30:37,994 - INFO -   \u2705 AAPL     | Max Increments:   8 | Base Size:   0.200000 | Enabled: True
+2026-04-22 13:30:37,994 - INFO -   \u2705 AMZN     | Max Increments:  20 | Base Size:   0.100000 | Enabled: True
+2026-04-22 13:30:37,994 - INFO -   \u2705 AUDCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 13:30:37,994 - INFO -   \u2705 AVAXUSDT | Max Increments:  10 | Base Size:   5.000000 | Enabled: True
+2026-04-22 13:30:37,994 - INFO -   \u2705 BRKB     | Max Increments:  15 | Base Size:   0.200000 | Enabled: True
+2026-04-22 13:30:37,994 - INFO -   \u2705 BTCUSD   | Max Increments:  10 | Base Size:   0.000500 | Enabled: True
+2026-04-22 13:30:37,994 - INFO -   \u2705 BTCUSDT  | Max Increments:   5 | Base Size:   0.002000 | Enabled: True
+2026-04-22 13:30:37,994 - INFO -   \u2705 CADCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 13:30:37,994 - INFO -   \u2705 CRWD     | Max Increments:  10 | Base Size:   0.100000 | Enabled: True
+2026-04-22 13:30:37,994 - INFO -   \u2705 DASHUSDT | Max Increments:  10 | Base Size:   0.440000 | Enabled: True
+2026-04-22 13:30:37,994 - INFO -   \u2705 DOGEUSDT | Max Increments:   5 | Base Size: 1000.000000 | Enabled: True
+2026-04-22 13:30:37,994 - INFO -   \u2705 ETHUSD   | Max Increments:   4 | Base Size:   0.010000 | Enabled: True
+2026-04-22 13:30:37,995 - INFO -   \u2705 ETHUSDT  | Max Increments:   5 | Base Size:   0.050000 | Enabled: True
+2026-04-22 13:30:37,995 - INFO -   \u2705 EURCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 13:30:37,995 - INFO -   \u2705 EURJPY   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 13:30:37,995 - INFO -   \u2705 FLOWUSDT | Max Increments:  10 | Base Size: 100.000000 | Enabled: True
+2026-04-22 13:30:37,995 - INFO -   \u2705 GBPAUD   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 13:30:37,995 - INFO -   \u2705 GBPCAD   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 13:30:37,995 - INFO -   \u2705 GBPCHF   | Max Increments:   5 | Base Size: 10000.000000 | Enabled: True
+2026-04-22 13:30:37,995 - INFO -   \u2705 GBPJPY   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 13:30:37,995 - INFO -   \u2705 GBPNZD   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 13:30:37,995 - INFO -   \u2705 GOLD     | Max Increments:  10 | Base Size:   0.050000 | Enabled: True
+2026-04-22 13:30:37,995 - INFO -   \u2705 GOOGL    | Max Increments:  10 | Base Size:   0.100000 | Enabled: True
+2026-04-22 13:30:37,995 - INFO -   \u2705 LINKUSDT | Max Increments:  10 | Base Size:  12.000000 | Enabled: True
+2026-04-22 13:30:37,995 - INFO -   \u2705 LLY      | Max Increments:  10 | Base Size:   0.140000 | Enabled: True
+2026-04-22 13:30:37,995 - INFO -   \u2705 NFLX     | Max Increments:   8 | Base Size:   0.070000 | Enabled: True
+2026-04-22 13:30:37,995 - INFO -   \u2705 NVDA     | Max Increments:  10 | Base Size:   0.300000 | Enabled: True
+2026-04-22 13:30:37,996 - INFO -   \u2705 NZDCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 13:30:37,996 - INFO -   \u2705 SUIUSDT  | Max Increments:  10 | Base Size:  50.000000 | Enabled: True
+2026-04-22 13:30:37,996 - INFO -   \u2705 TAOUSDT  | Max Increments:   5 | Base Size:   0.300000 | Enabled: True
+2026-04-22 13:30:37,996 - INFO - ================================================================================
+2026-04-22 13:30:37,996 - INFO - \u2705 Total: 32 assets loaded from API
+2026-04-22 13:30:37,996 - INFO - ================================================================================
+2026-04-22 13:30:38,033 - INFO - \u2705 Loaded 3 global strategy flags from API
+2026-04-22 13:30:38,049 - INFO - \u2705 State loaded from database via PHP API
+2026-04-22 13:30:38,050 - INFO - \U0001f4ca Current state: {
+  "master": {
+    "AAPL": 1,
+    "AUDCHF": 1,
+    "BRKB": 1,
+    "CRWD": 1,
+    "EURCHF": 1,
+    "NZDCHF": 2
+  },
+  "Account 2": {
+    "BRKB": 1,
+    "CRWD": 1
+  },
+  "Account 1": {
+    "AAPL": 1,
+    "GOLD": 1
+  }
+}
+2026-04-22 13:30:38,052 - INFO - ================================================================================
+2026-04-22 13:30:38,052 - INFO - \U0001f680 STARTING SineguAlerts v3.4
+2026-04-22 13:30:38,052 - INFO - ================================================================================
+2026-04-22 13:30:38,053 - INFO - \u2705 Webhook queue worker started
+2026-04-22 13:30:38,053 - INFO - \U0001f504 Telegram polling started
+2026-04-22 13:30:38,053 - INFO - \u2705 Telegram polling started
+2026-04-22 13:30:38,055 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:30:38,899 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:30:39,649 - INFO - Account response: {
+  "accounts": [
+    {
+      "accountId": "301171542112687262",
+      "accountName": "Account",
+      "status": "ENABLED",
+      "accountType": "CFD",
+      "preferred": true,
+      "balance": {
+        "balance": 16738.92,
+        "deposit": 17154.53,
+        "profitLoss": -415.61,
+        "available": 15723.56
+      },
+      "currency": "EURd",
+      "symbol": "\u20ac"
+    }
+  ]
+}
+2026-04-22 13:30:39,649 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:30:40,495 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:30:42,123 - INFO - \U0001f4e4 Telegram sent: 200
+ * Serving Flask app 'main'
+ * Debug mode: off
+2026-04-22 13:30:42,173 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-22 13:30:42,173 - INFO - [33mPress CTRL+C to quit[0m
+2026-04-22 13:30:56,325 - INFO - ================================================================================
+2026-04-22 13:30:56,325 - INFO - \U0001f4e5 WEBHOOK RECEIVED FROM TRADINGVIEW
+2026-04-22 13:30:56,325 - INFO - {
+  "secret": "sinegual_test1",
+  "strategy": "trend_momentum",
+  "action": "BUY",
+  "symbol": "BTCUSD"
+}
+2026-04-22 13:30:56,325 - INFO - ================================================================================
+2026-04-22 13:30:56,325 - INFO - 127.0.0.1 - - [22/Apr/2026 13:30:56] "POST /webhook?secret=sinegual_test1 HTTP/1.1" 200 -
+2026-04-22 13:30:56,325 - INFO - [QUEUE] \u25b6 Processing job — action=BUY ticker=BTCUSD requeue_depth=0 episode_open=False queue_size=0
+2026-04-22 13:30:56,368 - INFO - [master] \U0001f50e Processing ADD for BTCUSD
+2026-04-22 13:30:56,368 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:30:57,197 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:30:57,968 - INFO - Account response: {
+  "accounts": [
+    {
+      "accountId": "301171542112687262",
+      "accountName": "Account",
+      "status": "ENABLED",
+      "accountType": "CFD",
+      "preferred": true,
+      "balance": {
+        "balance": 16742.28,
+        "deposit": 17154.53,
+        "profitLoss": -412.25,
+        "available": 15727.0
+      },
+      "currency": "EURd",
+      "symbol": "\u20ac"
+    }
+  ]
+}
+2026-04-22 13:30:58,022 - INFO - [API] \u2705 Updated metrics for master: balance=16742.28, unrealized_pnl=-412.25, equity=16742.28, deposit_amount=17154.53, broker_accountID=301171542112687262
+2026-04-22 13:30:58,023 - INFO - [master] \u2705 Logged in successfully for BTCUSD
+2026-04-22 13:30:58,066 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:30:58,904 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:30:59,664 - INFO - [master] \U0001f4dd place_order BUY response status=200 payload={'dealReference': 'o_62a35504-c4e7-4551-805c-9d8adf2eaf9f'}
+2026-04-22 13:30:59,665 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:31:00,510 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:31:01,263 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:31:02,120 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:31:02,833 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 13:31:03,691 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 13:31:04,519 - INFO - [API] \u2705 Position inserted: account_id=1 (master), ticker=BTCUSD, price=0.00, unrealized_pnl=0.00, deal_id=000940dd-0055-311e-0000-0000833c4269, side=BUY, strategy=trend_momentum
+2026-04-22 13:31:04,535 - ERROR - [API] \u274c Failed inserting trading transaction for master/BTCUSD: Expecting value: line 1 column 1 (char 0)
+2026-04-22 13:31:05,501 - INFO - \U0001f4e4 Telegram sent: 200
+2026-04-22 13:31:06,503 - INFO - [Account 2] \U0001f50e Processing ADD for BTCUSD
+2026-04-22 13:31:06,503 - INFO - [Capital.com] Attempting login for seed+25293@example.invalid (demo=True)
+2026-04-22 13:31:07,238 - ERROR - [Capital.com] Login failed for seed+25293@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:31:07,239 - ERROR - [Account 2] \u274c Could not get account info (login may have failed)
+2026-04-22 13:31:08,244 - INFO - [Account 1] \U0001f50e Processing ADD for BTCUSD
+2026-04-22 13:31:08,244 - INFO - [Capital.com] Attempting login for seed+fa9f@example.invalid (demo=True)
+2026-04-22 13:31:08,975 - ERROR - [Capital.com] Login failed for seed+fa9f@example.invalid \u2192 401 {"errorCode":"error.invalid.api.key"}
+2026-04-22 13:31:08,975 - ERROR - [Account 1] \u274c Could not get account info (login may have failed)
+2026-04-22 13:31:24,544 - INFO - [API] \u2705 capital_api_logs row id=5 event=invalid_api_key account=Account 2 ticker=BTCUSD emails_sent=3
+2026-04-22 13:31:37,071 - INFO - [API] \u2705 capital_api_logs row id=6 event=invalid_api_key account=Account 1 ticker=BTCUSD emails_sent=3
+2026-04-22 13:31:37,071 - INFO - Execution summary: {
+  "action": "BUY",
+  "ticker": "BTCUSD",
+  "strategy": "trend_momentum",
+  "accounts_executed": 1,
+  "details": {
+    "master": {
+      "result": {
+        "dealReference": "o_62a35504-c4e7-4551-805c-9d8adf2eaf9f"
+      },
+      "capital": 15727.0,
+      "size": 0.0078635,
+      "increment": 1,
+      "price": 0.0,
+      "deal_id": "000940dd-0055-311e-0000-0000833c4269"
+    },
+    "Account 2": {
+      "error": "invalid_api_key",
+      "http_status": 401,
+      "message": "Capital.com rejected credentials (HTTP 401, e.g. error.invalid.api.key)."
+    },
+    "Account 1": {
+      "error": "invalid_api_key",
+      "http_status": 401,
+      "message": "Capital.com rejected credentials (HTTP 401, e.g. error.invalid.api.key)."
+    }
+  },
+  "rate_limited": false
+}
+2026-04-22 13:32:55,052 - INFO - \u2705 Positions state refreshed from database
+2026-04-22 13:32:55,052 - INFO - 127.0.0.1 - - [22/Apr/2026 13:32:55] "POST /admin/refresh_positions HTTP/1.1" 200 -
+2026-04-22 14:19:14,383 - INFO - \u2699\ufe0f Configuration loaded (inline)
+2026-04-22 14:19:14,383 - INFO - \U0001f310 API base URL: http://localhost/sinegu-api
+2026-04-22 14:19:14,390 - INFO - \u2705 Bot config loaded from database (ID: 5163321)
+2026-04-22 14:19:14,390 - INFO - \u2705 All bot config values loaded and validated
+2026-04-22 14:19:14,390 - INFO - ============================================================
+2026-04-22 14:19:14,390 - INFO - \U0001f4cb BOT CONFIGURATION LOADED FROM DATABASE
+2026-04-22 14:19:14,390 - INFO - ============================================================
+2026-04-22 14:19:14,390 - INFO -   \U0001f916 Telegram Token: 7775673207...H0B4
+2026-04-22 14:19:14,391 - INFO -   \U0001f4ac Telegram Chat ID: 6695087929
+2026-04-22 14:19:14,391 - INFO -   \U0001f464 Authorized User ID: 6695087929
+2026-04-22 14:19:14,391 - INFO -   \U0001f510 Webhook Secret: sinegual_t...
+2026-04-22 14:19:14,391 - INFO -   \u26a1 Bot Status: ON
+2026-04-22 14:19:14,391 - INFO -   \U0001f4dd Notes: Main production Telegram bot config for Sinegual A...
+2026-04-22 14:19:14,391 - INFO -   \U0001f552 Last Updated: 2026-04-06 13:42:44
+2026-04-22 14:19:14,391 - INFO - ============================================================
+2026-04-22 14:19:14,395 - INFO - \u2705 Loaded 2 accounts from API
+2026-04-22 14:19:14,395 - INFO - \U0001f5c4\ufe0f Database access via PHP API endpoints
+2026-04-22 14:19:14,395 - INFO - \u2699\ufe0f Capital.com API enabled: True
+2026-04-22 14:19:14,395 - INFO - \U0001f4b6 Default virtual capital (mock mode): 1000.0
+2026-04-22 14:19:14,395 - INFO - \U0001f4e8 Telegram notifications enabled: True
+2026-04-22 14:19:14,398 - INFO - ================================================================================
+2026-04-22 14:19:14,399 - INFO - \U0001f4ca ASSETS LOADED FROM DATABASE
+2026-04-22 14:19:14,399 - INFO - ================================================================================
+2026-04-22 14:19:14,399 - INFO -   \u2705 1000PEPEUSDT | Max Increments:   2 | Base Size: 100000.000000 | Enabled: True
+2026-04-22 14:19:14,399 - INFO -   \u2705 1000SHIBUSDT | Max Increments:   5 | Base Size: 8000.000000 | Enabled: True
+2026-04-22 14:19:14,399 - INFO -   \u2705 AAPL     | Max Increments:   8 | Base Size:   0.200000 | Enabled: True
+2026-04-22 14:19:14,399 - INFO -   \u2705 AMZN     | Max Increments:  20 | Base Size:   0.100000 | Enabled: True
+2026-04-22 14:19:14,399 - INFO -   \u2705 AUDCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 14:19:14,399 - INFO -   \u2705 AVAXUSDT | Max Increments:  10 | Base Size:   5.000000 | Enabled: True
+2026-04-22 14:19:14,399 - INFO -   \u2705 BRKB     | Max Increments:  15 | Base Size:   0.200000 | Enabled: True
+2026-04-22 14:19:14,399 - INFO -   \u2705 BTCUSD   | Max Increments:  10 | Base Size:   0.000500 | Enabled: True
+2026-04-22 14:19:14,399 - INFO -   \u2705 BTCUSDT  | Max Increments:   5 | Base Size:   0.002000 | Enabled: True
+2026-04-22 14:19:14,399 - INFO -   \u2705 CADCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 14:19:14,399 - INFO -   \u2705 CRWD     | Max Increments:  10 | Base Size:   0.100000 | Enabled: True
+2026-04-22 14:19:14,399 - INFO -   \u2705 DASHUSDT | Max Increments:  10 | Base Size:   0.440000 | Enabled: True
+2026-04-22 14:19:14,399 - INFO -   \u2705 DOGEUSDT | Max Increments:   5 | Base Size: 1000.000000 | Enabled: True
+2026-04-22 14:19:14,399 - INFO -   \u2705 ETHUSD   | Max Increments:   4 | Base Size:   0.010000 | Enabled: True
+2026-04-22 14:19:14,399 - INFO -   \u2705 ETHUSDT  | Max Increments:   5 | Base Size:   0.050000 | Enabled: True
+2026-04-22 14:19:14,399 - INFO -   \u2705 EURCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 14:19:14,399 - INFO -   \u2705 EURJPY   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 14:19:14,400 - INFO -   \u2705 FLOWUSDT | Max Increments:  10 | Base Size: 100.000000 | Enabled: True
+2026-04-22 14:19:14,400 - INFO -   \u2705 GBPAUD   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 14:19:14,400 - INFO -   \u2705 GBPCAD   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 14:19:14,400 - INFO -   \u2705 GBPCHF   | Max Increments:   5 | Base Size: 10000.000000 | Enabled: True
+2026-04-22 14:19:14,400 - INFO -   \u2705 GBPJPY   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 14:19:14,400 - INFO -   \u2705 GBPNZD   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 14:19:14,400 - INFO -   \u2705 GOLD     | Max Increments:  10 | Base Size:   0.050000 | Enabled: True
+2026-04-22 14:19:14,400 - INFO -   \u2705 GOOGL    | Max Increments:  10 | Base Size:   0.100000 | Enabled: True
+2026-04-22 14:19:14,400 - INFO -   \u2705 LINKUSDT | Max Increments:  10 | Base Size:  12.000000 | Enabled: True
+2026-04-22 14:19:14,400 - INFO -   \u2705 LLY      | Max Increments:  10 | Base Size:   0.140000 | Enabled: True
+2026-04-22 14:19:14,400 - INFO -   \u2705 NFLX     | Max Increments:   8 | Base Size:   0.070000 | Enabled: True
+2026-04-22 14:19:14,400 - INFO -   \u2705 NVDA     | Max Increments:  10 | Base Size:   0.300000 | Enabled: True
+2026-04-22 14:19:14,400 - INFO -   \u2705 NZDCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 14:19:14,400 - INFO -   \u2705 SUIUSDT  | Max Increments:  10 | Base Size:  50.000000 | Enabled: True
+2026-04-22 14:19:14,400 - INFO -   \u2705 TAOUSDT  | Max Increments:   5 | Base Size:   0.300000 | Enabled: True
+2026-04-22 14:19:14,400 - INFO - ================================================================================
+2026-04-22 14:19:14,400 - INFO - \u2705 Total: 32 assets loaded from API
+2026-04-22 14:19:14,400 - INFO - ================================================================================
+2026-04-22 14:19:14,403 - INFO - \u2705 Loaded 3 global strategy flags from API
+2026-04-22 14:19:14,421 - INFO - \u2705 State loaded from database via PHP API
+2026-04-22 14:19:14,421 - INFO - \U0001f4ca Current state: {
+  "master": {
+    "AAPL": 1,
+    "AUDCHF": 1,
+    "BRKB": 1,
+    "BTCUSD": 1,
+    "CRWD": 1,
+    "EURCHF": 1,
+    "NZDCHF": 2
+  },
+  "Account 1": {
+    "AAPL": 1,
+    "GOLD": 1
+  }
+}
+2026-04-22 14:19:14,424 - INFO - ================================================================================
+2026-04-22 14:19:14,424 - INFO - \U0001f680 STARTING SineguAlerts v3.4
+2026-04-22 14:19:14,424 - INFO - ================================================================================
+2026-04-22 14:19:14,424 - INFO - \u2705 Webhook queue worker started
+2026-04-22 14:19:14,425 - INFO - \U0001f504 Telegram polling started
+2026-04-22 14:19:14,425 - INFO - \u2705 Telegram polling started
+2026-04-22 14:19:14,427 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:19:15,112 - WARNING - [Capital.com] Rate limited (429) for anastacia1289@gmail.com. Retrying in 10s... (attempt 1/3)
+2026-04-22 14:19:25,120 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True) (retry 1/2)
+2026-04-22 14:19:25,959 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com (after 1 retries)
+2026-04-22 14:19:26,734 - INFO - Account response: {
+  "accounts": [
+    {
+      "accountId": "301171542112687262",
+      "accountName": "Account",
+      "status": "ENABLED",
+      "accountType": "CFD",
+      "preferred": true,
+      "balance": {
+        "balance": 16738.8,
+        "deposit": 17154.53,
+        "profitLoss": -415.73,
+        "available": 15697.28
+      },
+      "currency": "EURd",
+      "symbol": "\u20ac"
+    }
+  ]
+}
+2026-04-22 14:19:26,734 - INFO - [Capital.com] Attempting login for anastacia1289@gmail.com (demo=True)
+2026-04-22 14:19:27,570 - INFO - [Capital.com] Login successful for anastacia1289@gmail.com
+2026-04-22 14:19:29,203 - INFO - \U0001f4e4 Telegram sent: 200
+ * Serving Flask app 'main'
+ * Debug mode: off
+2026-04-22 14:19:29,215 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-22 14:19:29,215 - INFO - [33mPress CTRL+C to quit[0m
+2026-04-22 14:19:47,011 - INFO - \u2705 Positions state refreshed from database
+2026-04-22 14:19:47,012 - INFO - 127.0.0.1 - - [22/Apr/2026 14:19:47] "POST /admin/refresh_positions HTTP/1.1" 200 -
+2026-04-22 14:22:26,425 - INFO - \u2705 Positions state refreshed from database
+2026-04-22 14:22:26,425 - INFO - 127.0.0.1 - - [22/Apr/2026 14:22:26] "POST /admin/refresh_positions HTTP/1.1" 200 -
+2026-04-22 14:22:51,725 - INFO - \u2705 Positions state refreshed from database
+2026-04-22 14:22:51,725 - INFO - 127.0.0.1 - - [22/Apr/2026 14:22:51] "POST /admin/refresh_positions HTTP/1.1" 200 -
+2026-04-22 14:25:31,020 - INFO - \u2705 Positions state refreshed from database
+2026-04-22 14:25:31,021 - INFO - 127.0.0.1 - - [22/Apr/2026 14:25:31] "POST /admin/refresh_positions HTTP/1.1" 200 -
+2026-04-22 14:26:17,883 - INFO - \u2705 Positions state refreshed from database
+2026-04-22 14:26:17,884 - INFO - 127.0.0.1 - - [22/Apr/2026 14:26:17] "POST /admin/refresh_positions HTTP/1.1" 200 -
+2026-04-22 14:31:45,748 - INFO - \u2699\ufe0f Configuration loaded (inline)
+2026-04-22 14:31:45,748 - INFO - \U0001f310 API base URL: http://localhost/sinegu-api
+2026-04-22 14:31:45,780 - INFO - \u2705 Bot config loaded from database (ID: 5163321)
+2026-04-22 14:31:45,780 - INFO - \u2705 All bot config values loaded and validated
+2026-04-22 14:31:45,780 - INFO - ============================================================
+2026-04-22 14:31:45,781 - INFO - \U0001f4cb BOT CONFIGURATION LOADED FROM DATABASE
+2026-04-22 14:31:45,781 - INFO - ============================================================
+2026-04-22 14:31:45,781 - INFO -   \U0001f916 Telegram Token: 7775673207...H0B4
+2026-04-22 14:31:45,781 - INFO -   \U0001f4ac Telegram Chat ID: 6695087929
+2026-04-22 14:31:45,781 - INFO -   \U0001f464 Authorized User ID: 6695087929
+2026-04-22 14:31:45,781 - INFO -   \U0001f510 Webhook Secret: sinegual_t...
+2026-04-22 14:31:45,781 - INFO -   \u26a1 Bot Status: ON
+2026-04-22 14:31:45,781 - INFO -   \U0001f4dd Notes: Main production Telegram bot config for Sinegual A...
+2026-04-22 14:31:45,781 - INFO -   \U0001f552 Last Updated: 2026-04-06 13:42:44
+2026-04-22 14:31:45,781 - INFO - ============================================================
+2026-04-22 14:31:45,797 - INFO - \u2705 Loaded 2 accounts from API
+2026-04-22 14:31:45,797 - INFO - \U0001f5c4\ufe0f Database access via PHP API endpoints
+2026-04-22 14:31:45,797 - INFO - \u2699\ufe0f Capital.com API enabled: True
+2026-04-22 14:31:45,797 - INFO - \U0001f4b6 Default virtual capital (mock mode): 1000.0
+2026-04-22 14:31:45,798 - INFO - \U0001f4e8 Telegram notifications enabled: True
+2026-04-22 14:31:45,802 - INFO - ================================================================================
+2026-04-22 14:31:45,802 - INFO - \U0001f4ca ASSETS LOADED FROM DATABASE
+2026-04-22 14:31:45,802 - INFO - ================================================================================
+2026-04-22 14:31:45,802 - INFO -   \u2705 1000PEPEUSDT | Max Increments:   2 | Base Size: 100000.000000 | Enabled: True
+2026-04-22 14:31:45,802 - INFO -   \u2705 1000SHIBUSDT | Max Increments:   5 | Base Size: 8000.000000 | Enabled: True
+2026-04-22 14:31:45,802 - INFO -   \u2705 AAPL     | Max Increments:   8 | Base Size:   0.200000 | Enabled: True
+2026-04-22 14:31:45,802 - INFO -   \u2705 AMZN     | Max Increments:  20 | Base Size:   0.100000 | Enabled: True
+2026-04-22 14:31:45,802 - INFO -   \u2705 AUDCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 14:31:45,802 - INFO -   \u2705 AVAXUSDT | Max Increments:  10 | Base Size:   5.000000 | Enabled: True
+2026-04-22 14:31:45,802 - INFO -   \u2705 BRKB     | Max Increments:  15 | Base Size:   0.200000 | Enabled: True
+2026-04-22 14:31:45,802 - INFO -   \u2705 BTCUSD   | Max Increments:  10 | Base Size:   0.000500 | Enabled: True
+2026-04-22 14:31:45,802 - INFO -   \u2705 BTCUSDT  | Max Increments:   5 | Base Size:   0.002000 | Enabled: True
+2026-04-22 14:31:45,802 - INFO -   \u2705 CADCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 14:31:45,802 - INFO -   \u2705 CRWD     | Max Increments:  10 | Base Size:   0.100000 | Enabled: True
+2026-04-22 14:31:45,802 - INFO -   \u2705 DASHUSDT | Max Increments:  10 | Base Size:   0.440000 | Enabled: True
+2026-04-22 14:31:45,802 - INFO -   \u2705 DOGEUSDT | Max Increments:   5 | Base Size: 1000.000000 | Enabled: True
+2026-04-22 14:31:45,802 - INFO -   \u2705 ETHUSD   | Max Increments:   4 | Base Size:   0.010000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO -   \u2705 ETHUSDT  | Max Increments:   5 | Base Size:   0.050000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO -   \u2705 EURCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO -   \u2705 EURJPY   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO -   \u2705 FLOWUSDT | Max Increments:  10 | Base Size: 100.000000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO -   \u2705 GBPAUD   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO -   \u2705 GBPCAD   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO -   \u2705 GBPCHF   | Max Increments:   5 | Base Size: 10000.000000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO -   \u2705 GBPJPY   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO -   \u2705 GBPNZD   | Max Increments:   5 | Base Size: 5000.000000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO -   \u2705 GOLD     | Max Increments:  10 | Base Size:   0.050000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO -   \u2705 GOOGL    | Max Increments:  10 | Base Size:   0.100000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO -   \u2705 LINKUSDT | Max Increments:  10 | Base Size:  12.000000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO -   \u2705 LLY      | Max Increments:  10 | Base Size:   0.140000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO -   \u2705 NFLX     | Max Increments:   8 | Base Size:   0.070000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO -   \u2705 NVDA     | Max Increments:  10 | Base Size:   0.300000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO -   \u2705 NZDCHF   | Max Increments:   5 | Base Size: 3000.000000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO -   \u2705 SUIUSDT  | Max Increments:  10 | Base Size:  50.000000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO -   \u2705 TAOUSDT  | Max Increments:   5 | Base Size:   0.300000 | Enabled: True
+2026-04-22 14:31:45,803 - INFO - ================================================================================
+2026-04-22 14:31:45,803 - INFO - \u2705 Total: 32 assets loaded from API
+2026-04-22 14:31:45,803 - INFO - ================================================================================
+2026-04-22 14:31:45,842 - INFO - \u2705 Loaded 3 global strategy flags from API
+2026-04-22 14:31:45,873 - INFO - \u2705 State loaded from database via PHP API
+2026-04-22 14:31:45,873 - INFO - \U0001f4ca Current state: {
+  "master": {
+    "AAPL": 1,
+    "AUDCHF": 1,
+    "BRKB": 1,
+    "BTCUSD": 1,
+    "CRWD": 1,
+    "EURCHF": 1,
+    "NZDCHF": 2
+  },
+  "Account 1": {
+    "AAPL": 1,
+    "GOLD": 1
+  }
+}
+2026-04-22 14:31:45,876 - INFO - ================================================================================
+2026-04-22 14:31:45,876 - INFO - \U0001f680 STARTING SineguAlerts v3.4
+2026-04-22 14:31:45,876 - INFO - ================================================================================
+2026-04-22 14:31:45,877 - INFO - \u2705 Webhook queue worker started
+2026-04-22 14:31:45,877 - INFO - \U0001f504 Telegram polling started
+2026-04-22 14:31:45,877 - INFO - \u2705 Telegram polling started
+2026-04-22 14:31:46,676 - INFO - Account response: {
+  "accounts": [
+    {
+      "accountId": "301171542112687262",
+      "accountName": "Account",
+      "status": "ENABLED",
+      "accountType": "CFD",
+      "preferred": true,
+      "balance": {
+        "balance": 16730.1,
+        "deposit": 17154.53,
+        "profitLoss": -424.43,
+        "available": 15688.68
+      },
+      "currency": "EURd",
+      "symbol": "\u20ac"
+    }
+  ]
+}
+2026-04-22 14:31:48,411 - INFO - \U0001f4e4 Telegram sent: 200
+ * Serving Flask app 'main'
+ * Debug mode: off
+2026-04-22 14:31:48,454 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2026-04-22 14:31:48,454 - INFO - [33mPress CTRL+C to quit[0m

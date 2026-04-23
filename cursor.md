@@ -116,12 +116,32 @@ Replaces the older quick-retry / long-sleep flow. Now a rate-limited job is **im
 - **Auth:** JSON `secret` must equal `$CAPITAL_API_LOG_SECRET` in `flask/config_bot_listener.php` (matches `CAPITAL_API_LOG_SECRET` in `src/config.py`).
 - **Body (JSON):** `event_type` (required), optional `account_id`, `account_name`, `ticker`, `action`, `http_status`, `source`, `message`, `send_email` (default `true`).
 - **Effect:** appends a row to `capital_api_logs`; if `send_email` is true, emails three admins via `smtp.php` (`sendEmail`). Email failures never fail the insert.
+- **Auth failures (401 / 403):** not the same as 429. When Capital.com rejects a stored API key on login (e.g. `error.invalid.api.key`), `trading_handler` returns a structured `details` error and `_process_webhook_background` calls this endpoint with `event_type` **`invalid_api_key`** (HTTP 401) or **`login_failed`** (HTTP 403) and **`source: webhook_queue`**. Admin **email** for those two `event_type`s is only sent when `source` is `webhook_queue` (trading path); other modules always pass `send_email: false` and never generate admin email.
 - **Migration:** `migrations/051_create_capital_api_logs.sql` (run via `php migrations/051_run_capital_api_logs_migration.php`).
+
+#### Background job sources (always `send_email: false`)
+
+Background workers use `src/capital_api_logs_client.py` (`post_capital_api_log`) to append rows without admin email. Each uses a stable `source` tag:
+
+| Caller | `source` value | `CapitalComAPI` mode |
+|--------|---------------|----------------------|
+| `fetch_balances.py` | `fetch_balances` | `session_retry_on_429=False` |
+| `fetch_active_positions.py` | `fetch_active_positions` | `session_retry_on_429=False` |
+| `fetch_transactions.py` | `fetch_transactions` | `session_retry_on_429=False` |
+| `accounts_listener.py` session loop | `accounts_listener_session` | `session_retry_on_429=False` |
+
+When `session_retry_on_429=False`, `CapitalComAPI.login()` makes a **single** attempt; on 429 it sets `_last_login_status_code = 429` and returns `False` immediately so the loop can skip the account and continue (0.5s inter-account sleep for fetchers, 2s for accounts_listener). No admin email is sent, and no requeue occurs — the account is simply skipped until the next scheduled cycle.
+
+`event_type` mapping for background skips: `rate_limited` (429), `invalid_api_key` (401), `login_failed` (403).
 
 ### Tuning constants (`src/config.py`)
 
 | Constant | Default | Purpose |
 |----------|---------|---------|
+| `BALANCE_LOOP_INTERVAL` | 180s (3 min) | `fetch_balances.py` loop sleep between full runs |
+| `TRANSACTION_LOOP_INTERVAL` | 300s (5 min) | `fetch_transactions.py` loop sleep between full runs |
+| `POSITIONS_LOOP_INTERVAL` | 180s (3 min) | `fetch_active_positions.py` loop sleep between full runs |
+| `LOGIN_LOOP_INTERVAL` | 60s (1 min) | `accounts_listener` session-refresh loop sleep |
 | `WEBHOOK_INTER_ACCOUNT_DELAY` | 1s | Sleep between consecutive account calls in one job |
 | `WEBHOOK_QUEUE_MAXSIZE` | 200 | Max queued jobs before 503 is returned |
 | `WEBHOOK_RATE_LIMIT_COOLDOWN_SEC` | 60s | Cooldown stamped on a tail-requeued rate-limited job |

@@ -1031,6 +1031,12 @@ def db_log_capital_api_event(
     email the configured admin recipients. Used by the webhook worker on rate-limit
     episodes (one call per episode start, plus a final call on drop).
 
+    For **invalid API key** / **login** credential failures (`invalid_api_key`, `login_failed`),
+    email is only sent when ``source="webhook_queue"`` (TradingView webhook path that runs
+    ``trading_handler``). Any other source still writes a log row if called, but suppresses
+    email so background jobs (balances, positions, transactions) cannot spam admins if
+    wired to this helper later.
+
     Failures are logged only — never raised — so logging never blocks trade flow.
     """
     if account_id is None and account_name:
@@ -1038,6 +1044,16 @@ def db_log_capital_api_event(
             account_id = ACCOUNT_NAME_TO_ID.get(account_name)
         except Exception:
             account_id = None
+
+    # Credential events: only email from the webhook trading path, not from other modules.
+    _auth_email_event_types = frozenset({"invalid_api_key", "login_failed"})
+    if event_type in _auth_email_event_types and (source or "").strip() != "webhook_queue":
+        if send_email:
+            logging.info(
+                f"[API] log_capital_api_event: email skipped for {event_type} (source={source!r} "
+                f"— only 'webhook_queue' sends admin mail for this event type)"
+            )
+        send_email = False
 
     payload: Dict[str, Any] = {
         "secret": CAPITAL_API_LOG_SECRET,
@@ -2550,7 +2566,8 @@ def _process_webhook_background(
 
                 if result:
                     summary["details"][account_name] = result
-                    if result.get("error") != "rate_limited":
+                    # Count only real broker work (BUY/SELL/close). Skip rate limits and auth errors.
+                    if not result.get("error"):
                         summary["accounts_executed"] += 1
 
             except Exception as e:
@@ -2559,6 +2576,33 @@ def _process_webhook_background(
             # Pace outbound Capital.com calls — avoids bursting rate limits
             # even when many accounts are enabled in a single signal fan-out.
             time.sleep(WEBHOOK_INTER_ACCOUNT_DELAY)
+
+        # Credential / auth issues are not 429s — the rate-limit worker does not see them.
+        # Log + email (once per account per failed webhook) when Capital rejects the API key (401) or
+        # session (403) or returns invalid_api_key from trading_handler.
+        for _acc, _d in (summary.get("details") or {}).items():
+            if not isinstance(_d, dict):
+                continue
+            errc = _d.get("error")
+            if errc == "invalid_api_key":
+                evt = "invalid_api_key"
+            elif errc == "login_failed" and _d.get("http_status") in (401, 403):
+                evt = "login_failed"
+            else:
+                continue
+            try:
+                db_log_capital_api_event(
+                    evt,
+                    account_name=_acc,
+                    ticker=ticker,
+                    action=action,
+                    http_status=_d.get("http_status") if _d.get("http_status") is not None else 401,
+                    source="webhook_queue",
+                    message=_d.get("message"),
+                    send_email=True,
+                )
+            except Exception as ex:  # noqa: BLE001
+                logging.warning(f"[QUEUE] log_capital_api_event auth: {ex}")
 
         summary["rate_limited"] = any(
             d.get("error") == "rate_limited" for d in summary["details"].values()

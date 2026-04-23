@@ -3,7 +3,7 @@
 """
 Fetch Active Positions from Capital.com API
 Continuously fetches open positions for all accounts and updates the database.
-Runs in an infinite loop, checking every 10 minutes (configurable via src.config).
+Runs in an infinite loop; interval from config (default 3 minutes).
 
 This script keeps the positions table in sync with Capital.com, so the bot
 can start fast and read state from the DB; main.py no longer runs position
@@ -17,16 +17,10 @@ from typing import Dict, Any
 
 import requests
 from .capital_api import CapitalComAPI
+from .capital_api_logs_client import post_capital_api_log
 from .position_sync import positions_by_asset_to_sync_rows
 
-# Import configuration from config
-try:
-    from .config import API_BASE_URL, POSITIONS_LOOP_INTERVAL, ACCOUNTS_API_BACKOFF, MAIN_APP_URL
-except ImportError:
-    API_BASE_URL = "http://localhost/sinegu-api"
-    POSITIONS_LOOP_INTERVAL = 600
-    ACCOUNTS_API_BACKOFF = 20
-    MAIN_APP_URL = "http://localhost:5000"
+from .config import API_BASE_URL, POSITIONS_LOOP_INTERVAL, ACCOUNTS_API_BACKOFF, MAIN_APP_URL
 
 BASE_DIR = os.path.expanduser("~/Desktop/SineguAuto")
 LOG_FILE = os.path.join(BASE_DIR, "fetch_active_positions.log")
@@ -146,8 +140,30 @@ def sync_account_positions(account_name: str, account_config: Dict[str, Any]) ->
             session_last_used_at=account_config.get("session_last_used_at"),
             account_id=account_config.get("id"),
             db_update_session_callback=db_update_account_session,
+            session_retry_on_429=False,
         )
         positions = api.get_positions()
+
+        # Check for 429/401/403 before treating empty list as "possible glitch".
+        skip = api.should_skip_background_fetch()
+        if skip:
+            logger.warning(
+                "[%s] Skipping positions sync — %s (HTTP %s)",
+                account_name,
+                skip,
+                api._last_login_status_code or api._last_capital_http_status,
+            )
+            post_capital_api_log(
+                skip,
+                account_id=account_config.get("id"),
+                account_name=account_name,
+                http_status=api._last_login_status_code or api._last_capital_http_status,
+                source="fetch_active_positions",
+                message=f"Positions sync skipped: {skip}",
+                send_email=False,
+            )
+            return False
+
         if len(positions) == 0:
             logger.warning(
                 f"[{account_name}] Capital.com returned 0 positions — skipping DB overwrite "
